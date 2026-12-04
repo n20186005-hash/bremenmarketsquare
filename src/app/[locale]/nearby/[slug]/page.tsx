@@ -5,6 +5,7 @@ import Footer from '@/components/Footer';
 import { SightCards } from '@/components/NearbySights';
 import { buildFaqJsonLd } from '@/lib/structured-data';
 import { absoluteUrl } from '@/lib/site';
+import { guide, sightType } from '@/lib/nearby/practical';
 import { copy, nearbyMetadata, nearbyPath, placeDirections, placeMap, placeQuery, places, visitInfo, type Locale } from '@/lib/nearby';
 
 type Props = { params: Promise<{ locale: Locale; slug: string }> };
@@ -35,8 +36,15 @@ export default async function SightPage({ params }: Props) {
   const place = places.find((p) => p.slug === slug);
   if (!place) notFound();
   const t = copy[locale];
+  const g = guide[locale];
   const name = place.names[locale];
   const [hours, admission] = visitInfo(place, locale);
+  const duration = place.durationMinutes + g.durationUnit;
+  const category = sightType(place, locale);
+  const visitLink = place.practical?.url ?? place.source;
+  const rating = place.rating;
+  const score = rating && new Intl.NumberFormat(locale, { minimumFractionDigits: 1 }).format(rating.score);
+  const reviewCount = rating && new Intl.NumberFormat(locale).format(rating.count);
   const map = placeMap(place);
   const walk = placeDirections(place, 'walking');
   const transit = placeDirections(place, 'transit');
@@ -47,6 +55,8 @@ export default async function SightPage({ params }: Props) {
     { question: t.how, answer: `${place.route[locale]} ${t.stop} · ${place.stop}` },
     { question: t.when, answer: hours },
     { question: t.price, answer: admission },
+    place.localFaq[locale],
+    { question: g.durationQuestion, answer: `${duration} · ${g.durationNote}` },
     { question: t.photoQuestion, answer: place.viewpoint[locale] },
     { question: t.nearbyQ, answer: related.map((p) => p.names[locale]).join(' · ') },
   ];
@@ -80,10 +90,11 @@ export default async function SightPage({ params }: Props) {
             <a className={link} href={nearbyPath(locale)}>{t.nearby}</a>
           </nav>
           <h1 className="font-display text-4xl font-semibold sm:text-6xl">{name}</h1>
-          <p className="mt-4">{hours}</p>
+          <p className="mt-3 text-xl font-medium">{place.tagline[locale]}</p>
+          <p className="mt-4">{place.softHours?.[locale] ?? hours}</p>
           <div className="mt-4 flex flex-wrap gap-x-5 gap-y-2">
             <a className={link} href={map}>{t.map}</a>
-            <a className={link} href="#reviews">{t.reviews}</a>
+            <a className={link} href="#reviews">{rating ? `Tripadvisor ${score}/5 (${reviewCount})` : g.rating}</a>
           </div>
         </div>
       </section>
@@ -94,15 +105,32 @@ export default async function SightPage({ params }: Props) {
           </p>
           {management && <a className={link} href={management.url}>{place.operator}</a>}
         </Block>
-        <Block title={t.visit}><p className="text-lg leading-relaxed">{place.text[locale]}</p></Block>
-        <Block title={t.history}><p className="leading-relaxed">{place.history[locale]}</p></Block>
+        <Block title={g.intro}><p className="text-lg leading-relaxed">{place.text[locale]}</p></Block>
+        <Block title={t.visit}>
+          <p className="leading-relaxed">{place.localFaq[locale].answer}</p>
+          <p><strong>{g.duration}</strong> · {duration}. {g.durationNote}</p>
+        </Block>
+        <Block title={g.features}>
+          <p className="leading-relaxed">{place.features[locale]}</p>
+        </Block>
         <Block title={t.basic}>
-          <dl className="grid gap-4 sm:grid-cols-2">
-            {[[t.address, place.address], [t.stop, place.stop], [t.operator, place.operator], [t.hours, hours], [t.tickets, admission]].filter(([, value]) => value).map(([label, value]) => <div key={label}>
-              <dt className="font-semibold">{label}</dt><dd className="mt-1">{value}</dd>
-            </div>)}
-          </dl>
+          <table className="w-full border-collapse text-start">
+            <tbody>
+              {[[g.category, category], [t.address, place.address], [t.stop, place.stop], [g.duration, duration], [t.operator, place.operator], [t.hours, hours], [t.tickets, admission]].map(([label, value]) => <tr key={label} className="border-b last:border-0" style={{ borderColor: 'var(--border-color)' }}>
+                <th scope="row" className="w-2/5 py-3 pe-4 text-start align-top">{label}</th>
+                <td className="py-3 align-top">{value}</td>
+              </tr>)}
+            </tbody>
+          </table>
           <a className={link} href={place.source}>{t.official}</a>
+        </Block>
+        <Block title={t.hours}>
+          <p>{hours}</p>
+          <a className={link} href={visitLink}>{g.details}</a>
+        </Block>
+        <Block title={t.tickets}>
+          <p>{admission}</p>
+          <a className={link} href={visitLink}>{t.official}</a>
         </Block>
         <Block title={t.transport}>
           <p>{approach}</p>
@@ -112,6 +140,7 @@ export default async function SightPage({ params }: Props) {
             <a className={link} href={walk}>{t.walking}</a>
           </div>
         </Block>
+        <Block title={g.history}><p className="leading-relaxed">{place.history[locale]}</p></Block>
         <Block title={t.route}>
           <ol className="list-decimal space-y-3 ps-5">
             <li>{approach} <a className={link} href={place.outer ? transit : walk}>{place.outer ? t.directions : t.walking}</a></li>
@@ -130,20 +159,28 @@ export default async function SightPage({ params }: Props) {
         </Block>
         <Block title={t.stay}><p>{place.outer ? t.transitStay : t.cityStay}</p></Block>
         <div id="reviews" className="scroll-mt-20">
-          <Block title={t.reviews}><p>{t.reviewsPrompt}</p><a className={link} href={map}>{t.ratings}</a></Block>
+          <Block title={t.reviews}>
+            {rating && <div className="space-y-2">
+              <p><strong>Tripadvisor {score}/5 ({reviewCount})</strong> · {g.reviewDate} <time dateTime={rating.recorded}>{rating.recorded}</time></p>
+              {place.reviewSummary && <p>{place.reviewSummary[locale]}</p>}
+              <a className={link} href={rating.url}>{g.localReview}</a>
+            </div>}
+            <p>{t.reviewsPrompt}</p>
+            <a className={link} href={map}>{t.ratings}</a>
+          </Block>
         </div>
         <Block title={t.faq}>
           <dl className="space-y-3">
             {faq.map(({ question, answer }) => <div key={question}><dt className="font-semibold">{question}</dt><dd className="mt-1">{answer}</dd></div>)}
           </dl>
         </Block>
-        <Block title={t.map}>
+        <Block title={g.finish}>
           <p>{place.address}</p>
           <iframe title={name} loading="lazy" className="h-64 w-full rounded-lg border-0" src={`https://maps.google.com/maps?q=${encodeURIComponent(placeQuery(place))}&output=embed`} referrerPolicy="no-referrer-when-downgrade" />
           <a className={link} href={map}>{t.map}</a>
         </Block>
         <section className="space-y-5">
-          <h2 className="font-display text-2xl font-semibold">{t.related}</h2>
+          <h2 className="font-display text-2xl font-semibold">{g.next}</h2>
           <SightCards locale={locale} items={related} />
           <a className={link} href={nearbyPath(locale)}>{t.nearby}</a>
         </section>

@@ -152,7 +152,7 @@ const visits: Record<string, Record<Locale, Visit>> = {
   },
 };
 export function visitInfo(place: Place, locale: Locale) {
-  return visits[place.kind][locale];
+  return place.practical?.details[locale] ?? visits[place.kind][locale];
 }
 export function nearbyPath(locale: Locale, slug?: string) {
   return `/${locale}/nearby${slug ? '/' + slug : ''}`;

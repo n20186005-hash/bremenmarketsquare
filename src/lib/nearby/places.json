@@ -46,7 +46,61 @@
       "zh": "从罗兰像走到广场南缘看正立面，再绕市政厅西端去城市乐师雕像。",
       "en": "Walk from the Roland to the south edge of the square for the façade and go round the west end to the Town Musicians.",
       "de": "Gehe vom Roland zum südlichen Platzrand und dann an der Westseite des Rathauses zu den Stadtmusikanten."
-    }
+    },
+    "tagline": {
+      "zh": "威悉文艺复兴立面与上层大厅",
+      "en": "Weser Renaissance façade and Upper Hall",
+      "de": "Weserrenaissance-Fassade und Obere Halle"
+    },
+    "durationMinutes": "20–30",
+    "localFaq": {
+      "zh": {
+        "question": "可以只看外观吗？",
+        "answer": "可以。把正立面、罗兰像和市政厅西端排成一圈，室内导览另约场次。"
+      },
+      "en": {
+        "question": "Can I just see the exterior?",
+        "answer": "Yes. Walk past the main façade, the Roland and the west end of the Town Hall. Book an indoor tour separately."
+      },
+      "de": {
+        "question": "Kann ich nur das Äußere ansehen?",
+        "answer": "Ja. Gehe an der Marktfassade, dem Roland und dem Westende des Rathauses vorbei. Innenführungen buchst du separat."
+      }
+    },
+    "features": {
+      "zh": "贴着广场一侧走，可以依次看到开放的石拱廊、窗间石雕和伸出屋顶的山墙。室内导览则把视线从立面转向上层大厅。",
+      "en": "Along the market-facing side, pick out the open stone arcade, sculpture between the windows and gables rising above the roof. The guided interior visit shifts the focus to the Upper Hall.",
+      "de": "An der Marktseite fallen offene Steinarkaden, Skulpturen zwischen den Fenstern und Giebel über dem Dach auf. Drinnen rückt bei der Führung die Obere Halle in den Mittelpunkt."
+    },
+    "rating": {
+      "score": 4.5,
+      "count": 980,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d243663-Reviews-Bremen_Town_Hall-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": {
+      "url": "https://www.bremen-tourism.de/erlebnisse/stadtfuehrungen-und-rundfahrten",
+      "details": {
+        "zh": [
+          "室内按市政厅导览场次开放，广场侧外观全天可看",
+          "外观免费，室内导览另购票"
+        ],
+        "en": [
+          "Indoor access by scheduled Town Hall tour. Exterior viewing throughout the day",
+          "Free exterior viewing. Book a separate indoor tour ticket"
+        ],
+        "de": [
+          "Innenbesuch nach Rathausführungsterminen. Außenansicht ganztägig zugänglich",
+          "Außenansicht kostenlos. Innenführung mit eigener Karte"
+        ]
+      }
+    },
+    "reviewSummary": {
+      "zh": "游客提到市政厅正门的雕像和广场上的外观都值得停留。",
+      "en": "Visitors highlight the statues around the entrance and the façade as seen from the square.",
+      "de": "Gäste heben die Figuren am Eingang und die Fassade vom Marktplatz aus hervor."
+    },
+    "softHours": null
   },
   {
     "slug": "roland",
@@ -88,7 +142,41 @@
       "zh": "从电车站朝大教堂走，跨到市政厅前的广场，在商会大楼对面找石像。",
       "en": "Walk from the tram stop towards the cathedral and cross into the square. Find the figure opposite the merchants’ hall.",
       "de": "Gehe von der Haltestelle zum Dom und auf den Marktplatz. Die Figur steht gegenüber dem Schütting."
-    }
+    },
+    "tagline": {
+      "zh": "市政厅前的世界遗产石像",
+      "en": "World Heritage statue opposite the merchants’ hall",
+      "de": "Welterbe-Steinfigur gegenüber dem Schütting"
+    },
+    "durationMinutes": "10–15",
+    "localFaq": {
+      "zh": {
+        "question": "从哪个方向能同时看见罗兰和市政厅？",
+        "answer": "从广场南半边向北看。先留出距离取全景，再绕到侧面看盾。"
+      },
+      "en": {
+        "question": "Where can I see the Roland and Town Hall together?",
+        "answer": "Look north from the southern half of the square. Step back for the full view, then move sideways to see the shield."
+      },
+      "de": {
+        "question": "Wo sehe ich Roland und Rathaus zusammen?",
+        "answer": "Blicke aus der südlichen Hälfte des Marktplatzes nach Norden. Gehe für die Gesamtansicht zurück und dann seitlich zum Schild."
+      }
+    },
+    "features": {
+      "zh": "长剑把视线带向高处，近处则能看清盾上的帝国鹰和像脚下的小人物。先看整体，再找细节。",
+      "en": "The sword pulls your eye upward, while a closer look reveals the imperial eagle and the small figure at Roland’s feet. Start with the silhouette and then look for the details.",
+      "de": "Das Schwert lenkt den Blick nach oben. Aus der Nähe siehst du den Reichsadler und die kleine Figur zu Rolands Füßen. Beginne mit der Silhouette und gehe dann ins Detail."
+    },
+    "rating": {
+      "score": 4.3,
+      "count": 358,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d7935949-Reviews-Der_Bremer_Roland-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "town-musicians",
@@ -130,7 +218,41 @@
       "zh": "从罗兰像向市政厅西端走，转入圣母教堂广场前先在砖墙旁找雕像。",
       "en": "From Roland, follow the Town Hall to its west end and look for the bronze beside the brick wall before the church square.",
       "de": "Gehe vom Roland zum Westende des Rathauses. Die Bronze steht vor dem Kirchhof an der Backsteinwand."
-    }
+    },
+    "tagline": {
+      "zh": "市政厅西墙旁的四只铜动物",
+      "en": "Four bronze animals beside the Town Hall",
+      "de": "Vier Bronzetiere an der Rathauswestseite"
+    },
+    "durationMinutes": "10–20",
+    "localFaq": {
+      "zh": {
+        "question": "只想看雕像需要排队吗？",
+        "answer": "围观可从侧面看。队伍主要留给靠近驴腿合影的游客。"
+      },
+      "en": {
+        "question": "Do I need to queue just to see the statue?",
+        "answer": "Look from the side. The queue is mainly for visitors posing next to the donkey’s legs."
+      },
+      "de": {
+        "question": "Muss ich zum Anschauen anstehen?",
+        "answer": "Von der Seite ist die Bronze sichtbar. Die Schlange ist vor allem für Fotos direkt an den Eselsbeinen."
+      }
+    },
+    "features": {
+      "zh": "四只动物的表情和姿态各不相同。从侧面能看到猫与狗之间的空隙，也能把最上方的公鸡与背后的砖墙分开。",
+      "en": "Each animal has its own posture. The side view shows the gap between the cat and dog and helps separate the rooster from the brick backdrop.",
+      "de": "Jedes Tier hat eine andere Haltung. Von der Seite erkennst du die Lücke zwischen Katze und Hund und kannst den Hahn besser vor der Backsteinwand absetzen."
+    },
+    "rating": {
+      "score": 4.2,
+      "count": 1617,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d2264472-Reviews-Town_Musicians_of_Bremen-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "cathedral",
@@ -172,7 +294,57 @@
       "zh": "从 Domsheide 沿 Sandstraße 走到教堂北侧，先在 Domshof 看双塔，再按当天指示进堂。",
       "en": "Follow Sandstraße from Domsheide to the cathedral’s north side, view the towers from Domshof and follow signs to the visitor entrance.",
       "de": "Folge von Domsheide der Sandstraße zur Nordseite. Schau vom Domshof zu den Türmen und folge den Hinweisen zum Eingang."
-    }
+    },
+    "tagline": {
+      "zh": "多姆广场上的双塔与拱顶",
+      "en": "Twin towers and vaulted nave on Domshof",
+      "de": "Doppeltürme und Gewölbe am Domshof"
+    },
+    "durationMinutes": "30–45",
+    "localFaq": {
+      "zh": {
+        "question": "轮椅从哪里进入教堂？",
+        "answer": "从 Dom 1 的圣经花园一侧无障碍入口进堂。地下室、高坛和铅窖有台阶，主教座堂博物馆上层可由 Sandstraße 10–12 教区楼电梯到达。"
+      },
+      "en": {
+        "question": "Where is the wheelchair entrance to the cathedral?",
+        "answer": "Enter step-free at Dom 1 by the Bible Garden. The crypts, high altar and lead cellar have stairs. A lift in the parish building at Sandstraße 10–12 serves the upper museum rooms."
+      },
+      "de": {
+        "question": "Wo ist der barrierefreie Domeingang?",
+        "answer": "Der Zugang am Dom 1 beim Bibelgarten ist stufenlos. Krypten, Hochaltar und Bleikeller sind nur über Treppen erreichbar. Zu den oberen Museumsräumen führt der Aufzug im Gemeindehaus Sandstraße 10–12."
+      }
+    },
+    "features": {
+      "zh": "多姆广场适合看双塔的高低与外墙。进中殿后沿柱列往前看，比较高窗、拱顶和两侧较低的通道。",
+      "en": "Domshof gives you room to look up at the towers and façade. Inside, follow the columns down the nave and compare the high windows and vault with the lower side aisles.",
+      "de": "Vom Domshof hast du Platz für den Blick auf Türme und Fassade. Folge drinnen der Säulenreihe und vergleiche Hochfenster und Gewölbe mit den niedrigeren Seitenschiffen."
+    },
+    "rating": {
+      "score": 4.4,
+      "count": 826,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d243646-Reviews-St_Peter_s_Cathedral-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": {
+      "url": "https://stpetridom.de/der-dom/besucher-info/",
+      "details": {
+        "zh": [
+          "周一至周六 10:00–17:00，周日及节假日礼拜后约 11:30–17:00。周一至周六 12:00–12:15 午祷",
+          "教堂免费，登南塔成人 €5。南塔 2026 年 12 月 24 日至 2027 年 3 月 31 日冬歇"
+        ],
+        "en": [
+          "Mon–Sat 10:00–17:00, Sun and holidays after worship, around 11:30–17:00. Midday prayer Mon–Sat 12:00–12:15",
+          "Cathedral admission is free. South tower €5 for adults. Tower closed for winter from 24 Dec 2026 to 31 Mar 2027"
+        ],
+        "de": [
+          "Mo–Sa 10–17 Uhr, sonn- und feiertags nach dem Gottesdienst etwa 11:30–17 Uhr. Mittagsgebet Mo–Sa 12–12:15 Uhr",
+          "Dom kostenlos, Südturm 5 € für Erwachsene. Winterpause des Turms vom 24.12.2026 bis 31.03.2027"
+        ]
+      }
+    },
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "schuetting",
@@ -214,7 +386,45 @@
       "zh": "从市场广场中央向南侧的阶梯山墙走，沿广场边缘再接贝特歇尔街入口。",
       "en": "Head from the middle of the square to the stepped gable on the south side, then follow the edge to Böttcherstraße.",
       "de": "Gehe von der Platzmitte zum Staffelgiebel auf der Südseite und dann am Rand zum Eingang der Böttcherstraße."
-    }
+    },
+    "tagline": {
+      "zh": "市场广场南侧的商人会馆",
+      "en": "Merchant hall on the south side of Market Square",
+      "de": "Kaufmannshaus an der Südseite des Marktplatzes"
+    },
+    "durationMinutes": "10–15",
+    "localFaq": {
+      "zh": {
+        "question": "游览重点在街上还是室内？",
+        "answer": "从广场看正门、铭文与分层窗列。再退到罗兰像一侧，把商会大楼与市政厅放在同一段步行线路。"
+      },
+      "en": {
+        "question": "Is the main sight outside or inside?",
+        "answer": "Look from the square for the portal, inscription and rows of windows. Then step back towards the Roland and pair the merchant hall with the Town Hall."
+      },
+      "de": {
+        "question": "Was sehe ich bei einem Besuch von außen?",
+        "answer": "Vom Markt siehst du Portal, Inschrift und Fensterreihen. Gehe danach zum Roland zurück und verbinde Schütting und Rathaus in einem Rundgang."
+      }
+    },
+    "features": {
+      "zh": "在商会门前停下来读门楣，再顺着窗列往上看。山墙和繁复的门饰，是辨认这座广场南侧建筑的两个标记。",
+      "en": "Read the inscription over the entrance, then follow the rows of windows upwards. The gable and ornate portal distinguish the building on the south side of the square.",
+      "de": "Lies die Inschrift über dem Eingang und folge danach den Fensterreihen nach oben. Giebel und reich verziertes Portal kennzeichnen den Bau an der Südseite."
+    },
+    "rating": {
+      "score": 4.3,
+      "count": 116,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d1972014-Reviews-Schutting-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": {
+      "zh": "游客提到这座商人会馆外墙的装饰，以及它与市场广场的紧密关系。",
+      "en": "Visitors mention the ornamented façade and the hall’s position on Market Square.",
+      "de": "Gäste nennen den Fassadenschmuck und die Lage des Kaufmannshauses am Marktplatz."
+    },
+    "softHours": null
   },
   {
     "slug": "liebfrauenkirche",
@@ -256,7 +466,52 @@
       "zh": "沿市政厅西侧经过城市乐师，进入花市所在的 Kirchhof，沿广场走到教堂公开入口。",
       "en": "Pass the Town Musicians on the Town Hall’s west side, enter the flower-market square and follow it to the church entrance.",
       "de": "Gehe westlich am Rathaus und an den Stadtmusikanten vorbei zum Blumenmarkt und über den Kirchhof zum Kircheneingang."
-    }
+    },
+    "tagline": {
+      "zh": "花市旁的古老教堂与现代彩窗",
+      "en": "Historic church and modern stained glass by the flower market",
+      "de": "Historische Kirche mit modernen Glasfenstern am Blumenmarkt"
+    },
+    "durationMinutes": "20–30",
+    "localFaq": {
+      "zh": {
+        "question": "时间短时先进教堂看什么？",
+        "answer": "从侧廊看彩窗的线条，再回中殿看彩色光线怎样落在旧石墙上。"
+      },
+      "en": {
+        "question": "What should I see first on a short visit?",
+        "answer": "Look at the glass patterns from an aisle, then return to the nave to see how the colours fall on the stone."
+      },
+      "de": {
+        "question": "Was lohnt sich bei einem kurzen Besuch zuerst?",
+        "answer": "Schau vom Seitenschiff auf die Linien der Fenster und danach vom Mittelschiff auf das farbige Licht an den Steinwänden."
+      }
+    },
+    "features": {
+      "zh": "彩窗会随光线显出不同层次。在侧廊靠近看玻璃的边线，往教堂中间走几步，再看整片色彩。",
+      "en": "The stained glass changes with the light. Look at the lead lines from an aisle and step towards the middle for the complete colour field.",
+      "de": "Das Farbglas wirkt je nach Licht anders. Sieh vom Seitenschiff auf die Bleilinien und gehe dann zur Mitte, um die Farbfläche im Ganzen zu sehen."
+    },
+    "rating": null,
+    "practical": {
+      "url": "https://www.kirche-bremen.de/unser-lieben-frauen/kirche/",
+      "details": {
+        "zh": [
+          "周一至周六 11:00–16:00，周日礼拜后至 13:00",
+          "开放时段参观教堂，音乐会等活动按节目安排"
+        ],
+        "en": [
+          "Mon–Sat 11:00–16:00, Sun after worship until 13:00",
+          "Visit during church opening hours. Concerts and events follow their own programme"
+        ],
+        "de": [
+          "Mo–Sa 11–16 Uhr, So nach dem Gottesdienst bis 13 Uhr",
+          "Kirchenbesuch zu den Öffnungszeiten. Für Konzerte und Veranstaltungen gilt das Programm"
+        ]
+      }
+    },
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "boettcherstrasse",
@@ -305,7 +560,41 @@
       "zh": "从广场侧的金色浮雕入街，经瓷钟庭院后走向 Martinistraße，从那里接河滨。",
       "en": "Enter by the gold relief, pass the Glockenspiel courtyard and continue towards Martinistraße and the river.",
       "de": "Gehe unter dem goldenen Relief hinein, am Glockenspielhof vorbei und über die Martinistraße zum Weserufer."
-    }
+    },
+    "tagline": {
+      "zh": "从金色浮雕走到威悉河的砖巷",
+      "en": "Brick lane from the gold relief towards the Weser",
+      "de": "Backsteingasse vom Goldrelief zur Weser"
+    },
+    "durationMinutes": "25–40",
+    "localFaq": {
+      "zh": {
+        "question": "想听整点瓷钟该怎么安排？",
+        "answer": "在看博物馆之前先走到 4 号庭院，查看响钟时段，听完再往河滨走。"
+      },
+      "en": {
+        "question": "How should I plan around the chimes?",
+        "answer": "Go to the courtyard at number 4 before your museum visit, check the chime times and continue to the river afterwards."
+      },
+      "de": {
+        "question": "Wie plane ich das Glockenspiel ein?",
+        "answer": "Gehe vor dem Museumsbesuch zu Nummer 4, prüfe die Spielzeiten und setze den Weg danach zur Weser fort."
+      }
+    },
+    "features": {
+      "zh": "门洞、转角与院落把短街分成几段。看完金色浮雕后，走慢一些比较相邻建筑的砖纹，不必一直抬头找同一处地标。",
+      "en": "Archways, corners and courtyards break the short street into several scenes. After the gold relief, slow down and compare the brick patterns of adjoining buildings.",
+      "de": "Durchgänge, Ecken und Höfe gliedern die kurze Straße. Gehe nach dem Goldrelief langsamer weiter und vergleiche die Ziegelmuster der Nachbarhäuser."
+    },
+    "rating": {
+      "score": 4.6,
+      "count": 516,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d10480980-Reviews-Bottcherstrasse-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "glockenspiel",
@@ -354,7 +643,41 @@
       "zh": "从金色浮雕进贝特歇尔街，走到 4 号庭院，在两侧屋顶中间找钟。",
       "en": "Enter Böttcherstraße below the gold relief and walk to number 4. Look for the bells between the two roofs.",
       "de": "Betritt die Böttcherstraße unter dem goldenen Relief und gehe bis Nummer 4. Die Glocken hängen zwischen den Dächern."
-    }
+    },
+    "tagline": {
+      "zh": "瓷钟与转塔木雕同场亮相",
+      "en": "Porcelain chimes and rotating carvings in one courtyard",
+      "de": "Porzellanglocken und geschnitzte Tafeln im selben Hof"
+    },
+    "durationMinutes": "10–20",
+    "localFaq": {
+      "zh": {
+        "question": "站在哪里能同时看转塔和钟？",
+        "answer": "到 4 号院内退开几步，找能同时看两侧山墙与转塔的位置，给通行的人留路。"
+      },
+      "en": {
+        "question": "Where can I see the bells and rotating panels together?",
+        "answer": "Step back in the courtyard at number 4 until the gables and tower are both visible. Keep the passage clear."
+      },
+      "de": {
+        "question": "Wo sehe ich Glocken und Drehturm gleichzeitig?",
+        "answer": "Gehe im Hof von Nummer 4 ein paar Schritte zurück, bis beide Giebel und der Turm sichtbar sind. Halte den Durchgang frei."
+      }
+    },
+    "features": {
+      "zh": "钟声来自两侧山墙之间。等到演奏开始，再把视线转向塔上的木板，留意航海人物如何轮流出现。",
+      "en": "The sound comes from between the gables. Once the chimes start, turn to the carved panels and watch the voyagers appear one after another.",
+      "de": "Der Klang kommt zwischen den Giebeln hervor. Wenn die Glocken einsetzen, schau zu den Holztafeln und beobachte, wie die Seefahrer nacheinander erscheinen."
+    },
+    "rating": {
+      "score": 4.3,
+      "count": 110,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d10481067-Reviews-Glockenspiel_House-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "paula-modersohn-becker-museum",
@@ -396,7 +719,57 @@
       "zh": "沿贝特歇尔街从广场步入，过瓷钟院找博物馆门牌，参观后接威悉河岸。",
       "en": "Follow Böttcherstraße from Market Square past the Glockenspiel courtyard to the museum signs, then continue towards the Weser.",
       "de": "Folge vom Markt der Böttcherstraße am Glockenspielhof vorbei bis zum Museumsschild und gehe danach in Richtung Weser."
-    }
+    },
+    "tagline": {
+      "zh": "表现主义砖楼里的肖像与乡村题材",
+      "en": "Portraits and rural subjects in expressionist brick architecture",
+      "de": "Porträts und ländliche Motive im expressionistischen Backsteinbau"
+    },
+    "durationMinutes": "45–75",
+    "localFaq": {
+      "zh": {
+        "question": "半小时该怎么分配？",
+        "answer": "在入口外看砖墙造型后，进馆挑肖像或乡村题材慢看，把其余展览留给时间充足的一次。"
+      },
+      "en": {
+        "question": "How should I use half an hour?",
+        "answer": "Look at the sculpted brickwork outside, then focus on either portraits or rural subjects. Save the remaining galleries for a longer visit."
+      },
+      "de": {
+        "question": "Wie nutze ich eine halbe Stunde?",
+        "answer": "Sieh dir das Backsteinrelief draußen an und konzentriere dich drinnen auf Porträts oder ländliche Motive. Für weitere Räume lohnt ein längerer Besuch."
+      }
+    },
+    "features": {
+      "zh": "进馆前从街对侧看砖墙纹理，参观时把几幅肖像放在一起比较，看看画家怎样处理眼神、手部与背景。",
+      "en": "See the brick relief from across the lane before going inside. Compare a few portraits for the treatment of faces, hands and backgrounds.",
+      "de": "Betrachte das Backsteinrelief zuerst von der anderen Gassenseite. Vergleiche drinnen einige Porträts in der Darstellung von Gesicht, Händen und Hintergrund."
+    },
+    "rating": {
+      "score": 4,
+      "count": 49,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d8857138-Reviews-Paula_Modersohn_Becker_Museum-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": {
+      "url": "https://www.museen-boettcherstrasse.de/index.php/information/oeffnungszeiten-und-eintrittspreise/",
+      "details": {
+        "zh": [
+          "周二至周日 11:00–18:00，周一闭馆",
+          "成人 €12，优惠票 €8"
+        ],
+        "en": [
+          "Tue–Sun 11:00–18:00, closed Mon",
+          "Adults €12, concessions €8"
+        ],
+        "de": [
+          "Di–So 11–18 Uhr, Mo geschlossen",
+          "Erwachsene 12 €, ermäßigt 8 €"
+        ]
+      }
+    },
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "schnoor",
@@ -445,7 +818,41 @@
       "zh": "从 Domsheide 到 Lange Wieren，穿过 Schnoor 主巷后沿 Marterburg 出来。",
       "en": "Walk from Domsheide to Lange Wieren, pass through the main Schnoor lane and leave via Marterburg.",
       "de": "Gehe von Domsheide über Lange Wieren durch die Schnoorgasse und verlasse das Viertel über die Marterburg."
-    }
+    },
+    "tagline": {
+      "zh": "狭巷、木骨架山墙和老店门牌",
+      "en": "Narrow lanes, timber gables and old shopfronts",
+      "de": "Enge Gassen, Fachwerkgiebel und alte Ladenfronten"
+    },
+    "durationMinutes": "35–60",
+    "localFaq": {
+      "zh": {
+        "question": "拖行李箱怎么走比较省力？",
+        "answer": "主要小巷是石板路。先走外围街道，再从 Lange Wieren 进一小段后折返。"
+      },
+      "en": {
+        "question": "What route is easiest with a suitcase?",
+        "answer": "The main lanes are cobbled. Use the surrounding streets and take a short out-and-back from Lange Wieren."
+      },
+      "de": {
+        "question": "Welche Strecke eignet sich mit Rollkoffer?",
+        "answer": "Die Hauptgassen sind gepflastert. Nutze die Randstraßen und gehe von Lange Wieren ein kurzes Stück hinein und zurück."
+      }
+    },
+    "features": {
+      "zh": "巷口转进去以后，高低不同的山墙、凸窗和招牌会一处处出现。在转角回头看，也能读出窄巷的尺度。",
+      "en": "Beyond the lane entrance, gables of different heights, projecting windows and signs appear one by one. Turn back at a corner for a sense of the lane’s scale.",
+      "de": "Hinter dem Gasseneingang folgen unterschiedlich hohe Giebel, vorstehende Fenster und Schilder. Ein Blick zurück an einer Ecke zeigt die Enge der Gasse."
+    },
+    "rating": {
+      "score": 4.6,
+      "count": 2804,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d1976670-Reviews-Schnoor_Viertel-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "st-johann",
@@ -487,7 +894,41 @@
       "zh": "从 Domsheide 往 Hohe Straße 走，从教堂外墙转进施诺尔的小巷。",
       "en": "Walk from Domsheide towards Hohe Straße and turn from the church exterior into the Schnoor lanes.",
       "de": "Gehe von Domsheide zur Hohen Straße und biege an der Kirche in die Schnoorgassen ab."
-    }
+    },
+    "tagline": {
+      "zh": "施诺尔边缘的砖造哥特教堂",
+      "en": "Brick Gothic church on the edge of Schnoor",
+      "de": "Backsteingotische Kirche am Schnoor"
+    },
+    "durationMinutes": "15–25",
+    "localFaq": {
+      "zh": {
+        "question": "怎样把教堂接进施诺尔散步？",
+        "answer": "从 Domsheide 先到 Hohe Straße 看教堂山墙，再下到窄巷，从 Marterburg 一端离开。"
+      },
+      "en": {
+        "question": "How do I include the church on a Schnoor walk?",
+        "answer": "Start at Domsheide and see the gable from Hohe Straße. Then enter the lanes and leave via Marterburg."
+      },
+      "de": {
+        "question": "Wie verbinde ich die Kirche mit dem Schnoor?",
+        "answer": "Beginne an der Domsheide, schau von der Hohen Straße auf den Giebel und gehe durch die Gassen bis zur Marterburg."
+      }
+    },
+    "features": {
+      "zh": "从街角看红砖墙面和窗洞，再看山墙如何高过附近的小楼。只走外围也能辨认出教堂与街区的尺度反差。",
+      "en": "From the corner, compare the brickwork and openings, then look at how the gable rises above the small houses. The contrast is easy to see from the street.",
+      "de": "Vergleiche von der Ecke Backsteinmauer und Fensteröffnungen und sieh, wie der Giebel die kleinen Häuser überragt. Der Maßstab ist von der Straße aus gut erkennbar."
+    },
+    "rating": {
+      "score": 3.9,
+      "count": 36,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d10481912-Reviews-St_Johann_Kirche-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "schlachte",
@@ -536,7 +977,41 @@
       "zh": "从 Martinistraße 到河边，沿下层步道走至步行桥，再返回上层露台。",
       "en": "Reach the river from Martinistraße, follow the lower path to the footbridge and return along the upper terraces.",
       "de": "Gehe von der Martinistraße ans Ufer, folge dem unteren Weg zur Fußgängerbrücke und kehre über die Terrassen zurück."
-    }
+    },
+    "tagline": {
+      "zh": "从老码头水边走到河景露台",
+      "en": "Former quays and riverside terraces",
+      "de": "Ehemaliger Kai und Terrassen an der Weser"
+    },
+    "durationMinutes": "30–60",
+    "localFaq": {
+      "zh": {
+        "question": "上层露台与下层步道怎么选？",
+        "answer": "看船与对岸仓库走下层，想停下来吃饭或回老城就走上层。桥边把两段接成小环线。"
+      },
+      "en": {
+        "question": "Upper terraces or lower riverside path?",
+        "answer": "Use the lower path for boats and warehouses. Use the terraces for a meal or a turn back into the city. Join them near the bridge for a loop."
+      },
+      "de": {
+        "question": "Obere Terrassen oder unterer Uferweg?",
+        "answer": "Unten siehst du Schiffe und Speicher. Oben findest du Einkehr und Wege in die Altstadt. An der Brücke lässt sich beides verbinden."
+      }
+    },
+    "features": {
+      "zh": "在低处看船身、系缆点与河面，在上层回望对岸的天际线。两种高度很适合放进同一段步行。",
+      "en": "See hulls, moorings and water from below, then look across at the skyline from the terraces. The two levels make a varied short walk.",
+      "de": "Unten siehst du Schiffsrümpfe, Liegeplätze und Wasser, oben die Silhouette des anderen Ufers. Beide Ebenen lassen sich gut in einem kurzen Rundgang verbinden."
+    },
+    "rating": {
+      "score": 4.4,
+      "count": 490,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d2146231-Reviews-Schlachte-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "domshof",
@@ -585,7 +1060,41 @@
       "zh": "从市场广场沿大教堂北侧进 Domshof，再往广场北端的 Schüsselkorb 方向走。",
       "en": "Enter Domshof from Market Square along the cathedral’s north side and continue towards Schüsselkorb.",
       "de": "Gehe vom Markt an der Domnordseite auf den Domshof und weiter zum Schüsselkorb."
-    }
+    },
+    "tagline": {
+      "zh": "教堂北侧的开阔广场与市集",
+      "en": "Open cathedral square and market stalls",
+      "de": "Offener Domplatz mit Marktständen"
+    },
+    "durationMinutes": "15–30",
+    "localFaq": {
+      "zh": {
+        "question": "想看市集与想拍空广场分别何时去？",
+        "answer": "有市集的早上适合逛摊。拍开阔铺地与双塔，可把广场安排在收摊后。"
+      },
+      "en": {
+        "question": "When should I come for stalls or an open square?",
+        "answer": "Come in the morning on a market day for the vendors. Visit after they clear the stalls for an open view of the paving and towers."
+      },
+      "de": {
+        "question": "Wann komme ich für Marktstände oder freien Platzblick?",
+        "answer": "Besuche an Markttagen vormittags die Stände. Nach dem Abbau hast du freie Sicht auf Pflaster und Domtürme."
+      }
+    },
+    "features": {
+      "zh": "绕过摊位再沿广场边走一段，能看出市集如何使用空地，也能留出拍摄教堂双塔的距离。",
+      "en": "Walk around the stalls and along the edge to see how the market uses the space and to gain distance for a photo of the towers.",
+      "de": "Gehe um die Stände und ein Stück am Platzrand entlang. So siehst du die Nutzung durch den Markt und hast mehr Abstand für ein Foto der Domtürme."
+    },
+    "rating": {
+      "score": 3.9,
+      "count": 11,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d13189746-Reviews-Domshof-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "kunsthalle",
@@ -627,7 +1136,41 @@
       "zh": "沿 Am Wall 从城壕公园向东步行，到 207 号正门，参观后向歌德广场走。",
       "en": "Walk east along Am Wall from the park to the entrance at 207, then continue towards Goetheplatz.",
       "de": "Gehe aus den Wallanlagen ostwärts über Am Wall zum Eingang an Nummer 207 und anschließend zum Goetheplatz."
-    }
+    },
+    "tagline": {
+      "zh": "城壕绿带旁的欧洲艺术展厅",
+      "en": "European art beside the Wallanlagen",
+      "de": "Europäische Kunst an den Wallanlagen"
+    },
+    "durationMinutes": "60–120",
+    "localFaq": {
+      "zh": {
+        "question": "第一次去可怎样选展厅？",
+        "answer": "先看楼层图选一个年代或媒材，再决定是否加临展。短访可把同一主题的绘画和版画放在一起看。"
+      },
+      "en": {
+        "question": "How should I choose galleries on a first visit?",
+        "answer": "Use the floor plan to pick a period or medium, then decide whether to add a temporary exhibition. On a short visit, compare paintings and prints on one theme."
+      },
+      "de": {
+        "question": "Welche Räume eignen sich beim ersten Besuch?",
+        "answer": "Wähle im Plan eine Epoche oder Technik und entscheide danach über die Sonderausstellung. Bei wenig Zeit vergleiche Gemälde und Grafik zu einem Thema."
+      }
+    },
+    "features": {
+      "zh": "把门前对称的市民美术馆与馆里一件小尺幅作品放在一起看。馆内可用展厅图挑出想看的时期，再加入当期展览。",
+      "en": "Pair the symmetrical gallery frontage with a small-format work inside. Use the floor plan to choose a period and add the exhibition currently on view.",
+      "de": "Verbinde die symmetrische Museumsfront mit einem kleinen Werk im Inneren. Wähle im Saalplan eine Epoche und ergänze die aktuelle Ausstellung."
+    },
+    "rating": {
+      "score": 4.3,
+      "count": 224,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d534798-Reviews-Kunsthalle_Bremen-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "gerhard-marcks-haus",
@@ -669,7 +1212,57 @@
       "zh": "从歌德广场沿 Am Wall 找 208 号门牌，出馆后可沿同一条路回美术馆。",
       "en": "From Goetheplatz, look for number 208 on Am Wall and use the same street to reach the Kunsthalle afterwards.",
       "de": "Suche vom Goetheplatz aus die Hausnummer 208 am Wall und gehe danach auf derselben Straße zur Kunsthalle."
-    }
+    },
+    "tagline": {
+      "zh": "在旧城门警卫所看雕塑",
+      "en": "Sculpture in a former gatehouse",
+      "de": "Skulptur im ehemaligen Ostertorwachhaus"
+    },
+    "durationMinutes": "40–60",
+    "localFaq": {
+      "zh": {
+        "question": "可以与市政厅西侧的城市乐师铜像一起看吗？",
+        "answer": "可以。先看街头四只动物如何叠在一起，再到馆里绕看独立雕塑，比较轮廓和重心。"
+      },
+      "en": {
+        "question": "Can I pair the museum with the Town Musicians bronze?",
+        "answer": "Yes. Look at how the four animals are stacked on the street, then walk around a freestanding sculpture inside the museum to compare shape and balance."
+      },
+      "de": {
+        "question": "Lässt sich das Museum mit den Stadtmusikanten verbinden?",
+        "answer": "Ja. Betrachte draußen den Aufbau der vier Tiere und gehe drinnen um eine frei stehende Skulptur, um Form und Schwerpunkt zu vergleichen."
+      }
+    },
+    "features": {
+      "zh": "雕塑的重心会随角度变化。先找一件四面可看的作品，绕半圈停两次，比只从入口正面看更容易看清塑造方式。",
+      "en": "A sculpture’s balance changes with your angle. Pick a freestanding work and stop at two points along a half-circle to see how it was shaped.",
+      "de": "Das Gleichgewicht einer Skulptur wirkt je nach Blickwinkel anders. Wähle ein frei stehendes Werk und halte auf einem Halbkreis an zwei Punkten an."
+    },
+    "rating": {
+      "score": 3.7,
+      "count": 14,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d653992-Reviews-Gerhard_Marcks_Haus-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": {
+      "url": "https://marcks.de/besuch/oeffnungszeiten-preise/",
+      "details": {
+        "zh": [
+          "周二、周三、周五至周日 10:00–18:00，周四 10:00–21:00，周一闭馆",
+          "成人 €5，18 岁及以下免费，每月第一个周四免费"
+        ],
+        "en": [
+          "Tue, Wed and Fri–Sun 10:00–18:00, Thu 10:00–21:00, closed Mon",
+          "Adults €5, free through age 18, free on the first Thursday of each month"
+        ],
+        "de": [
+          "Di, Mi und Fr–So 10–18 Uhr, Do 10–21 Uhr, Mo geschlossen",
+          "Erwachsene 5 €, bis 18 Jahre frei, am ersten Donnerstag im Monat freier Eintritt"
+        ]
+      }
+    },
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "wilhelm-wagenfeld-haus",
@@ -711,7 +1304,57 @@
       "zh": "从歌德广场到 Am Wall 209，沿公共过街点连接对面的马克斯雕塑馆。",
       "en": "Walk from Goetheplatz to Am Wall 209 and use public crossings to reach the Marcks museum opposite.",
       "de": "Gehe vom Goetheplatz zu Am Wall 209 und nutze einen öffentlichen Übergang zum Marcks-Haus gegenüber."
-    }
+    },
+    "tagline": {
+      "zh": "古典城门建筑里的日用品设计",
+      "en": "Everyday design in a classical gatehouse",
+      "de": "Alltagsdesign im klassizistischen Torhaus"
+    },
+    "durationMinutes": "35–60",
+    "localFaq": {
+      "zh": {
+        "question": "两座东门展馆的内容有何不同？",
+        "answer": "瓦根费尔德馆看日用品如何兼顾形式和使用，马克斯馆看雕塑。两馆在 Am Wall 一带，可安排相邻时段。"
+      },
+      "en": {
+        "question": "How do the two gatehouse museums differ?",
+        "answer": "The Wagenfeld house explores everyday design. The Marcks house shows sculpture. Schedule them together along Am Wall."
+      },
+      "de": {
+        "question": "Was unterscheidet die beiden Museen in den Torhäusern?",
+        "answer": "Das Wagenfeld-Haus zeigt Alltagsdesign, das Marcks-Haus Skulptur. Beide liegen am Wall und lassen sich nacheinander besuchen."
+      }
+    },
+    "features": {
+      "zh": "灯具、玻璃和金属器物的边缘值得细看。选一件生活中熟悉的用品，比一比它如何处理手握、开关或清洁。",
+      "en": "Look closely at the edges of lamps, glass and metal objects. Choose a familiar household item and see how it addresses grip, controls or cleaning.",
+      "de": "Achte auf die Kanten von Leuchten, Glas und Metall. Wähle einen vertrauten Alltagsgegenstand und schau, wie Griff, Bedienung oder Reinigung gelöst sind."
+    },
+    "rating": {
+      "score": 4,
+      "count": 3,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d23983946-Reviews-Wilhelm_Wagenfeld_Haus-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": {
+      "url": "https://www.wilhelm-wagenfeld-haus.de/de/wilhelm-wagenfeld-haus/besuch",
+      "details": {
+        "zh": [
+          "周二 15:00–21:00，周三至周日 10:00–18:00，周一闭馆",
+          "成人 €6，优惠票 €3.50"
+        ],
+        "en": [
+          "Tue 15:00–21:00, Wed–Sun 10:00–18:00, closed Mon",
+          "Adults €6, concessions €3.50"
+        ],
+        "de": [
+          "Di 15–21 Uhr, Mi–So 10–18 Uhr, Mo geschlossen",
+          "Erwachsene 6 €, ermäßigt 3,50 €"
+        ]
+      }
+    },
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "theater-am-goetheplatz",
@@ -753,7 +1396,36 @@
       "zh": "从美术馆朝 Goetheplatz 走，看到柱廊后再按票面的剧场名称选入口。",
       "en": "Walk from the Kunsthalle towards Goetheplatz and match your ticket’s venue name to the entrance by the theatre.",
       "de": "Gehe von der Kunsthalle zum Goetheplatz und suche an der Spielstätte den Eingang laut Eintrittskarte."
-    }
+    },
+    "tagline": {
+      "zh": "歌德广场柱廊与夜间舞台",
+      "en": "Goetheplatz portico and evening performances",
+      "de": "Säulenfassade am Goetheplatz und Abendvorstellungen"
+    },
+    "durationMinutes": "15–25",
+    "localFaq": {
+      "zh": {
+        "question": "演出票上的场地名称重要吗？",
+        "answer": "重要。先在节目单核对具体舞台及演出语言，按票面入口走，外观可提前在广场拍。"
+      },
+      "en": {
+        "question": "Does the venue name on the ticket matter?",
+        "answer": "Yes. Check the stage and performance language in the programme, then follow the entrance on the ticket. Photograph the exterior beforehand."
+      },
+      "de": {
+        "question": "Ist die Spielstätte auf der Karte wichtig?",
+        "answer": "Ja. Prüfe Bühne und Sprache im Programm und folge dem Einlass auf der Karte. Die Fassade lässt sich vorher vom Platz aus fotografieren."
+      }
+    },
+    "features": {
+      "zh": "外侧好看的是柱廊和广场的开阔关系。若专程看剧，提前到可以顺着海报找到剧种和演出入口。",
+      "en": "Outside, look at how the portico opens onto the square. Arrive early for a performance and use the posters to identify the production and entrance.",
+      "de": "Draußen lohnt der Blick auf die Säulenfront am offenen Platz. Komm bei einer Vorstellung früh und nutze die Plakate zur Orientierung bei Stück und Eingang."
+    },
+    "rating": null,
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "wallanlagen",
@@ -795,7 +1467,41 @@
       "zh": "在 Herdentor 下到城壕边，沿东段水岸步道走到美术馆附近再上街。",
       "en": "Join the moat paths at Herdentor, follow the eastern bank paths and return to street level near the Kunsthalle.",
       "de": "Steige am Herdentor zum Graben hinab, folge den östlichen Uferwegen und gehe bei der Kunsthalle zurück auf Straßenniveau."
-    }
+    },
+    "tagline": {
+      "zh": "循旧城壕走过树荫与水湾",
+      "en": "Shaded paths and bends along the old moat",
+      "de": "Schattenwege und Biegungen am alten Stadtgraben"
+    },
+    "durationMinutes": "35–60",
+    "localFaq": {
+      "zh": {
+        "question": "从哪个位置能把散步缩短？",
+        "answer": "在 Herdentor 上下城壕步道。只想走短段可从这里原路返回，想连美术馆就沿东段继续。"
+      },
+      "en": {
+        "question": "Where can I shorten the walk?",
+        "answer": "Use the access at Herdentor. Turn back there for a short walk or continue east to the Kunsthalle."
+      },
+      "de": {
+        "question": "Wo kann ich den Spaziergang abkürzen?",
+        "answer": "Nutze den Zugang am Herdentor. Für eine kurze Strecke kehrst du dort um, für eine längere gehst du zur Kunsthalle weiter."
+      }
+    },
+    "features": {
+      "zh": "沿水往前走时，岸边视野随弯道不断转向。选两处弯角停一下，比较能看到多少水面、树坡与对岸道路。",
+      "en": "The view turns with the moat. Pause at two bends to compare how much of the water, wooded slope and far bank comes into view.",
+      "de": "Mit dem Graben dreht sich der Blick. Halte an zwei Knicken an und vergleiche die Sicht auf Wasser, bewachsenen Hang und anderes Ufer."
+    },
+    "rating": {
+      "score": 4.4,
+      "count": 52,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d12502195-Reviews-Wallanlagen_Park-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "muehle-am-wall",
@@ -844,7 +1550,36 @@
       "zh": "从 Herdentor 沿水边先找对岸风车，再从 Am Wall 的园路走到坡顶。",
       "en": "From Herdentor, spot the mill across the moat and take the park path from Am Wall up the slope.",
       "de": "Suche vom Herdentor die Mühle am anderen Ufer und steige über den Parkweg von Am Wall hinauf."
-    }
+    },
+    "tagline": {
+      "zh": "旧城壕坡地上的五层风车",
+      "en": "Five-storey windmill above the old moat",
+      "de": "Fünfstöckige Windmühle oberhalb des Stadtgrabens"
+    },
+    "durationMinutes": "15–25",
+    "localFaq": {
+      "zh": {
+        "question": "一定要上坡才能拍到风车吗？",
+        "answer": "不用。城壕对岸可把风车与坡面一起拍进画面。走近看门楼时再由园路上坡。"
+      },
+      "en": {
+        "question": "Do I need to climb the hill for the photo?",
+        "answer": "No. The opposite bank gives you the windmill and slope in one frame. Take the park path uphill for a closer look."
+      },
+      "de": {
+        "question": "Muss ich für ein Foto den Hang hinauf?",
+        "answer": "Nein. Vom anderen Ufer siehst du Mühle und Hang gemeinsam. Für die Nahansicht kannst du über den Parkweg hinaufgehen."
+      }
+    },
+    "features": {
+      "zh": "从远处能看出风车为何站在高地上。近处则可观察五层塔身、平台和叶片之间的关系。",
+      "en": "From a distance the hilltop siting makes sense. Up close, look at the relationship between the five-storey tower, gallery and sails.",
+      "de": "Aus der Ferne erkennst du die Lage auf der Anhöhe. Nah an der Mühle siehst du das Zusammenspiel von fünfgeschossigem Rumpf, Galerie und Flügeln."
+    },
+    "rating": null,
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "weserburg",
@@ -886,7 +1621,36 @@
       "zh": "从 Schlachte 经步行桥到 Teerhof，再沿水边走到仓库端头的博物馆入口。",
       "en": "Cross the footbridge from Schlachte to Teerhof and follow the river to the museum entrance at the warehouse end.",
       "de": "Gehe von der Schlachte über die Fußgängerbrücke zum Teerhof und am Wasser bis zum Museumseingang am Speicherende."
-    }
+    },
+    "tagline": {
+      "zh": "泰尔霍夫岛尖仓库中的现代艺术",
+      "en": "Modern art in warehouses at Teerhof’s tip",
+      "de": "Moderne Kunst in Speichern an der Teerhofspitze"
+    },
+    "durationMinutes": "60–90",
+    "localFaq": {
+      "zh": {
+        "question": "去馆前后在哪儿看完整建筑群？",
+        "answer": "从施拉赫特一侧的对岸或步行桥拍仓库山墙。过桥参观后再沿泰尔霍夫岸边看岛尖。"
+      },
+      "en": {
+        "question": "Where can I see the whole complex before or after the visit?",
+        "answer": "See the warehouse gables from the Schlachte bank or footbridge. After the museum, follow the Teerhof bank to see the island tip."
+      },
+      "de": {
+        "question": "Wo sehe ich die Anlage im Ganzen?",
+        "answer": "Vom Schlachte-Ufer oder der Fußgängerbrücke siehst du die Speichergiebel. Gehe nach dem Museum am Teerhof-Ufer zur Spitze."
+      }
+    },
+    "features": {
+      "zh": "桥上先看仓库整排的山墙，进去后再观察旧工业建筑如何容纳不同尺寸的现代作品。馆外与馆内值得各留一段时间。",
+      "en": "Start with the row of warehouse gables from the bridge. Inside, notice how the former industrial building accommodates works of different sizes. Allow time for both views.",
+      "de": "Beginne auf der Brücke mit der Reihe der Speichergiebel. Achte drinnen darauf, wie der Industriebau Werke unterschiedlicher Größe aufnimmt. Plane Zeit für beide Perspektiven ein."
+    },
+    "rating": null,
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "uebersee-museum",
@@ -928,7 +1692,41 @@
       "zh": "从中央车站主入口出到 Bahnhofsplatz，沿同侧步行区到 13 号。",
       "en": "Leave the main station for Bahnhofsplatz and follow the pedestrian area on the same side to number 13.",
       "de": "Verlasse den Hauptbahnhof zum Bahnhofsplatz und folge dem Fußgängerbereich auf derselben Seite bis Nummer 13."
-    }
+    },
+    "tagline": {
+      "zh": "中央车站旁的自然、贸易和世界文化展",
+      "en": "Nature, trade and world cultures by the main station",
+      "de": "Natur, Handel und Weltkulturen am Hauptbahnhof"
+    },
+    "durationMinutes": "60–120",
+    "localFaq": {
+      "zh": {
+        "question": "转车间隙怎么安排？",
+        "answer": "预留回车站及找站台的时间。馆内挑一片地区或一个主题，携带大件行李可先询问车站的寄存点。"
+      },
+      "en": {
+        "question": "How should I plan a visit between trains?",
+        "answer": "Allow time to return and find the platform. Choose one region or theme inside. With large luggage, check the station’s storage options first."
+      },
+      "de": {
+        "question": "Wie plane ich den Besuch beim Umsteigen?",
+        "answer": "Plane Rückweg und Gleissuche ein. Wähle im Museum eine Region oder ein Thema und prüfe bei großem Gepäck zuerst die Aufbewahrung am Bahnhof."
+      }
+    },
+    "features": {
+      "zh": "同一展区里，自然标本和人们实际使用的物件经常可以连着看。沿一个地区看过去，更容易理解展览讲述的联系。",
+      "en": "Look at specimens and the objects people used within a single section. Following one region makes the connections in the display easier to follow.",
+      "de": "Betrachte Präparate und Alltagsobjekte innerhalb eines Bereichs zusammen. Wenn du einer Region folgst, werden die Zusammenhänge der Ausstellung greifbarer."
+    },
+    "rating": {
+      "score": 4.3,
+      "count": 246,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d653996-Reviews-Ubersee_museum_Bremen-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "hauptbahnhof",
@@ -970,7 +1768,36 @@
       "zh": "从市场广场经 Schüsselkorb、Herdentor 向北走，过城壕后沿站前方向到历史站房。",
       "en": "Leave the square via Schüsselkorb and Herdentor, cross the moat and continue north towards the historic station building.",
       "de": "Gehe vom Markt über Schüsselkorb und Herdentor, quere den Graben und halte dich nach Norden zum historischen Bahnhof."
-    }
+    },
+    "tagline": {
+      "zh": "站前广场的大拱窗与砖石历史站房",
+      "en": "Great arched window on Bremen’s historic station",
+      "de": "Großes Bogenfenster am historischen Bahnhofsgebäude"
+    },
+    "durationMinutes": "10–20",
+    "localFaq": {
+      "zh": {
+        "question": "拍完站房怎样去老城？",
+        "answer": "从南侧 Bahnhofsplatz 沿 Herdentor 方向步行，过城壕后经 Schüsselkorb 接市场广场。"
+      },
+      "en": {
+        "question": "How do I reach the old town after seeing the station?",
+        "answer": "Leave Bahnhofsplatz to the south towards Herdentor, then cross the moat and continue via Schüsselkorb to Market Square."
+      },
+      "de": {
+        "question": "Wie komme ich nach dem Foto in die Altstadt?",
+        "answer": "Gehe vom südlichen Bahnhofsplatz Richtung Herdentor, quere den Graben und folge dem Schüsselkorb zum Marktplatz."
+      }
+    },
+    "features": {
+      "zh": "大拱窗适合从广场一侧留出距离看。走进大厅以后再看旅客如何分流到站台，旧建筑和现在的铁路日常就接在一起。",
+      "en": "Step back on the forecourt for the great arched window. Then look at the flow from the concourse to the platforms to see the old building in everyday use.",
+      "de": "Gehe auf dem Vorplatz für das große Bogenfenster etwas zurück. Beobachte danach die Wege aus der Halle zu den Gleisen und den Alltag im historischen Bau."
+    },
+    "rating": null,
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "buergerpark",
@@ -1012,7 +1839,45 @@
       "zh": "从 Hollerallee 入南门，沿林荫路到湖边，想走长线再向 Emmasee 方向延伸。",
       "en": "Enter from Hollerallee, follow the shaded path to the lake and extend towards Emmasee for a longer walk.",
       "de": "Betritt den Park an der Hollerallee und folge der Allee zum See. Für eine längere Runde gehst du weiter zum Emmasee."
-    }
+    },
+    "tagline": {
+      "zh": "林荫、水面与草地交替的市民公园",
+      "en": "Shaded avenues, water and lawns in the Bürgerpark",
+      "de": "Alleen, Wasser und Wiesen im Bürgerpark"
+    },
+    "durationMinutes": "45–90",
+    "localFaq": {
+      "zh": {
+        "question": "带孩子怎样安排短线？",
+        "answer": "从 Hollerallee 入园，先到湖边找水面与桥。孩子走累时原路折返，留有余力再往 Emmasee 去。"
+      },
+      "en": {
+        "question": "What makes a short walk with children?",
+        "answer": "Enter from Hollerallee and head for the lake and bridge. Retrace your steps when children tire, or continue towards Emmasee if they have energy."
+      },
+      "de": {
+        "question": "Welche kurze Runde passt mit Kindern?",
+        "answer": "Gehe von der Hollerallee zum Wasser und zur Brücke. Kehre bei Müdigkeit auf demselben Weg zurück oder verlängere zum Emmasee."
+      }
+    },
+    "features": {
+      "zh": "园路在水边、草坪和树荫间来回切换。短访先找湖岸与桥，长访再沿树道看不同开阔地之间怎样过渡。",
+      "en": "Paths alternate between shore, lawn and shade. Start with the lake edge and bridge on a short visit, or follow the shaded avenues between open spaces on a longer one.",
+      "de": "Die Wege wechseln zwischen Ufer, Wiesen und Schatten. Beginne kurz am See mit der Brücke oder folge für eine längere Runde den Alleen zwischen den Freiflächen."
+    },
+    "rating": {
+      "score": 4.7,
+      "count": 674,
+      "url": "https://www.tripadvisor.de/Attraction_Review-g187325-d6510909-Reviews-Burgerpark-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": {
+      "zh": "有游客特别喜欢水边步道与乘船体验，可把它们和草地散步分开安排时间。",
+      "en": "Visitors single out the waterside paths and boat rides. Allow separate time for a boat trip and a walk.",
+      "de": "Gäste erwähnen die Wege am Wasser und die Bootsfahrten. Für Spaziergang und Fahrt lohnt sich ein eigener Zeitplan."
+    },
+    "softHours": null
   },
   {
     "slug": "universum",
@@ -1054,6 +1919,60 @@
       "zh": "在大学方向电车站下车，沿 Wiener Straße 找银色建筑，从面向街道的游客入口入馆。",
       "en": "From the university tram stop, follow Wiener Straße towards the silver building and use the signed visitor entrance.",
       "de": "Gehe von der Straßenbahnhaltestelle an der Universität über die Wiener Straße zum silbernen Bau und nutze den ausgeschilderten Eingang."
+    },
+    "tagline": {
+      "zh": "银色外壳下的动手科学体验",
+      "en": "Hands-on science inside the silver shell",
+      "de": "Mitmachwissenschaft in der silbernen Hülle"
+    },
+    "durationMinutes": "60–120",
+    "localFaq": {
+      "zh": {
+        "question": "改展期间带孩子先玩什么？",
+        "answer": "2026 年 11 月 16 日至 2027 年 3 月 21 日，先看飞行特展，天晴再去户外区。常设展和 Milchstraße 儿童区在此期间关闭。"
+      },
+      "en": {
+        "question": "Where should children start during the refurbishment?",
+        "answer": "From 16 Nov 2026 to 21 Mar 2027, start with the flight exhibition and add the outdoor area in suitable weather. The permanent exhibition and Milchstraße children’s area are closed for this period."
+      },
+      "de": {
+        "question": "Womit beginnen Kinder während des Umbaus?",
+        "answer": "Beginnt vom 16.11.2026 bis 21.03.2027 mit der Sonderausstellung zum Fliegen und ergänzt bei passendem Wetter den Außenbereich. Dauerausstellung und Kinderbereich Milchstraße sind in dieser Zeit geschlossen."
+      }
+    },
+    "features": {
+      "zh": "银色科学中心的外壳是醒目的街区标记。看展时把多留的时间给可以实际操作的项目，亲子游可从孩子最感兴趣的内容开始。",
+      "en": "The silver shell is a neighbourhood landmark. Allow extra time for hands-on activities and start with what most interests the children in your group.",
+      "de": "Die silberne Hülle ist ein markanter Orientierungspunkt. Plane mehr Zeit für Mitmachangebote ein und starte mit dem Thema, das die Kinder am meisten interessiert."
+    },
+    "rating": {
+      "score": 4.5,
+      "count": 537,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d4163344-Reviews-Universum_Bremen-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": {
+      "url": "https://universum-bremen.de/",
+      "details": {
+        "zh": [
+          "周一至周五 09:00–18:00，周末和节假日 10:00–18:00。2026 年 11 月 16 日至 2027 年 3 月 21 日常设展和儿童区暂停开放，飞行特展与户外区开放",
+          "上述改展期间成人 €9、优惠票 €7，常规日票成人 €18、优惠票 €12"
+        ],
+        "en": [
+          "Mon–Fri 09:00–18:00, weekends and holidays 10:00–18:00. From 16 Nov 2026 to 21 Mar 2027, the permanent and children’s galleries close for refurbishment. The flight exhibition and outdoor area remain open",
+          "During refurbishment: adults €9, concessions €7. Standard day tickets: adults €18, concessions €12"
+        ],
+        "de": [
+          "Mo–Fr 9–18 Uhr, Wochenende und Feiertage 10–18 Uhr. Vom 16.11.2026 bis 21.03.2027 sind Dauer- und Kinderausstellung im Umbau. Sonderausstellung zum Fliegen und Außenbereich bleiben geöffnet",
+          "Während des Umbaus 9 €, ermäßigt 7 €. Reguläre Tageskarten 18 €, ermäßigt 12 €"
+        ]
+      }
+    },
+    "reviewSummary": null,
+    "softHours": {
+      "zh": "工作日 09:00–18:00，周末和节假日 10:00–18:00",
+      "en": "Weekdays 09:00–18:00, weekends and holidays 10:00–18:00",
+      "de": "Werktags Mo–Fr 9–18 Uhr, am Wochenende und an Feiertagen 10–18 Uhr"
     }
   },
   {
@@ -1096,7 +2015,57 @@
       "zh": "从 Focke-Museum 站到 Schwachhauser Heerstraße 240，先在入口找当天开放展览再进园。",
       "en": "From Focke-Museum stop, walk to Schwachhauser Heerstraße 240 and check the day’s displays at the entrance.",
       "de": "Gehe von der Haltestelle Focke-Museum zur Schwachhauser Heerstraße 240 und prüfe am Eingang die geöffneten Ausstellungen."
-    }
+    },
+    "tagline": {
+      "zh": "园地里的城市史展览和历史建筑",
+      "en": "City history and historic buildings in parkland",
+      "de": "Stadtgeschichte und historische Bauten im Museumspark"
+    },
+    "durationMinutes": "60–90",
+    "localFaq": {
+      "zh": {
+        "question": "现在想了解不来梅城市史该去哪里？",
+        "answer": "先在到访页面看当天开放的城市史专题展入口，再安排园内历史建筑。主楼常设展更新期间请按专题展走。"
+      },
+      "en": {
+        "question": "How can I explore Bremen’s history during the renovation?",
+        "answer": "Find the entrance for the current city-history exhibition in visitor information. Add the historic buildings in the grounds afterwards."
+      },
+      "de": {
+        "question": "Wie sehe ich während des Umbaus Bremer Stadtgeschichte?",
+        "answer": "Suche in den Besuchsinformationen den Zugang zur aktuellen Stadtgeschichte-Ausstellung und ergänze anschließend die historischen Gebäude im Park."
+      }
+    },
+    "features": {
+      "zh": "园内老建筑和现代展厅的尺度差异明显。先从园路把它们看成一组，再进当天开放的展厅理解城市的历史线索。",
+      "en": "The historic buildings and modern exhibition spaces have very different scales. See them together from the park paths before following Bremen’s story in the galleries open that day.",
+      "de": "Historische Gebäude und moderne Ausstellungsräume haben unterschiedliche Maßstäbe. Sieh sie zuerst gemeinsam vom Parkweg und verfolge dann Bremens Geschichte in den geöffneten Räumen."
+    },
+    "rating": {
+      "score": 4.2,
+      "count": 61,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d536470-Reviews-Focke_Museum-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": {
+      "url": "https://www.focke-museum.de/was-ist-los/playmobil/",
+      "details": {
+        "zh": [
+          "PLAYMOBIL 城市史展周四至周日 10:00–17:00，展至 2027 年 12 月 30 日。主楼常设展及开放式库房关闭至 2028 年",
+          "城市史展成人网上购票 €10、现场 €12。家庭票网上 €15、现场 €16"
+        ],
+        "en": [
+          "PLAYMOBIL city history exhibition Thu–Sun 10:00–17:00 through 30 Dec 2027. The main permanent display and open storage are closed until 2028",
+          "City history exhibition: adults €10 online or €12 at the museum. Family tickets €15 online or €16 at the museum"
+        ],
+        "de": [
+          "PLAYMOBIL-Stadtgeschichte Do–So 10–17 Uhr bis 30.12.2027. Dauerausstellung im Haupthaus und Schaumagazin bleiben bis 2028 geschlossen",
+          "Stadtgeschichte-Ausstellung: Erwachsene online 10 €, an der Kasse 12 €. Familien online 15 €, an der Kasse 16 €"
+        ]
+      }
+    },
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "rhododendron-park",
@@ -1138,7 +2107,57 @@
       "zh": "从 Bürgermeister-Spitta-Allee 站按地图步行至公园入口，沿花木步道走短环，再决定是否进入植物体验馆。",
       "en": "From Bürgermeister-Spitta-Allee stop, follow the map to the park entrance, walk a short loop and then decide whether to add botanika.",
       "de": "Gehe von der Haltestelle Bürgermeister-Spitta-Allee zum Parkeingang, drehe eine kurze Blütenrunde und entscheide danach über die botanika."
-    }
+    },
+    "tagline": {
+      "zh": "把花木收藏融入散步路线的公园",
+      "en": "Walking paths through a botanical collection",
+      "de": "Spazierwege durch eine botanische Sammlung"
+    },
+    "durationMinutes": "45–75",
+    "localFaq": {
+      "zh": {
+        "question": "杜鹃花公园和植物体验馆是一张票吗？",
+        "answer": "公园免费，室内的 botanika 有独立入口和门票。只想赏花可沿户外园路走一圈。"
+      },
+      "en": {
+        "question": "Does one ticket cover the park and botanika?",
+        "answer": "The park is free. The indoor botanika has its own entrance and ticket. Stay on the outdoor paths for a flower walk."
+      },
+      "de": {
+        "question": "Brauche ich eine gemeinsame Karte für Park und botanika?",
+        "answer": "Der Park ist kostenlos. Die botanika hat einen eigenen Eingang und Eintritt. Für die Blütenrunde genügen die Wege im Freien."
+      }
+    },
+    "features": {
+      "zh": "花丛随园路展开，能从旁边比较花形、高低与色彩。花期之外，观察林缘与开敞种植区之间的变化。",
+      "en": "The beds open out along the paths, where you can compare flower shape, height and colour. Outside flowering season compare the woodland edges and open planting areas.",
+      "de": "An den Wegen öffnen sich die Beete mit unterschiedlichen Blütenformen, Höhen und Farben. Außerhalb der Blütezeit lohnt der Vergleich von Gehölzrand und offenen Pflanzflächen."
+    },
+    "rating": {
+      "score": 4.7,
+      "count": 218,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d5062028-Reviews-Rhododendron_Park_Bremen-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": {
+      "url": "https://www.rhododendronparkbremen.de/besucher-infos/",
+      "details": {
+        "zh": [
+          "公园全年 07:00–22:30 可进入，各分区另有时段",
+          "户外公园免费，室内 botanika 单独售票"
+        ],
+        "en": [
+          "Park access 07:00–22:30 year-round. Individual areas keep separate hours",
+          "Park entry is free. The indoor botanika requires a separate ticket"
+        ],
+        "de": [
+          "Park ganzjährig 7–22:30 Uhr zugänglich. Einzelne Bereiche haben eigene Zeiten",
+          "Der Park ist kostenlos. Die botanika hat einen eigenen Eintritt"
+        ]
+      }
+    },
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "botanika",
@@ -1180,7 +2199,57 @@
       "zh": "从 Deliusweg 进入杜鹃花公园后循室内馆指示去售票入口，出来仍可沿园路折回车站。",
       "en": "Enter the Rhododendron Park from Deliusweg, follow signs to the indoor ticket entrance, then return along the park paths.",
       "de": "Gehe vom Deliusweg in den Rhododendron-Park, folge der Beschilderung zum Eingang und kehre über die Parkwege zurück."
-    }
+    },
+    "tagline": {
+      "zh": "从日本园穿行至热带植物温室",
+      "en": "From the Japanese garden to tropical glasshouses",
+      "de": "Vom Japanischen Garten in die tropischen Gewächshäuser"
+    },
+    "durationMinutes": "75–120",
+    "localFaq": {
+      "zh": {
+        "question": "下雨还值得专程来吗？",
+        "answer": "值得。把日本园、热带温室和探索展项接成室内路线，公园的户外部分留给放晴之后。"
+      },
+      "en": {
+        "question": "Is it worth coming in the rain?",
+        "answer": "Yes. Link the Japanese garden, tropical glasshouses and hands-on exhibits indoors. Save the park paths for clear weather."
+      },
+      "de": {
+        "question": "Lohnt sich der Besuch bei Regen?",
+        "answer": "Ja. Verbinde Japanischen Garten, Tropenhäuser und Mitmachstationen drinnen. Die Parkwege kannst du bei trockenem Wetter ergänzen."
+      }
+    },
+    "features": {
+      "zh": "从较开阔的日本园走向热带温室，光线、湿度与植物层次都会变化。在两处分别停一会，更能感觉室内路线的变化。",
+      "en": "From the more open Japanese garden into the tropical glasshouses, the light, moisture and plant layers change. Stop in both to notice the shift.",
+      "de": "Vom offenen Japanischen Garten zu den Tropenhäusern verändern sich Licht, Feuchte und Pflanzenschichten. Halte in beiden Bereichen kurz inne."
+    },
+    "rating": {
+      "score": 4.4,
+      "count": 102,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d2036435-Reviews-Botanika-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": {
+      "url": "https://www.botanika-bremen.de/service.html",
+      "details": {
+        "zh": [
+          "周一至周五 09:00–18:00，周末和节假日 10:00–18:00",
+          "成人 €14.50，4–17 岁 €9.50，0–3 岁免费"
+        ],
+        "en": [
+          "Mon–Fri 09:00–18:00, weekends and holidays 10:00–18:00",
+          "Adults €14.50, ages 4–17 €9.50, ages 0–3 free"
+        ],
+        "de": [
+          "Mo–Fr 9–18 Uhr, am Wochenende und an Feiertagen 10–18 Uhr",
+          "Erwachsene 14,50 €, 4–17 Jahre 9,50 €, 0–3 Jahre frei"
+        ]
+      }
+    },
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "speicher-xi",
@@ -1222,7 +2291,41 @@
       "zh": "从 Waller Ring 一带沿公共路走向 Am Speicher XI，在长砖仓库 1 号找博物馆入口。",
       "en": "From the Waller Ring area, follow public streets to Am Speicher XI and find the museum at number 1 in the long brick warehouse.",
       "de": "Gehe vom Waller Ring über die öffentlichen Straßen zum Speicher XI. Der Museumseingang ist an Nummer 1 des langen Backsteinbaus."
-    }
+    },
+    "tagline": {
+      "zh": "老港长砖仓库里的装卸与工人故事",
+      "en": "Cargo and dockworkers’ stories in a long brick warehouse",
+      "de": "Ladung und Hafenarbeit im langen Backsteinspeicher"
+    },
+    "durationMinutes": "50–90",
+    "localFaq": {
+      "zh": {
+        "question": "短访先看哪一段？",
+        "answer": "从港口地图起步，再跟着货物从船到仓库的过程找装卸工具和工人故事。"
+      },
+      "en": {
+        "question": "Where should I start on a short visit?",
+        "answer": "Start at the harbour map, then follow the cargo from ship to warehouse and look for dock tools and workers’ stories."
+      },
+      "de": {
+        "question": "Wo beginne ich bei einem kurzen Besuch?",
+        "answer": "Beginne beim Hafenplan, folge der Ladung vom Schiff zum Speicher und achte auf Geräte und Geschichten der Hafenarbeiter."
+      }
+    },
+    "features": {
+      "zh": "连排窗洞能帮你看清仓库的长度。进馆后找装卸工具与港口地图，比较靠岸、卸货和库内存放是怎样接起来的。",
+      "en": "The repeating windows make the warehouse’s length easy to read. Inside, use dock tools and maps to connect berthing, unloading and storage.",
+      "de": "Die Fensterreihe zeigt die Länge des Speichers. Drinnen verbinden Hafengeräte und Karten das Anlegen, Entladen und Einlagern."
+    },
+    "rating": {
+      "score": 4.3,
+      "count": 31,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d6276391-Reviews-Hafenmuseum-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "schloss-schoenebeck",
@@ -1263,7 +2366,45 @@
       "zh": "从 Bremen-Schönebeck 车站按地图走到 Im Dorfe，先看池边外景，再到城堡入口。",
       "en": "From Bremen-Schönebeck station, follow the map to Im Dorfe, stop by the pond and then go to the castle entrance.",
       "de": "Folge vom Bahnhof Bremen-Schönebeck der Karte nach Im Dorfe, halte am Teich und gehe dann zum Eingang."
-    }
+    },
+    "tagline": {
+      "zh": "池畔旧庄园和北不来梅地方史",
+      "en": "Pondside manor and local history of Bremen’s north",
+      "de": "Gutshaus am Teich und Geschichte von Bremen-Nord"
+    },
+    "durationMinutes": "45–75",
+    "localFaq": {
+      "zh": {
+        "question": "与老城连游该从哪儿留出时间？",
+        "answer": "把往返区域列车和从 Bremen-Schönebeck 到城堡的步行都算进去，进馆优先对照开门时段。"
+      },
+      "en": {
+        "question": "How much travel should I allow from the old town?",
+        "answer": "Allow for the regional train both ways and the walk from Bremen-Schönebeck. Plan around the museum’s short opening window."
+      },
+      "de": {
+        "question": "Was muss ich bei der Anreise aus der Altstadt einplanen?",
+        "answer": "Plane Regionalzug und Fußweg ab Bremen-Schönebeck jeweils hin und zurück ein. Richte dich nach dem kurzen Öffnungsfenster des Museums."
+      }
+    },
+    "features": {
+      "zh": "沿池边看庄园的整体比例，再走到近处观察窗列和入口。室内地方史内容可和周边费格萨克的航运背景一起看。",
+      "en": "Compare the manor’s proportions from the pond, then approach to see the windows and entrance. Link the local-history displays with Vegesack’s shipping background.",
+      "de": "Betrachte die Proportionen des Gutshauses vom Teich und gehe dann zu Fenstern und Eingang. Verbinde die Ortsgeschichte mit dem Schifffahrtshintergrund Vegesacks."
+    },
+    "rating": {
+      "score": 3.9,
+      "count": 10,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d653993-Reviews-Heimatmuseum_Schloss_Schonebeck-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": {
+      "zh": "游客提到庄园环境和馆内志愿者，时间充足时可把池边散步和馆内展览一起安排。",
+      "en": "Visitors mention the setting and the museum volunteers. Leave time for both the pond and the exhibitions.",
+      "de": "Gäste erwähnen die Lage und das ehrenamtliche Team. Plane Zeit für Teich und Ausstellung ein."
+    },
+    "softHours": null
   },
   {
     "slug": "knoops-park",
@@ -1304,7 +2445,41 @@
       "zh": "从 St. Magnus 车站前往 Auf dem Hohen Ufer，从上层入口进园，想接河岸再选择下坡路。",
       "en": "From St. Magnus station reach Auf dem Hohen Ufer, enter at the upper level and choose a downhill path if continuing to the river.",
       "de": "Gehe vom Bahnhof St. Magnus zum Hohen Ufer. Beginne oben im Park und wähle bei Bedarf einen Weg hinunter zur Lesum."
-    }
+    },
+    "tagline": {
+      "zh": "从林地高处望向莱苏姆河的风景园",
+      "en": "Landscape park above the Lesum",
+      "de": "Landschaftspark am Hang zur Lesum"
+    },
+    "durationMinutes": "40–75",
+    "localFaq": {
+      "zh": {
+        "question": "不想上下坡怎么逛？",
+        "answer": "从 Auf dem Hohen Ufer 的上层园路进出，沿草坪和林缘走一小圈，把下河岸的一段留给长路线。"
+      },
+      "en": {
+        "question": "How can I limit the slopes?",
+        "answer": "Enter and leave from the upper paths by Auf dem Hohen Ufer. Loop around the lawns and woodland edge and save the descent for a longer walk."
+      },
+      "de": {
+        "question": "Wie vermeide ich größere Steigungen?",
+        "answer": "Nutze die oberen Wege am Hohen Ufer. Drehe eine Runde zwischen Wiesen und Waldrand und spare den Abstieg für eine längere Tour auf."
+      }
+    },
+    "features": {
+      "zh": "上层园路适合看林缘和草坪，沿坡往下时视线逐渐穿过树木打开。走到能看到莱苏姆河的位置再选择折返或沿河走。",
+      "en": "The upper paths look across woodland margins and lawns. Views open between the trees on the way down. Once you see the Lesum, decide whether to turn or extend along the river.",
+      "de": "Oben siehst du Gehölzränder und Wiesen. Hangabwärts öffnen sich Blicke zwischen den Bäumen. An der Lesum kannst du umkehren oder den Uferweg ergänzen."
+    },
+    "rating": {
+      "score": 4.6,
+      "count": 45,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d6652151-Reviews-Knoops_Park-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "kulturzentrum-schlachthof",
@@ -1346,7 +2521,41 @@
       "zh": "从中央车站北出口向 Findorffstraße 走，到 51 号的砖楼和烟囱旁找演出厅。",
       "en": "Use the main station’s north exit towards Findorffstraße and find the venue by the brick building and chimney at number 51.",
       "de": "Nimm den Nordausgang des Hauptbahnhofs zur Findorffstraße und suche den Saal an Backsteinbau und Schornstein bei Nummer 51."
-    }
+    },
+    "tagline": {
+      "zh": "旧工业砖楼与当代演出场地",
+      "en": "Industrial brickwork and a live events venue",
+      "de": "Industriebackstein und heutige Veranstaltungsräume"
+    },
+    "durationMinutes": "15–25",
+    "localFaq": {
+      "zh": {
+        "question": "从中央车站哪边出站更顺路？",
+        "answer": "走北出口，向 Findorffstraße 的砖楼和烟囱靠近。看演出时在院内再认对应场地。"
+      },
+      "en": {
+        "question": "Which station exit should I use?",
+        "answer": "Take the north exit towards the brick building and chimney on Findorffstraße. Match your event to its hall when you arrive."
+      },
+      "de": {
+        "question": "Welcher Bahnhofsausgang ist günstiger?",
+        "answer": "Nimm den Nordausgang zur Findorffstraße mit Backsteinbau und Schornstein. Suche vor Ort den passenden Saal für deine Veranstaltung."
+      }
+    },
+    "features": {
+      "zh": "烟囱、塔楼与红砖墙保留了旧厂区的轮廓。先在公共广场认出这些构件，再找海报和演出入口。",
+      "en": "The chimney, tower and brickwork retain the industrial outline. Identify them from the public square before looking for posters and the event entrance.",
+      "de": "Schornstein, Turm und Backsteinwände erhalten den Industriecharakter. Erkenne sie vom öffentlichen Platz und suche dann nach Plakaten und Einlass."
+    },
+    "rating": {
+      "score": 4.7,
+      "count": 6,
+      "url": "https://www.tripadvisor.de/Attraction_Review-g187325-d9841532-Reviews-Kulturzentrum_Schlachthof-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "sendesaal",
@@ -1388,7 +2597,41 @@
       "zh": "从 Bürgermeister-Spitta-Allee 站沿同名道路去 45 号，从临街公共入口进场。",
       "en": "From the stop on Bürgermeister-Spitta-Allee, follow the avenue to number 45 and use the public entrance.",
       "de": "Folge von der Haltestelle Bürgermeister-Spitta-Allee der Straße bis Nummer 45 und nutze den öffentlichen Eingang."
-    }
+    },
+    "tagline": {
+      "zh": "原广播录音空间里的现场音乐",
+      "en": "Live music in a former broadcasting hall",
+      "de": "Live-Musik im früheren Rundfunksaal"
+    },
+    "durationMinutes": "10–20",
+    "localFaq": {
+      "zh": {
+        "question": "散步拍外观和进场听演出怎样区分？",
+        "answer": "外观从临街入口短停。听音乐则先选节目，核对入场和演出结束时间，再规划返程。"
+      },
+      "en": {
+        "question": "How does an exterior stop differ from a concert visit?",
+        "answer": "Stop briefly by the street entrance for the exterior. For a concert, choose the programme and check doors and finish time before planning the return."
+      },
+      "de": {
+        "question": "Wie unterscheiden sich Außenansicht und Konzertbesuch?",
+        "answer": "Für die Außenansicht genügt der Eingang an der Straße. Prüfe für ein Konzert Programm, Einlass und Ende, bevor du die Rückfahrt planst."
+      }
+    },
+    "features": {
+      "zh": "临街的砖墙与上部玻璃让外观很容易辨认。听室内乐时，可以把注意力放在不同音色如何从舞台传到座席。",
+      "en": "Street-facing brick under the upper glazing makes the hall recognisable. At a chamber concert, listen to how different timbres carry from the stage to the seats.",
+      "de": "Straßenseitiger Backstein unter der Verglasung macht den Saal erkennbar. Achte bei Kammermusik darauf, wie die verschiedenen Klangfarben von der Bühne zum Sitz gelangen."
+    },
+    "rating": {
+      "score": 4.8,
+      "count": 4,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d2153209-Reviews-Sendesaal-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "st-stephani",
@@ -1430,7 +2673,41 @@
       "zh": "从 Schlachte 西行，在 Stephaniviertel 从河边转入 Stephanikirchhof，再走到教堂正面。",
       "en": "Walk west from Schlachte, leave the river in Stephaniviertel for Stephanikirchhof and approach the front of the church.",
       "de": "Gehe von der Schlachte nach Westen, biege im Stephaniviertel vom Ufer zum Stephanikirchhof ab und gehe zur Kirchenfront."
-    }
+    },
+    "tagline": {
+      "zh": "老城西端教堂里的展览和音乐",
+      "en": "Exhibitions and music in a church at the old town’s west end",
+      "de": "Ausstellungen und Musik in der Kirche im Westen der Altstadt"
+    },
+    "durationMinutes": "15–30",
+    "localFaq": {
+      "zh": {
+        "question": "没赶上室内活动怎么继续走？",
+        "answer": "在 Stephanikirchhof 看塔楼与教堂外观，再沿河向东走回施拉赫特。"
+      },
+      "en": {
+        "question": "Where can I go between indoor events?",
+        "answer": "See the tower and exterior from Stephanikirchhof, then follow the river east to Schlachte."
+      },
+      "de": {
+        "question": "Wohin gehe ich zwischen Veranstaltungen?",
+        "answer": "Sieh dir am Stephanikirchhof Turm und Außenbau an und folge danach der Weser ostwärts zur Schlachte."
+      }
+    },
+    "features": {
+      "zh": "从广场看教堂塔与侧墙，再走一段到威悉河看它如何进入西部河岸的天际线。室内节目适合另留一段时间。",
+      "en": "See the tower and side wall from the church square, then walk to the Weser to place them in the western riverside skyline. Allow separate time for an indoor event.",
+      "de": "Schau vom Kirchhof auf Turm und Seitenwand und gehe zur Weser, um die Kirche in der westlichen Ufersilhouette zu sehen. Plane für eine Veranstaltung drinnen eigene Zeit ein."
+    },
+    "rating": {
+      "score": 3.8,
+      "count": 5,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d10481910-Reviews-Kulturkirche_St_Stephani-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "bremer-geschichtenhaus",
@@ -1472,7 +2749,57 @@
       "zh": "从 Domsheide 经 Lange Wieren 入施诺尔，在 Wüstestätte 10 号停下找红色入口。",
       "en": "From Domsheide enter Schnoor through Lange Wieren and look for the red entrance at Wüstestätte 10.",
       "de": "Gehe von Domsheide über Lange Wieren in den Schnoor und suche den roten Eingang an der Wüstestätte 10."
-    }
+    },
+    "tagline": {
+      "zh": "施诺尔巷内的城市历史人物演绎",
+      "en": "Bremen’s history told in character in a Schnoor lane",
+      "de": "Bremer Geschichte mit historischen Figuren im Schnoor"
+    },
+    "durationMinutes": "45–75",
+    "localFaq": {
+      "zh": {
+        "question": "带孩子前要看场次的什么信息？",
+        "answer": "先看演绎语言和开场时间。耐心有限时就先看一场，结束后再走施诺尔小巷。"
+      },
+      "en": {
+        "question": "What should I check before bringing children?",
+        "answer": "Look at the performance language and start time. Choose one session and walk through the Schnoor lanes afterwards."
+      },
+      "de": {
+        "question": "Was prüfe ich vor dem Besuch mit Kindern?",
+        "answer": "Schau zuerst nach Sprache und Beginn. Plane eine Vorstellung und gehe danach durch die Schnoorgassen."
+      }
+    },
+    "features": {
+      "zh": "窄巷、红色门面与室内人物演绎构成这一站。出门后留意石板路和近处山墙，能把听到的城市生活放回街区尺度中。",
+      "en": "The narrow lane, red frontage and in-character performances belong to the same stop. Afterwards the cobbles and nearby gables put the stories back into the scale of the neighbourhood.",
+      "de": "Enge Gasse, rote Fassade und historische Figuren gehören zu diesem Halt. Pflaster und Giebel draußen geben den Geschichten danach ihren räumlichen Rahmen."
+    },
+    "rating": {
+      "score": 4.7,
+      "count": 181,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d2522800-Reviews-Bremer_Geschichtenhaus-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": {
+      "url": "https://bremer-geschichtenhaus.de/gaesteinfos/preise/",
+      "details": {
+        "zh": [
+          "周二至周五 11:00–17:00，周末 11:30–17:00，周一闭馆。末场导览 16:00，周二普通导览 12:00 起",
+          "成人 €11.80，未满 16 岁 €5，家庭票 €19.80"
+        ],
+        "en": [
+          "Tue–Fri 11:00–17:00, Sat–Sun 11:30–17:00, closed Mon. Last tour at 16:00. General tours start at noon on Tuesdays",
+          "Adults €11.80, under-16s €5, family ticket €19.80"
+        ],
+        "de": [
+          "Di–Fr 11–17 Uhr, Sa–So 11:30–17 Uhr, Mo geschlossen. Letzte Führung um 16 Uhr. Di allgemeine Führungen ab 12 Uhr",
+          "Erwachsene 11,80 €, Kinder unter 16 Jahren 5 €, Familien 19,80 €"
+        ]
+      }
+    },
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "wasserturm-auf-dem-werder",
@@ -1521,7 +2848,36 @@
       "zh": "过 Wilhelm-Kaisen-Brücke 到泰尔霍夫南侧，沿 Werderstraße 向东从公共路看塔，沿河步道折返。",
       "en": "Cross Wilhelm-Kaisen-Brücke to the south side of Teerhof, follow Werderstraße east to see the tower from the street, and return along the river.",
       "de": "Überquere die Wilhelm-Kaisen-Brücke zur Südseite des Teerhofs und folge der Werderstraße ostwärts zur Außenansicht. Am Wasser geht es zurück."
-    }
+    },
+    "tagline": {
+      "zh": "威悉河半岛上的城堡式老水塔",
+      "en": "Castle-like water tower on the Weser peninsula",
+      "de": "Burgartiger Wasserturm auf der Weserhalbinsel"
+    },
+    "durationMinutes": "15–25",
+    "localFaq": {
+      "zh": {
+        "question": "看水塔一定要走进塔旁吗？",
+        "answer": "从 Werderstraße 公共道路便能看出宽阔塔身和顶部轮廓，经过改建区时沿公共通道走。"
+      },
+      "en": {
+        "question": "Do I need to go right up to the tower?",
+        "answer": "The public Werderstraße gives a view of the broad tower and roofline. Follow public access around the redevelopment area."
+      },
+      "de": {
+        "question": "Muss ich direkt bis zum Turm gehen?",
+        "answer": "Von der öffentlichen Werderstraße siehst du den breiten Baukörper und die Dachlinie. Bleib im Umfeld des Umbaus auf öffentlichen Wegen."
+      }
+    },
+    "features": {
+      "zh": "宽塔体与装饰性的顶部轮廓像一座小型城堡。沿公共道路改变角度，可以同时辨认轮廓和周边半岛街景。",
+      "en": "The broad body and ornamented roofline suggest a small castle. Change your angle from the public street to bring the silhouette and peninsula streetscape together.",
+      "de": "Der breite Baukörper und die verzierte Dachlinie erinnern an eine kleine Burg. Wechsle auf öffentlichen Wegen den Blickwinkel auf Turm und Straßenraum."
+    },
+    "rating": null,
+    "practical": null,
+    "reviewSummary": null,
+    "softHours": null
   },
   {
     "slug": "weserstadion",
@@ -1562,6 +2918,44 @@
       "zh": "从 Osterdeich 沿堤走向体育场屋顶，比赛日到场后按票面区号转去相应看台。",
       "en": "Follow Osterdeich along the embankment towards the stadium roof and turn to the stand shown on your match ticket.",
       "de": "Folge dem Osterdeich bis zum Stadiondach und gehe am Spieltag zum Block auf deiner Eintrittskarte."
-    }
+    },
+    "tagline": {
+      "zh": "从 Osterdeich 堤顶看威悉球场",
+      "en": "Weser stadium roof from the Osterdeich embankment",
+      "de": "Weserstadion von der Osterdeich-Krone"
+    },
+    "durationMinutes": "20–35",
+    "localFaq": {
+      "zh": {
+        "question": "普通散步和比赛日怎么走？",
+        "answer": "平日沿堤看到屋顶后折返或接河岸。比赛日按票面看台区找入口，并多留返程时间。"
+      },
+      "en": {
+        "question": "How does a match-day route differ from a normal walk?",
+        "answer": "On other days, walk the dike to see the roof and then turn back or continue along the river. On match days, use the entrance on your ticket and allow more return time."
+      },
+      "de": {
+        "question": "Wie unterscheidet sich der Weg am Spieltag?",
+        "answer": "Beim Spaziergang gehst du auf dem Deich bis zum Blick aufs Dach und dann am Ufer weiter oder zurück. Am Spieltag folgst du der Karte zum Block und planst mehr Rückfahrzeit."
+      }
+    },
+    "features": {
+      "zh": "堤顶能先看到体育场的屋顶和河流，再走近辨认各看台入口。这样既能读懂球场的位置，也方便比赛日找路。",
+      "en": "The dike gives the first view of the stadium roof and river. Closer up, identify the stand entrances. This explains the siting and makes match-day wayfinding easier.",
+      "de": "Von der Deichkrone siehst du zuerst Stadiondach und Fluss. Aus der Nähe erkennst du die Blockeingänge. Das erklärt den Standort und erleichtert die Orientierung am Spieltag."
+    },
+    "rating": {
+      "score": 4.2,
+      "count": 149,
+      "url": "https://www.tripadvisor.com/Attraction_Review-g187325-d1167526-Reviews-Weser_Stadium-Bremen.html",
+      "recorded": "2026-12-04"
+    },
+    "practical": null,
+    "reviewSummary": {
+      "zh": "有游客专程参加球场导览，也有人分享家庭参观照片。想进场时可先看导览和赛程。",
+      "en": "Some visitors came for a stadium tour, and others shared family photos. Check tours and fixtures when planning an indoor visit.",
+      "de": "Einige Gäste kamen zur Stadionführung, andere teilten Familienfotos. Prüfe für einen Besuch im Stadion Führungen und Spielplan."
+    },
+    "softHours": null
   }
 ]
