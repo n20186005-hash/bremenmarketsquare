@@ -9,7 +9,7 @@
     "address": "Am Markt 21, 28195 Bremen",
     "stop": "Domsheide",
     "kind": "tour",
-    "operator": "Freie Hansestadt Bremen",
+    "operator": "Senatskanzlei Bremen",
     "source": "https://www.bremen.eu/tourism/sights/world-heritage-town-hall-and-roland",
     "text": {
       "zh": "从广场中央看威悉文艺复兴式立面，再绕到西侧找城市乐师。上层大厅的参观随导览进行，想进室内可先选场次。",
@@ -28,6 +28,24 @@
       "zh": "在广场南侧取广角，把整排拱廊和屋顶山墙拍进去。接着从侧面绕向 Domshof，看老市政厅与新市政厅之间的建筑变化。",
       "en": "Use a wide angle from the south side of the square to fit the arcades and roof gables. Then go round towards Domshof to see where the historic Town Hall meets the newer building.",
       "de": "Fotografiere die Arkaden und Dachgiebel mit Weitwinkel von der Südseite des Markts. Gehe dann zum Domshof und achte auf den Übergang vom Alten zum Neuen Rathaus."
+    },
+    "history": {
+      "zh": "中世纪的哥特式市政厅后来加建了威悉文艺复兴式广场立面。先找底部连拱与石柱，再抬头看高出屋檐的山墙。若参加导览，把外墙观察放在入场之前，再到上层大厅看市政礼仪空间。",
+      "en": "The Gothic town hall acquired its Weser Renaissance market façade centuries later. Follow the arcades and stone piers up to the gables rising above the eaves. On a guided visit, see the façade first and then the ceremonial Upper Hall.",
+      "de": "Das gotische Rathaus erhielt später seine Marktfassade im Stil der Weserrenaissance. Folge den Arkaden und Steinpfeilern hinauf zu den Giebeln über der Traufe. Bei einer Führung bietet sich zuerst die Fassade und danach die repräsentative Obere Halle an."
+    },
+    "management": {
+      "url": "https://www.rathaus.bremen.de/history-and-architecture-2309",
+      "text": {
+        "zh": "不来梅参议院办公厅负责市政厅的管理。室内参观由城市导览服务安排。",
+        "en": "Bremen’s Senate Chancellery is responsible for the Town Hall. Indoor visits run through the city tour service.",
+        "de": "Die Senatskanzlei Bremen ist für das Rathaus zuständig. Innenbesuche laufen über die Stadtführungen."
+      }
+    },
+    "route": {
+      "zh": "从罗兰像走到广场南缘看正立面，再绕市政厅西端去城市乐师雕像。",
+      "en": "Walk from the Roland to the south edge of the square for the façade and go round the west end to the Town Musicians.",
+      "de": "Gehe vom Roland zum südlichen Platzrand und dann an der Westseite des Rathauses zu den Stadtmusikanten."
     }
   },
   {
@@ -59,6 +77,17 @@
       "zh": "先退到广场中间拍全身和身后的立面，再走近看剑、盾与脚下的小人像。市场搭棚时从侧边找完整视线。",
       "en": "Start in the middle of the square to get the whole figure and the façades behind it. Then get closer for the sword, shield and small figure at his feet. When stalls are up, look for a clear angle from the side.",
       "de": "Gehe für die ganze Figur und die Fassaden dahinter zuerst in die Platzmitte. Aus der Nähe siehst du Schwert, Schild und die kleine Figur zu Füßen des Rolands. Bei Marktständen ist die Seitenansicht oft freier."
+    },
+    "history": {
+      "zh": "1404 年立起的石像把城市权利化为广场上的公共标志。近看盾上的帝国鹰，再退到能把市政厅同框的位置，就能读出这两处世界遗产为何要一起看。",
+      "en": "The stone figure erected in 1404 made Bremen’s civic rights visible in its main square. Look closely at the imperial eagle on the shield, then frame the figure with the Town Hall to see why the two are listed together.",
+      "de": "Die 1404 errichtete Steinfigur machte Bremens Stadtrechte auf dem Markt sichtbar. Betrachte den Reichsadler auf dem Schild und nimm den Roland danach gemeinsam mit dem Rathaus ins Bild."
+    },
+    "management": null,
+    "route": {
+      "zh": "从电车站朝大教堂走，跨到市政厅前的广场，在商会大楼对面找石像。",
+      "en": "Walk from the tram stop towards the cathedral and cross into the square. Find the figure opposite the merchants’ hall.",
+      "de": "Gehe von der Haltestelle zum Dom und auf den Marktplatz. Die Figur steht gegenüber dem Schütting."
     }
   },
   {
@@ -90,6 +119,17 @@
       "zh": "背靠市政厅西侧的砖墙取竖幅。最上方公鸡容易被裁掉，等合照队伍换人时再举相机。",
       "en": "Frame vertically with the brick wall of the Town Hall behind the statue. Leave space for the rooster and wait for a gap between groups taking portraits.",
       "de": "Wähle ein Hochformat mit der Backsteinwand des Rathauses im Hintergrund. Lass oben Platz für den Hahn und warte auf eine Lücke zwischen den Fotogruppen."
+    },
+    "history": {
+      "zh": "格哈德·马克斯把格林童话中四只动物叠成窄而高的铜像，1953 年立在这里。从正面认出每只动物后，换到侧面看爪子与背部如何承托上一层。",
+      "en": "Gerhard Marcks turned the four animals of the Grimm tale into a tall, narrow bronze erected here in 1953. Identify each animal from the front, then look from the side to see how paws and backs support the next tier.",
+      "de": "Gerhard Marcks stapelte die vier Tiere des Grimm-Märchens zu einer schmalen Bronze, die hier seit 1953 steht. Erkenne die Tiere von vorn und schau seitlich, wie Pfoten und Rücken die nächste Figur tragen."
+    },
+    "management": null,
+    "route": {
+      "zh": "从罗兰像向市政厅西端走，转入圣母教堂广场前先在砖墙旁找雕像。",
+      "en": "From Roland, follow the Town Hall to its west end and look for the bronze beside the brick wall before the church square.",
+      "de": "Gehe vom Roland zum Westende des Rathauses. Die Bronze steht vor dem Kirchhof an der Backsteinwand."
     }
   },
   {
@@ -121,6 +161,17 @@
       "zh": "在 Domshof 靠外缘用竖幅拍双塔。进教堂后先在中殿看纵深，再沿允许通行的侧廊观察拱顶与窗户。",
       "en": "Frame both towers vertically from the edge of Domshof. Inside, start with the long view down the nave, then look at the vaults and windows from an open aisle.",
       "de": "Nimm beide Türme vom Rand des Domshofs im Hochformat auf. Drinnen lohnt zuerst der Längsblick durchs Mittelschiff, danach der Blick auf Gewölbe und Fenster vom zugänglichen Seitenschiff."
+    },
+    "history": {
+      "zh": "大教堂的外观记录了中世纪建造与后世修复的不同阶段。从广场上的双塔进入内部时，留意中殿高窗与拱线的节奏，再和低矮、光线更暗的地下空间对照。",
+      "en": "Medieval construction and later restoration both left their mark on the cathedral. From the twin towers, go inside to follow the rhythm of the nave windows and arches, then compare it with the lower, darker spaces below.",
+      "de": "Mittelalterlicher Bau und spätere Restaurierungen prägen den Dom. Gehe von den Doppeltürmen ins Mittelschiff zu den hohen Fenstern und Bogenlinien und vergleiche sie mit den niedrigeren, dunkleren Räumen darunter."
+    },
+    "management": null,
+    "route": {
+      "zh": "从 Domsheide 沿 Sandstraße 走到教堂北侧，先在 Domshof 看双塔，再按当天指示进堂。",
+      "en": "Follow Sandstraße from Domsheide to the cathedral’s north side, view the towers from Domshof and follow signs to the visitor entrance.",
+      "de": "Folge von Domsheide der Sandstraße zur Nordseite. Schau vom Domshof zu den Türmen und folge den Hinweisen zum Eingang."
     }
   },
   {
@@ -152,6 +203,17 @@
       "zh": "先拍对称的正立面，再用中焦看大门上方的铭文。和广场对面的市政厅一起看，两座建筑正好讲出市民与商人的不同历史。",
       "en": "Take a straight-on façade photo first, then use a tighter frame for the inscription above the portal. Compare the merchant hall with the Town Hall across the square.",
       "de": "Fotografiere die Fassade frontal und danach die Inschrift über dem Portal in einem engeren Ausschnitt. Vergleiche das Kaufmannshaus mit dem gegenüberliegenden Rathaus."
+    },
+    "history": {
+      "zh": "这座商人会馆在 16 世纪成形，后来发展为商会所在地。广场上的视角适合比较分层窗列、石雕与门上铭文，再对照市政厅更密集的拱廊。",
+      "en": "The merchants’ hall took shape in the 16th century and later became the Chamber of Commerce’s home. Compare the layered windows, stone carving and inscription with the denser arcades across the square.",
+      "de": "Das Kaufmannshaus entstand im 16. Jahrhundert und wurde später Sitz der Handelskammer. Vergleiche die gestaffelten Fenster, Steinmetzarbeiten und Inschrift mit der dichten Arkadenreihe des Rathauses."
+    },
+    "management": null,
+    "route": {
+      "zh": "从市场广场中央向南侧的阶梯山墙走，沿广场边缘再接贝特歇尔街入口。",
+      "en": "Head from the middle of the square to the stepped gable on the south side, then follow the edge to Böttcherstraße.",
+      "de": "Gehe von der Platzmitte zum Staffelgiebel auf der Südseite und dann am Rand zum Eingang der Böttcherstraße."
     }
   },
   {
@@ -183,6 +245,17 @@
       "zh": "从花市一侧的空处拍教堂外轮廓。看彩窗时先站远一点看成片色块，再靠近看线条，礼拜时避免使用闪光灯。",
       "en": "Frame the church from a clear spot on the flower-market side. Inside, step back for the colour fields in the glass and move closer for the lines. Keep the flash off during worship.",
       "de": "Fotografiere die Kirche von einer freien Stelle am Blumenmarkt. Betrachte die Farbflächen der Fenster von weiter hinten und die Linien aus der Nähe. Lass den Blitz während des Gottesdienstes aus."
+    },
+    "history": {
+      "zh": "这座广场边的教区教堂已有数百年历史，现代彩窗为古老石墙增添了另一层色彩。靠窗看马内西耶怎样用蓝、红玻璃组成抽象图案，再回到中殿看整体光色。",
+      "en": "The parish church beside the market is centuries old, and its modern stained glass adds a new layer to the stone interior. Look for Manessier’s abstract patterns of red and blue, then see how the colour changes from the nave.",
+      "de": "Die Pfarrkirche am Markt ist Jahrhunderte alt. Ihr modernes Farbglas setzt einen zweiten Akzent im steinernen Innenraum. Betrachte Manessiers abstrakte Formen in Rot und Blau und danach die Lichtwirkung vom Mittelschiff."
+    },
+    "management": null,
+    "route": {
+      "zh": "沿市政厅西侧经过城市乐师，进入花市所在的 Kirchhof，沿广场走到教堂公开入口。",
+      "en": "Pass the Town Musicians on the Town Hall’s west side, enter the flower-market square and follow it to the church entrance.",
+      "de": "Gehe westlich am Rathaus und an den Stadtmusikanten vorbei zum Blumenmarkt und über den Kirchhof zum Kircheneingang."
     }
   },
   {
@@ -195,7 +268,7 @@
     "address": "Böttcherstraße, 28195 Bremen",
     "stop": "Domsheide",
     "kind": "out",
-    "operator": "",
+    "operator": "Böttcherstraße GmbH",
     "source": "https://www.bremen.eu/tourism/sights/boettcherstrasse",
     "text": {
       "zh": "从市场广场入口的金色浮雕走进砖铺街巷，沿途看表现主义砖墙和院落，走到另一端可接威悉河边。",
@@ -214,6 +287,24 @@
       "zh": "在广场入口先拍金色浮雕与下面的门洞，再沿墙找不同的砖砌纹样。街巷窄，拍全景时优先用广角。",
       "en": "Photograph the gold relief and the arch beneath it at the market entrance, then find the changes in the brick patterns along the street. A wide lens works well in the narrow passage.",
       "de": "Fotografiere am Markteingang das goldene Relief mit dem Durchgang darunter. Suche danach die wechselnden Backsteinmuster entlang der Gasse. In der Enge hilft ein Weitwinkel."
+    },
+    "history": {
+      "zh": "咖啡商路德维希·罗塞柳斯在 20 世纪初推动改造，把通向威悉河的短街变成一组砖造建筑。从传统山墙走到表现主义砖纹和院落转角，一百多米的街段里就能看到设计变化。",
+      "en": "In the early 20th century the coffee merchant Ludwig Roselius reshaped this short route towards the Weser as a brick architectural ensemble. In scarcely more than a hundred metres, traditional gables give way to expressionist brick relief and sharply angled courtyards.",
+      "de": "Der Kaffeekaufmann Ludwig Roselius ließ die kurze Gasse zur Weser Anfang des 20. Jahrhunderts zu einem Backsteinensemble umgestalten. Auf gut hundert Metern wechseln traditionelle Giebel mit expressionistischen Ziegelreliefs und kantigen Höfen."
+    },
+    "management": {
+      "url": "https://www.bremen.de/visitenkarte/boettcherstrasse-gmbh-22458842",
+      "text": {
+        "zh": "贝特歇尔街历史建筑群由 Böttcherstraße GmbH 管理。沿街博物馆和商户各有参观安排。",
+        "en": "Böttcherstraße GmbH manages the historic ensemble. Museums and businesses along the street keep their own visiting hours.",
+        "de": "Die Böttcherstraße GmbH verwaltet das historische Ensemble. Museen und Geschäfte haben eigene Besuchszeiten."
+      }
+    },
+    "route": {
+      "zh": "从广场侧的金色浮雕入街，经瓷钟庭院后走向 Martinistraße，从那里接河滨。",
+      "en": "Enter by the gold relief, pass the Glockenspiel courtyard and continue towards Martinistraße and the river.",
+      "de": "Gehe unter dem goldenen Relief hinein, am Glockenspielhof vorbei und über die Martinistraße zum Weserufer."
     }
   },
   {
@@ -226,7 +317,7 @@
     "address": "Böttcherstraße 4, 28195 Bremen",
     "stop": "Domsheide",
     "kind": "chimes",
-    "operator": "",
+    "operator": "Archiv der Böttcherstraße",
     "source": "https://www.bremen.de/tourismus/glockenspiel",
     "text": {
       "zh": "到院中抬头找两座山墙之间的三十口迈森瓷钟。整点响钟时也看旁边塔内轮换出现的木雕航海图板。",
@@ -245,6 +336,24 @@
       "zh": "提前几分钟到院中，站在既能抬头看钟又能侧望木雕转塔的位置。想拍声音和动作，短视频比单张照片更合适。",
       "en": "Arrive a few minutes early and choose a courtyard spot where both the bells and rotating panels are visible. A short video captures the sound and movement together.",
       "de": "Komm ein paar Minuten früher und suche im Hof einen Platz mit Blick auf Glocken und Drehturm. Ein kurzes Video zeigt Klang und Bewegung gemeinsam."
+    },
+    "history": {
+      "zh": "瓷钟与转塔是贝特歇尔街建筑群的两部分。响钟时先听迈森瓷钟的音色，再找旁边依次出现的木雕航海人物，两侧山墙正好把表演框在中间。",
+      "en": "The chimes and rotating tower form part of the Böttcherstraße ensemble. Listen to the Meissen porcelain bells, then watch the carved seafarers appear in sequence. The gables frame the performance on either side.",
+      "de": "Glockenspiel und Drehturm gehören zum Ensemble der Böttcherstraße. Höre den Meißener Porzellanglocken zu und beobachte dann die nacheinander erscheinenden geschnitzten Seefahrer. Die Giebel rahmen das Schauspiel."
+    },
+    "management": {
+      "url": "https://www.archiv-boettcherstrasse.de/about",
+      "text": {
+        "zh": "贝特歇尔街档案馆负责照管瓷钟。钟楼所在的历史街区由 Böttcherstraße GmbH 管理。",
+        "en": "The Böttcherstraße Archive looks after the chimes. Böttcherstraße GmbH manages the surrounding historic ensemble.",
+        "de": "Das Archiv der Böttcherstraße betreut das Glockenspiel. Die Böttcherstraße GmbH verwaltet das historische Ensemble."
+      }
+    },
+    "route": {
+      "zh": "从金色浮雕进贝特歇尔街，走到 4 号庭院，在两侧屋顶中间找钟。",
+      "en": "Enter Böttcherstraße below the gold relief and walk to number 4. Look for the bells between the two roofs.",
+      "de": "Betritt die Böttcherstraße unter dem goldenen Relief und gehe bis Nummer 4. Die Glocken hängen zwischen den Dächern."
     }
   },
   {
@@ -276,6 +385,17 @@
       "zh": "在街对侧斜拍砖墙转角，能带出砖纹的起伏。进馆后可先挑几幅肖像慢看，再回到整体展线。",
       "en": "Photograph the brick corner diagonally from across the lane so the brick relief catches the light. Inside, spend time with a few portraits before following the rest of the exhibition.",
       "de": "Fotografiere die Ecke schräg von der gegenüberliegenden Gassenseite, damit das Backsteinrelief zur Geltung kommt. Nimm dir drinnen zuerst Zeit für einige Porträts."
+    },
+    "history": {
+      "zh": "建筑和馆藏都是看点。赫特格把砖做出深浅不一的表面，馆内则把注意力转向保拉·莫德松-贝克尔对人像、乡村生活与色块的处理。",
+      "en": "The building and collection give the visit two distinct subjects. Hoetger worked the brick into surfaces of varying depth, while the paintings draw attention to Paula Modersohn-Becker’s portraits, rural subjects and blocks of colour.",
+      "de": "Bau und Sammlung bieten zwei eigene Themen. Hoetger staffelte die Backsteinflächen in unterschiedlicher Tiefe. In den Bildern fallen Paula Modersohn-Beckers Porträts, ländliche Motive und Farbflächen auf."
+    },
+    "management": null,
+    "route": {
+      "zh": "沿贝特歇尔街从广场步入，过瓷钟院找博物馆门牌，参观后接威悉河岸。",
+      "en": "Follow Böttcherstraße from Market Square past the Glockenspiel courtyard to the museum signs, then continue towards the Weser.",
+      "de": "Folge vom Markt der Böttcherstraße am Glockenspielhof vorbei bis zum Museumsschild und gehe danach in Richtung Weser."
     }
   },
   {
@@ -288,7 +408,7 @@
     "address": "Schnoor, 28195 Bremen",
     "stop": "Domsheide",
     "kind": "out",
-    "operator": "",
+    "operator": "Amt für Straßen und Verkehr Bremen",
     "source": "https://www.bremen.eu/tourism/sights/schnoor-quarter",
     "text": {
       "zh": "由 Lange Wieren 钻进窄巷，慢走看木骨架小屋、店招和石板路。往南接 Marterburg，拍照时靠边给行人留路。",
@@ -307,6 +427,24 @@
       "zh": "想拍连续的山墙，就在巷子转弯处朝纵深取景。石板路较颠，推车或拖箱时可以走外侧街道进入再折回。",
       "en": "Use a bend in the lane to frame a sequence of gables. The cobbles make for a bumpy ride. With a buggy or suitcase, enter from an edge street and return that way.",
       "de": "Am Knick einer Gasse passen mehrere Giebel hintereinander ins Bild. Das Pflaster ist uneben. Mit Kinderwagen oder Rollkoffer gehst du am besten von einer Randstraße hinein und wieder zurück."
+    },
+    "history": {
+      "zh": "这个旧街区曾住着靠威悉河谋生的渔民和手工业者。窄巷里的小地块、木骨架山墙与紧贴人行路的门窗，留下了当年街区紧凑的尺度。",
+      "en": "Fishers and craftsmen once lived in this part of the old town near the Weser. The small plots, timber-framed gables and doors opening straight onto the lanes preserve the scale of the historic neighbourhood.",
+      "de": "Hier in Wesernähe lebten früher Fischer und Handwerker. Kleine Grundstücke, Fachwerkgiebel und Türen direkt an den Gassen zeigen den engen Maßstab des alten Viertels."
+    },
+    "management": {
+      "url": "https://www.asv.bremen.de/das-amt-16854",
+      "text": {
+        "zh": "施诺尔的公共街巷纳入不来梅道路与交通局的市政养护范围。沿街教堂、博物馆和店铺各有管理方。",
+        "en": "Bremen’s Roads and Traffic Office is responsible for public streets and paths. Churches, museums and businesses in Schnoor have their own operators.",
+        "de": "Für öffentliche Straßen und Wege ist das Amt für Straßen und Verkehr Bremen zuständig. Kirchen, Museen und Geschäfte im Schnoor haben eigene Betreiber."
+      }
+    },
+    "route": {
+      "zh": "从 Domsheide 到 Lange Wieren，穿过 Schnoor 主巷后沿 Marterburg 出来。",
+      "en": "Walk from Domsheide to Lange Wieren, pass through the main Schnoor lane and leave via Marterburg.",
+      "de": "Gehe von Domsheide über Lange Wieren durch die Schnoorgasse und verlasse das Viertel über die Marterburg."
     }
   },
   {
@@ -338,6 +476,17 @@
       "zh": "在 Hohe Straße 找能同时看见山墙和侧墙的斜角。若只留半小时给施诺尔，教堂外观可以放在东侧进巷的第一站。",
       "en": "Find an angle on Hohe Straße that shows the gable and side wall together. For a short Schnoor walk, make the church exterior your first stop as you enter from the east.",
       "de": "Suche in der Hohen Straße einen schrägen Blick auf Giebel und Seitenwand. Bei einem kurzen Schnoor-Rundgang eignet sich die Kirche als erster Halt von Osten."
+    },
+    "history": {
+      "zh": "这座砖砌哥特式教堂留下了施诺尔边缘方济各会修道院的历史。先从街口认山墙，再沿外墙看高窗和体量，便能在小民居之间辨认出昔日的修道院教堂。",
+      "en": "The Brick Gothic church preserves the history of the Franciscan monastery on the Schnoor’s edge. Find the gable at the street corner and follow the tall windows along the wall to see how the church stands apart from the small houses.",
+      "de": "Die backsteingotische Kirche erinnert an das Franziskanerkloster am Schnoor. Erkenne den Giebel an der Straßenecke und folge den hohen Fenstern. Zwischen den kleinen Häusern hebt sich der Kirchenbau deutlich ab."
+    },
+    "management": null,
+    "route": {
+      "zh": "从 Domsheide 往 Hohe Straße 走，从教堂外墙转进施诺尔的小巷。",
+      "en": "Walk from Domsheide towards Hohe Straße and turn from the church exterior into the Schnoor lanes.",
+      "de": "Gehe von Domsheide zur Hohen Straße und biege an der Kirche in die Schnoorgassen ab."
     }
   },
   {
@@ -350,7 +499,7 @@
     "address": "Schlachte, 28195 Bremen",
     "stop": "Martinistraße",
     "kind": "out",
-    "operator": "",
+    "operator": "Schlachte Marketing und Service Verband e. V.",
     "source": "https://www.schlachte.de/",
     "text": {
       "zh": "从 Martinistraße 下到威悉河边，沿旧码头看系泊船和对岸的泰尔霍夫。上层露台适合休息，下层步道更接近水面。",
@@ -369,6 +518,24 @@
       "zh": "从桥上取全景，把老城天际线、停泊船只和倒影同时收入画面。周末想避开露台人群，可沿靠水的一层继续走。",
       "en": "Use the bridge to frame the old-town skyline, moored boats and reflections together. On busy weekends the lower waterside path is a good way past the terrace crowds.",
       "de": "Von der Brücke passen Altstadtsilhouette, Schiffe und Spiegelungen zusammen ins Bild. An vollen Wochenenden kommst du unten am Wasser gut an den Terrassen vorbei."
+    },
+    "history": {
+      "zh": "旧码头沿威悉河排开，如今可以沿水边步行，也可在高处露台回望河面。上下两层的高差、系船位置和对岸仓库，比只在露台停留更能呈现旧港口的布局。",
+      "en": "The former quays followed the Weser, where you can now walk beside the water or look back from the upper terraces. Compare the two levels, moorings and warehouses across the river to read the layout of the old port.",
+      "de": "Die alten Kaianlagen zogen sich an der Weser entlang. Heute machen Höhenunterschied, Liegeplätze und Speicher gegenüber die Struktur des alten Hafens sichtbar. Wechsle dafür zwischen Terrasse und Wasserweg."
+    },
+    "management": {
+      "url": "https://www.schlachte.de/de/smsv/kontakt/",
+      "text": {
+        "zh": "施拉赫特营销与服务协会负责河滨地区的推广与活动协调。沿线餐厅、露台和船只由各经营方负责。",
+        "en": "The Schlachte Marketing and Service Association coordinates promotion and activities along the promenade. Restaurants, terraces and boats have individual operators.",
+        "de": "Der Schlachte Marketing und Service Verband koordiniert Standortmarketing und Aktivitäten. Restaurants, Terrassen und Schiffe haben eigene Betreiber."
+      }
+    },
+    "route": {
+      "zh": "从 Martinistraße 到河边，沿下层步道走至步行桥，再返回上层露台。",
+      "en": "Reach the river from Martinistraße, follow the lower path to the footbridge and return along the upper terraces.",
+      "de": "Gehe von der Martinistraße ans Ufer, folge dem unteren Weg zur Fußgängerbrücke und kehre über die Terrassen zurück."
     }
   },
   {
@@ -381,7 +548,7 @@
     "address": "Domshof, 28195 Bremen",
     "stop": "Schüsselkorb",
     "kind": "out",
-    "operator": "",
+    "operator": "Amt für Straßen und Verkehr Bremen",
     "source": "https://www.bremen.eu/tourism/sights/market-square",
     "text": {
       "zh": "从大教堂北侧走进这片开阔广场。赶早可把市场摊位纳入路线，拍建筑则沿广场边缘把双塔和市政厅收入画面。",
@@ -400,6 +567,24 @@
       "zh": "站到广场北侧向大教堂取横幅，把前景留给市场摊位或广场活动。想拍干净的石铺广场，就选摊位收起之后。",
       "en": "Stand on the north side for a wide view towards the cathedral, leaving foreground space for stalls or events. Come after the stalls have been cleared for an open view of the paving.",
       "de": "Fotografiere von der Nordseite breit in Richtung Dom und lasse Platz für Marktstände oder Veranstaltungen im Vordergrund. Nach dem Abbau der Stände siehst du mehr vom Pflaster."
+    },
+    "history": {
+      "zh": "教堂边的开阔广场与有罗兰像的市场广场相邻，视线和用途各有区别。绕北侧观察双塔、广场边缘建筑以及市集怎样使用这片开敞空间。",
+      "en": "This open space beside the cathedral adjoins the Roland’s Market Square but has its own views and uses. Walk the north edge to see the towers, the buildings framing the square and how the market occupies the open paving.",
+      "de": "Der offene Platz am Dom grenzt an den Marktplatz mit dem Roland, hat aber eigene Blickachsen und Nutzungen. Folge dem Nordrand zu den Domtürmen, den Platzfassaden und den Marktständen."
+    },
+    "management": {
+      "url": "https://www.asv.bremen.de/das-amt-16854",
+      "text": {
+        "zh": "多姆广场的公共广场设施纳入不来梅道路与交通局的养护范围。集市摊位与教堂各有自己的运营安排。",
+        "en": "Bremen’s Roads and Traffic Office is responsible for public square infrastructure. The market stalls and cathedral follow their own arrangements.",
+        "de": "Für die öffentliche Platzinfrastruktur ist das Amt für Straßen und Verkehr Bremen zuständig. Marktstände und Dom haben eigene Betriebszeiten."
+      }
+    },
+    "route": {
+      "zh": "从市场广场沿大教堂北侧进 Domshof，再往广场北端的 Schüsselkorb 方向走。",
+      "en": "Enter Domshof from Market Square along the cathedral’s north side and continue towards Schüsselkorb.",
+      "de": "Gehe vom Markt an der Domnordseite auf den Domshof und weiter zum Schüsselkorb."
     }
   },
   {
@@ -431,6 +616,17 @@
       "zh": "馆前台阶对面的直视角度适合拍对称立面。进馆时先看展厅图，按喜欢的年代选方向，再留点时间给临展。",
       "en": "The straight view from opposite the steps shows the symmetry of the façade. Inside, check the floor plan, pick a period you enjoy and allow time for the special exhibition.",
       "de": "Vom Gegenüber der Freitreppe siehst du die symmetrische Fassade. Schau drinnen zuerst auf den Museumsplan und wähle eine Epoche. Lass auch Zeit für die Sonderausstellung."
+    },
+    "history": {
+      "zh": "19 世纪形成的公共美术馆由不来梅艺术协会推动。入馆前看庄重对称的正面，进馆后挑选一组欧洲绘画或纸上作品，留意同一主题在不同媒材之间的变化。",
+      "en": "Bremen’s art association drove the creation of this 19th-century gallery. Compare its formal symmetrical front with the smaller scale of a print or drawing inside, then trace a subject across the collection.",
+      "de": "Der Kunstverein trieb im 19. Jahrhundert den Bau der Kunsthalle voran. Vergleiche die symmetrische Fassade mit dem kleinen Format einer Grafik oder Zeichnung und verfolge drinnen ein Thema durch verschiedene Medien."
+    },
+    "management": null,
+    "route": {
+      "zh": "沿 Am Wall 从城壕公园向东步行，到 207 号正门，参观后向歌德广场走。",
+      "en": "Walk east along Am Wall from the park to the entrance at 207, then continue towards Goetheplatz.",
+      "de": "Gehe aus den Wallanlagen ostwärts über Am Wall zum Eingang an Nummer 207 und anschließend zum Goetheplatz."
     }
   },
   {
@@ -462,6 +658,17 @@
       "zh": "在 Am Wall 一侧把柱廊和低矮侧翼一起入镜。若想同时逛两座东门展馆，先核对雕塑馆与对面设计馆各自的展期。",
       "en": "Frame the columns and low wing together from Am Wall. If you want both gatehouse museums, check the sculpture and design exhibitions separately before you go.",
       "de": "Fotografiere Säulen und niedrigen Seitenflügel gemeinsam von der Straße Am Wall. Prüfe für beide Torhäuser die Ausstellungen getrennt, bevor du sie kombinierst."
+    },
+    "history": {
+      "zh": "旧东门警卫建筑现在用作雕塑馆，同广场上的城市乐师铜像通过马克斯的创作联系起来。进门后选一件能绕看的作品，比较正面、侧面和背面的轮廓。",
+      "en": "The former eastern gatehouse now presents sculpture and is linked to the Town Musicians through Marcks’s work. Choose a freestanding piece inside and compare its outline from the front, side and back.",
+      "de": "Das ehemalige Ostertorwachhaus zeigt heute Skulptur und verbindet sich über Marcks mit den Stadtmusikanten. Suche ein frei stehendes Werk und vergleiche Vorderseite, Profil und Rückansicht."
+    },
+    "management": null,
+    "route": {
+      "zh": "从歌德广场沿 Am Wall 找 208 号门牌，出馆后可沿同一条路回美术馆。",
+      "en": "From Goetheplatz, look for number 208 on Am Wall and use the same street to reach the Kunsthalle afterwards.",
+      "de": "Suche vom Goetheplatz aus die Hausnummer 208 am Wall und gehe danach auf derselben Straße zur Kunsthalle."
     }
   },
   {
@@ -493,6 +700,17 @@
       "zh": "从人行道斜拍门柱与山墙留出纵深。短访时选一组展品仔细看材质、排列和用途，比匆匆走一圈更容易看出设计细节。",
       "en": "Shoot obliquely from the pavement to give the columns and pediment depth. On a short visit, focus on the materials, arrangement and use of one group of objects.",
       "de": "Fotografiere Säulen und Giebel schräg vom Gehweg. Bei einem kurzen Besuch lohnt es sich, Material, Anordnung und Gebrauch einer Objektgruppe genauer anzusehen."
+    },
+    "history": {
+      "zh": "面向东门的古典式建筑如今用来展示工业设计。比较廊柱和山墙的重复比例，再进入展厅观察日用品怎样用玻璃、金属和简单几何形状组织功能。",
+      "en": "This classical gatehouse now exhibits industrial design. Look at the repeated proportions of columns and pediment outside, then at how glass, metal and simple geometry shape useful objects inside.",
+      "de": "Das klassizistische Torhaus zeigt heute Industriedesign. Betrachte draußen die Proportionen von Säulen und Giebel und drinnen, wie Glas, Metall und einfache Formen alltägliche Funktionen bestimmen."
+    },
+    "management": null,
+    "route": {
+      "zh": "从歌德广场到 Am Wall 209，沿公共过街点连接对面的马克斯雕塑馆。",
+      "en": "Walk from Goetheplatz to Am Wall 209 and use public crossings to reach the Marcks museum opposite.",
+      "de": "Gehe vom Goetheplatz zu Am Wall 209 und nutze einen öffentlichen Übergang zum Marcks-Haus gegenüber."
     }
   },
   {
@@ -524,6 +742,17 @@
       "zh": "从广场外缘拍带柱廊和剧目海报的正面。演出结束后街道较热闹，返程可直接查看同名电车站下一班车。",
       "en": "Frame the portico and performance posters from the far side of the square. After the show, use the tram stop of the same name to check the next departure.",
       "de": "Setze vom gegenüberliegenden Platzrand Säulen und Plakate ins Bild. Nach der Vorstellung kannst du an der gleichnamigen Haltestelle die nächste Straßenbahn prüfen."
+    },
+    "history": {
+      "zh": "剧院把古典式柱廊放在 Am Wall 与东部街区相接的广场上。看外观时辨认主入口与海报，订票时留意 Theater Bremen 的多个演出场地。",
+      "en": "The theatre’s classical portico faces the square where Am Wall meets the eastern neighbourhoods. Locate the main entrance and posters, then check the stage on your ticket because Theater Bremen uses several venues.",
+      "de": "Der klassizistische Säuleneingang liegt am Übergang vom Wall in die östlichen Viertel. Sieh dir Haupteingang und Plakate an und prüfe auf der Karte die Spielstätte, denn das Theater Bremen nutzt mehrere Bühnen."
+    },
+    "management": null,
+    "route": {
+      "zh": "从美术馆朝 Goetheplatz 走，看到柱廊后再按票面的剧场名称选入口。",
+      "en": "Walk from the Kunsthalle towards Goetheplatz and match your ticket’s venue name to the entrance by the theatre.",
+      "de": "Gehe von der Kunsthalle zum Goetheplatz und suche an der Spielstätte den Eingang laut Eintrittskarte."
     }
   },
   {
@@ -555,6 +784,17 @@
       "zh": "找城壕转弯处，把水面和两岸树冠一起拍进去。走累了可在 Herdentor 折回市中心，想继续则沿壕沟东行。",
       "en": "At a bend in the moat, frame the water with the trees on both banks. Turn back into town at Herdentor for a shorter walk or carry on east along the moat.",
       "de": "Am Knick des Grabens passen Wasser und Baumkronen beider Ufer ins Bild. Für eine kurze Runde gehst du am Herdentor zurück in die Stadt, für eine längere folgst du dem Graben nach Osten."
+    },
+    "history": {
+      "zh": "旧城的城防地形改为公园后，水道仍保留了折线与弯角。走到一个转弯处停下，看看树荫、坡岸和水面如何标出原先城墙与城壕的距离。",
+      "en": "When the former fortifications became parkland, the moat kept its bends. Pause at one to see how shade, slopes and water mark the ground formerly occupied by the city defences.",
+      "de": "Bei der Umwandlung der Befestigungen in einen Park blieben die Knicke des Grabens erkennbar. Achte an einer Biegung darauf, wie Bäume, Böschung und Wasser den Verlauf der früheren Anlagen markieren."
+    },
+    "management": null,
+    "route": {
+      "zh": "在 Herdentor 下到城壕边，沿东段水岸步道走到美术馆附近再上街。",
+      "en": "Join the moat paths at Herdentor, follow the eastern bank paths and return to street level near the Kunsthalle.",
+      "de": "Steige am Herdentor zum Graben hinab, folge den östlichen Uferwegen und gehe bei der Kunsthalle zurück auf Straßenniveau."
     }
   },
   {
@@ -567,7 +807,7 @@
     "address": "Am Wall 212, 28195 Bremen",
     "stop": "Herdentor",
     "kind": "outside",
-    "operator": "",
+    "operator": "Immobilien Bremen",
     "source": "https://www.bremen.eu/tourism/top-parks",
     "text": {
       "zh": "从城壕步道的对岸拍风车全身，能同时带入坡地和水面。走近磨坊前先看清台阶，室内餐饮另按店铺时间。",
@@ -586,6 +826,24 @@
       "zh": "用横幅把坡面、风车叶片和树冠一起拍进来。拍完可沿水边走回 Herdentor，接火车站方向不用再爬风车所在的坡。",
       "en": "Frame the slope, sails and treetops together. After the photo, follow the water towards Herdentor and the station without climbing back up the mill hill.",
       "de": "Nimm Hang, Flügel und Baumkronen gemeinsam ins Querformat. Danach kommst du am Wasser über das Herdentor Richtung Bahnhof, ohne noch einmal auf den Mühlenhügel zu steigen."
+    },
+    "history": {
+      "zh": "坡顶的风车保留了城防高地上设磨坊的历史。隔着水面先看风车与坡地的关系，走近时再辨认叶片、塔身与下方建筑，餐厅有自己的营业安排。",
+      "en": "The hilltop mill recalls the use of raised ground on the old defences for milling. First view the mill and slope across the water, then look at the sails, tower and lower building up close. The restaurant keeps its own hours.",
+      "de": "Die Mühle auf der Anhöhe erinnert an die Nutzung der alten Wallhöhe als Mühlenstandort. Betrachte erst Hang und Mühle über das Wasser, danach Flügel, Rumpf und Unterbau. Das Restaurant hat eigene Zeiten."
+    },
+    "management": {
+      "url": "https://www.immobilien.bremen.de/immo-bauen/muehle-am-wall-18245",
+      "text": {
+        "zh": "城壕风车由不来梅市公共地产机构 Immobilien Bremen 负责物业事务。磨坊内餐饮由承租经营方安排。",
+        "en": "Immobilien Bremen handles property matters for the windmill. The leaseholder arranges restaurant operations inside the mill.",
+        "de": "Immobilien Bremen betreut die Mühle als Liegenschaft. Der Pächter organisiert die Gastronomie in der Mühle."
+      }
+    },
+    "route": {
+      "zh": "从 Herdentor 沿水边先找对岸风车，再从 Am Wall 的园路走到坡顶。",
+      "en": "From Herdentor, spot the mill across the moat and take the park path from Am Wall up the slope.",
+      "de": "Suche vom Herdentor die Mühle am anderen Ufer und steige über den Parkweg von Am Wall hinauf."
     }
   },
   {
@@ -617,6 +875,17 @@
       "zh": "从对岸或桥上拍一排仓库的山墙，河面可作前景。看展前后各留一点步行时间，方便从另一岸看完整岛尖。",
       "en": "Photograph the line of warehouse gables from the far bank or bridge with the river in front. Leave time to walk along the opposite shore for a view of the island tip.",
       "de": "Fotografiere die Speichergiebel vom anderen Ufer oder von der Brücke mit dem Fluss im Vordergrund. Plane Zeit für den Blick vom gegenüberliegenden Ufer auf die Teerhofspitze ein."
+    },
+    "history": {
+      "zh": "泰尔霍夫岛尖上的砖仓库后来转为现代艺术展馆。过桥时留意多道山墙和水边立面，进馆可把仓库建筑材料与展厅中的装置和影像一起看。",
+      "en": "The brick warehouses at the tip of Teerhof were adapted into a museum of modern art. On the bridge, look at the repeated gables and river wall, then compare the industrial fabric with installation and video art inside.",
+      "de": "Die Backsteinspeicher an der Teerhofspitze wurden zum Museum für moderne Kunst. Achte auf der Brücke auf Giebelreihe und Wasserfassade und vergleiche drinnen die Bausubstanz mit Installationen und Videokunst."
+    },
+    "management": null,
+    "route": {
+      "zh": "从 Schlachte 经步行桥到 Teerhof，再沿水边走到仓库端头的博物馆入口。",
+      "en": "Cross the footbridge from Schlachte to Teerhof and follow the river to the museum entrance at the warehouse end.",
+      "de": "Gehe von der Schlachte über die Fußgängerbrücke zum Teerhof und am Wasser bis zum Museumseingang am Speicherende."
     }
   },
   {
@@ -648,6 +917,17 @@
       "zh": "从站前广场外缘拍博物馆正门，避开电车轨道。带行李转车时先用站内寄存服务，再按展馆关门时间倒推离馆时间。",
       "en": "Frame the entrance from the edge of the station square and stay off the tram tracks. Between trains, use station luggage facilities and work backwards from your departure time.",
       "de": "Fotografiere den Eingang vom Rand des Bahnhofsvorplatzes und bleib von den Straßenbahngleisen weg. Mit Gepäck helfen die Aufbewahrungsmöglichkeiten im Bahnhof. Plane den Museumsbesuch rückwärts von der Abfahrt."
+    },
+    "history": {
+      "zh": "博物馆的收藏源于不来梅长期的海外联系，展览把自然、社会与贸易放在同一建筑内。选一片区域，找自然标本和生活器物的并置方式，比匆忙走完整馆更容易理解策展线索。",
+      "en": "Bremen’s overseas connections helped shape a collection spanning nature, society and trade. Choose one region and look at how specimens and everyday objects are displayed together to follow the curatorial thread.",
+      "de": "Bremens Überseeverbindungen prägten eine Sammlung zu Natur, Gesellschaft und Handel. Wähle eine Region und achte darauf, wie Präparate und Alltagsgegenstände zusammen gezeigt werden."
+    },
+    "management": null,
+    "route": {
+      "zh": "从中央车站主入口出到 Bahnhofsplatz，沿同侧步行区到 13 号。",
+      "en": "Leave the main station for Bahnhofsplatz and follow the pedestrian area on the same side to number 13.",
+      "de": "Verlasse den Hauptbahnhof zum Bahnhofsplatz und folge dem Fußgängerbereich auf derselben Seite bis Nummer 13."
     }
   },
   {
@@ -679,6 +959,17 @@
       "zh": "从前广场向上取景，把中央大拱和两侧窗列拍齐。过轨道只走有标记的通道，赶车则从大厅确认站台再分配拍照时间。",
       "en": "Point up from the square to fit the central arch and rows of windows. Use marked tram crossings and check your platform before spending time on photos if you have a train to catch.",
       "de": "Fotografiere vom Vorplatz den Mittelbogen und die Fensterreihen. Nutze markierte Gleisübergänge und prüfe vor dem Fotografieren dein Gleis, wenn du einen Zug erreichen willst."
+    },
+    "history": {
+      "zh": "19 世纪后期的站房把一座实用的铁路枢纽做成了城市入口。先看大拱窗与两侧砖石翼楼，再从大厅往站台走，能看出外部对称构图如何对应繁忙的交通动线。",
+      "en": "The late-19th-century station made a busy railway hub into a city gateway. Look at the great arched window and masonry wings before following the flow from the concourse to the platforms.",
+      "de": "Der Bahnhof des späten 19. Jahrhunderts machte den Verkehrsknoten zum Stadttor. Betrachte Bogenfenster und gemauerte Seitenflügel und folge danach den Wegen von der Halle zu den Gleisen."
+    },
+    "management": null,
+    "route": {
+      "zh": "从市场广场经 Schüsselkorb、Herdentor 向北走，过城壕后沿站前方向到历史站房。",
+      "en": "Leave the square via Schüsselkorb and Herdentor, cross the moat and continue north towards the historic station building.",
+      "de": "Gehe vom Markt über Schüsselkorb und Herdentor, quere den Graben und halte dich nach Norden zum historischen Bahnhof."
     }
   },
   {
@@ -710,6 +1001,17 @@
       "zh": "在湖的开阔岸边拍水中的树影。把散步路线做成短环，带孩子时可以在 Emmasee 附近休息后原路返回。",
       "en": "Photograph the reflections from an open stretch of lakeshore. Make the walk a short loop, or take a break by Emmasee before retracing your steps with children.",
       "de": "Fotografiere die Spiegelungen von einer offenen Stelle am Seeufer. Wähle eine kurze Runde oder mache mit Kindern am Emmasee Pause und gehe auf demselben Weg zurück."
+    },
+    "history": {
+      "zh": "市民公园是 19 世纪以来由市民参与推动的风景园。林缘、草坪、水面与弯曲园路交错，走过湖岸和开阔草地，能感受到这种布局如何不断改变视野。",
+      "en": "The Bürgerpark grew from a 19th-century civic landscape-park initiative. Alternating water, woodland margins, lawns and curving paths open up different views as you walk from the shore to the meadow.",
+      "de": "Der Bürgerpark entstand aus bürgerschaftlichem Engagement im 19. Jahrhundert. Wasser, Waldränder, Wiesen und geschwungene Wege öffnen zwischen Seeufer und Wiese immer neue Blickfelder."
+    },
+    "management": null,
+    "route": {
+      "zh": "从 Hollerallee 入南门，沿林荫路到湖边，想走长线再向 Emmasee 方向延伸。",
+      "en": "Enter from Hollerallee, follow the shaded path to the lake and extend towards Emmasee for a longer walk.",
+      "de": "Betritt den Park an der Hollerallee und folge der Allee zum See. Für eine längere Runde gehst du weiter zum Emmasee."
     }
   },
   {
@@ -741,6 +1043,17 @@
       "zh": "走到银色外壳对面的公共路径，从侧面取整个椭圆形轮廓。室内体验多，先选孩子最感兴趣的主题，剩余时间再补其他楼层。",
       "en": "Use the public path opposite the silver shell to frame the whole oval from the side. Start inside with the theme children are most interested in, then use any remaining time for other floors.",
       "de": "Fotografiere die ganze ovale Hülle seitlich vom öffentlichen Weg gegenüber. Beginne drinnen mit dem Lieblingsthema der Kinder und ergänze bei Zeit weitere Etagen."
+    },
+    "history": {
+      "zh": "科学中心的银色外壳把椭圆建筑与水边放在一起。外观容易辨认，室内则靠动手体验理解现象，带孩子时可先挑一个主题，再决定是否去户外区。",
+      "en": "The science centre pairs an oval silver shell with a waterside setting. Inside, hands-on exhibits explain phenomena. With children, pick a theme before deciding whether to add the outdoor area.",
+      "de": "Das Science Center verbindet eine ovale silberne Hülle mit der Lage am Wasser. Drinnen erklären Mitmachstationen Phänomene. Beginne mit Kindern bei einem Thema und entscheide danach über das Außengelände."
+    },
+    "management": null,
+    "route": {
+      "zh": "在大学方向电车站下车，沿 Wiener Straße 找银色建筑，从面向街道的游客入口入馆。",
+      "en": "From the university tram stop, follow Wiener Straße towards the silver building and use the signed visitor entrance.",
+      "de": "Gehe von der Straßenbahnhaltestelle an der Universität über die Wiener Straße zum silbernen Bau und nutze den ausgeschilderten Eingang."
     }
   },
   {
@@ -772,6 +1085,17 @@
       "zh": "从园路外侧把低矮主楼和树木一起拍进去。当前主楼常设展在更新，专程来看城史时先选当日开放展。",
       "en": "Frame the low main building with the trees from the edge of the garden path. The main permanent display is being redeveloped, so plan a history visit around the exhibition currently open.",
       "de": "Fotografiere das flache Haupthaus mit den Bäumen vom Rand des Parkwegs. Die Dauerausstellung wird neu gestaltet. Plane für Stadtgeschichte mit der aktuell geöffneten Ausstellung."
+    },
+    "history": {
+      "zh": "馆区把城市史展览与园中的历史建筑放在同一处。可以先沿园路辨认庄园与现代展馆，再按当天开放内容选看不来梅的贸易和日常生活。",
+      "en": "The museum brings city history and historic buildings together in parkland. Identify the old estate and the modern exhibition building from the paths, then choose displays on trade or everyday life from the open programme.",
+      "de": "Das Museum verbindet Stadtgeschichte mit historischen Gebäuden im Park. Erkenne auf den Wegen Gutshaus und neueren Ausstellungsbau und wähle aus dem geöffneten Programm Handel oder Alltagsgeschichte."
+    },
+    "management": null,
+    "route": {
+      "zh": "从 Focke-Museum 站到 Schwachhauser Heerstraße 240，先在入口找当天开放展览再进园。",
+      "en": "From Focke-Museum stop, walk to Schwachhauser Heerstraße 240 and check the day’s displays at the entrance.",
+      "de": "Gehe von der Haltestelle Focke-Museum zur Schwachhauser Heerstraße 240 und prüfe am Eingang die geöffneten Ausstellungen."
     }
   },
   {
@@ -803,6 +1127,17 @@
       "zh": "花期用横幅把成片花树与小径同时纳入。逛园时留在步道上，以较低角度拍花就能保留层次。",
       "en": "In bloom season, frame the shrubs and path together. Stay on the paths and lower the camera for layers of flowers in the shot.",
       "de": "Nimm zur Blütezeit Sträucher und Weg gemeinsam ins Querformat. Bleib auf den Wegen und halte die Kamera niedriger, um mehrere Blütenebenen zu zeigen."
+    },
+    "history": {
+      "zh": "公园把杜鹃与植物园收藏融入普通散步路线。春天对比不同花形和灌木层次，花期之外也能沿路看树冠和林缘，室内馆另有独立入口。",
+      "en": "The park places rhododendrons and botanical collections along an everyday walking route. Compare flower shapes and layers of shrubs in spring, or look at the canopy and woodland edges out of season. The indoor attraction has a separate entrance.",
+      "de": "Der Park verbindet Rhododendren und botanische Sammlungen mit Spazierwegen. Vergleiche im Frühjahr Blütenformen und Strauchschichten, außerhalb der Blütezeit Baumkronen und Gehölzränder. Der Innenbereich hat einen separaten Eingang."
+    },
+    "management": null,
+    "route": {
+      "zh": "从 Bürgermeister-Spitta-Allee 站按地图步行至公园入口，沿花木步道走短环，再决定是否进入植物体验馆。",
+      "en": "From Bürgermeister-Spitta-Allee stop, follow the map to the park entrance, walk a short loop and then decide whether to add botanika.",
+      "de": "Gehe von der Haltestelle Bürgermeister-Spitta-Allee zum Parkeingang, drehe eine kurze Blütenrunde und entscheide danach über die botanika."
     }
   },
   {
@@ -834,6 +1169,17 @@
       "zh": "从入口前拍温室玻璃与室外装置。入内后可把日本园安排在前段，再往热带展区走，玻璃和湿气会影响镜头清晰度。",
       "en": "Frame the glasshouses and outdoor features from the approach. Inside, start with the Japanese garden and continue into the tropical areas, where glass and moisture can affect photos.",
       "de": "Fotografiere Glasfassade und Außenobjekte vom Zugang. Beginne drinnen im Japanischen Garten und gehe danach in die Tropenbereiche, wo Glas und Feuchtigkeit Fotos beeinflussen können."
+    },
+    "history": {
+      "zh": "这座植物体验馆把温室、亚洲园景和探索中心连成室内路线。比较日本园的开阔视线与湿润热带区内密集的植物层次，亲子参观可把动手展项留到中段。",
+      "en": "Glasshouses, Asian gardens and the discovery centre form an indoor route. Compare the open sightlines of the Japanese garden with the layered planting of the humid tropical rooms, leaving time for interactive exhibits with children.",
+      "de": "Gewächshäuser, asiatische Gartenräume und Entdeckerzentrum bilden einen Rundgang. Vergleiche die offenen Blickachsen des Japanischen Gartens mit der dichten Bepflanzung der feuchten Tropenräume."
+    },
+    "management": null,
+    "route": {
+      "zh": "从 Deliusweg 进入杜鹃花公园后循室内馆指示去售票入口，出来仍可沿园路折回车站。",
+      "en": "Enter the Rhododendron Park from Deliusweg, follow signs to the indoor ticket entrance, then return along the park paths.",
+      "de": "Gehe vom Deliusweg in den Rhododendron-Park, folge der Beschilderung zum Eingang und kehre über die Parkwege zurück."
     }
   },
   {
@@ -865,6 +1211,17 @@
       "zh": "在仓库长边沿人行道用斜向构图拍连排窗洞。入馆后先找港口地图，再看货物和工人故事，方便把展品放回城市的位置。",
       "en": "Photograph the repeated windows diagonally along the pavement. Inside, start with the harbour map before looking at cargo and dockworkers’ stories, so the displays make sense in the city’s geography.",
       "de": "Fotografiere die Fensterreihe schräg vom Gehweg. Beginne drinnen beim Hafenplan und gehe dann zu Ladung und Hafenarbeitern, um die Exponate räumlich einzuordnen."
+    },
+    "history": {
+      "zh": "十一号仓库存放过港口货物，长墙上规律排列的窗洞便于从外部辨认建筑尺度。进馆先看码头货物从船到仓库的路径，再看装卸劳动如何改变。",
+      "en": "Speicher XI once held port cargo, and its repeating windows make the warehouse’s scale easy to read. Inside, follow the journey of goods from ships to storage before exploring how dock work changed.",
+      "de": "Speicher XI diente der Lagerung von Hafenfracht. Die regelmäßigen Fenster lassen die Länge des Baus erkennen. Folge drinnen dem Weg vom Schiff ins Lager und den Veränderungen der Arbeit am Kai."
+    },
+    "management": null,
+    "route": {
+      "zh": "从 Waller Ring 一带沿公共路走向 Am Speicher XI，在长砖仓库 1 号找博物馆入口。",
+      "en": "From the Waller Ring area, follow public streets to Am Speicher XI and find the museum at number 1 in the long brick warehouse.",
+      "de": "Gehe vom Waller Ring über die öffentlichen Straßen zum Speicher XI. Der Museumseingang ist an Nummer 1 des langen Backsteinbaus."
     }
   },
   {
@@ -895,6 +1252,17 @@
       "zh": "在池边拍出近景水面与整座庄园。馆内时间短时，优先挑本地航运与费格萨克相关的部分，再回到室外走一段。",
       "en": "Use the pond as foreground for the whole manor. If time inside is short, choose the local shipping and Vegesack displays first before returning to the grounds.",
       "de": "Setze den Teich vor das ganze Gutshaus ins Bild. Bei wenig Zeit im Museum wähle zuerst die Bereiche zu Schifffahrt und Vegesack und gehe danach wieder in den Park."
+    },
+    "history": {
+      "zh": "老庄园后来成为北不来梅地方博物馆。沿池边可一眼看清体量，再进屋找费格萨克航运史与本地日常生活之间的联系。",
+      "en": "The manor became a local museum for Bremen’s north. Walk along the pond for a view of the whole building, then look for connections between Vegesack’s shipping history and the daily life of the area.",
+      "de": "Das Gutshaus wurde zum Heimatmuseum für Bremens Norden. Vom Teich siehst du den Bau im Ganzen. Drinnen lassen sich Vegesacks Schifffahrt und der örtliche Alltag miteinander verbinden."
+    },
+    "management": null,
+    "route": {
+      "zh": "从 Bremen-Schönebeck 车站按地图走到 Im Dorfe，先看池边外景，再到城堡入口。",
+      "en": "From Bremen-Schönebeck station, follow the map to Im Dorfe, stop by the pond and then go to the castle entrance.",
+      "de": "Folge vom Bahnhof Bremen-Schönebeck der Karte nach Im Dorfe, halte am Teich und gehe dann zum Eingang."
     }
   },
   {
@@ -925,6 +1293,17 @@
       "zh": "沿上方园路拍林缘的草坪和树影。河岸线适合接一段长走，回程如果不想爬坡，可先在地图上选从低处离园的路径。",
       "en": "From the upper paths, frame the lawns at the woodland edge. The river makes a good extension. If you want to avoid climbing back, check for a lower exit before descending.",
       "de": "Fotografiere von den oberen Wegen die Wiesen am Waldrand. Das Ufer eignet sich als Verlängerung. Wer nicht wieder hinaufgehen möchte, sucht vorher einen unteren Ausgang auf der Karte."
+    },
+    "history": {
+      "zh": "公园保留莱苏姆河谷坡地上的风景园布局。在上方看起伏草地，再从开放的下坡小径走向河边，便能发现树丛之间有意留下的视线。",
+      "en": "The park preserves the shape of a landscaped garden on the slopes above the Lesum. Look across the rolling lawns and take a public path downhill to find the views left open between groves.",
+      "de": "Der Park bewahrt die Anlage eines Landschaftsgartens am Hang zur Lesum. Schau über die welligen Wiesen und folge einem öffentlichen Weg hinab zu den Blickachsen zwischen den Gehölzen."
+    },
+    "management": null,
+    "route": {
+      "zh": "从 St. Magnus 车站前往 Auf dem Hohen Ufer，从上层入口进园，想接河岸再选择下坡路。",
+      "en": "From St. Magnus station reach Auf dem Hohen Ufer, enter at the upper level and choose a downhill path if continuing to the river.",
+      "de": "Gehe vom Bahnhof St. Magnus zum Hohen Ufer. Beginne oben im Park und wähle bei Bedarf einen Weg hinunter zur Lesum."
     }
   },
   {
@@ -956,6 +1335,17 @@
       "zh": "从广场一侧取竖幅，让烟囱和旧砖楼同框。出发前核对入场时间与场地，经过车站北出口可少走回头路。",
       "en": "Use a vertical frame from the side of the square to fit the chimney and old brick building. Check doors and venue before leaving, and use the station’s north exit for a more direct walk.",
       "de": "Nimm Schornstein und Backsteinbau vom Rand des Platzes im Hochformat auf. Prüfe Einlass und Saal und gehe vom Nordausgang des Bahnhofs auf direktem Weg hierher."
+    },
+    "history": {
+      "zh": "旧屠宰设施改成文化中心，砖楼和烟囱仍保留原来的工业轮廓。看演出时可先在公共广场辨认旧建筑，再按节目单走到使用中的演出入口。",
+      "en": "A former slaughterhouse became a cultural venue with its brickwork and chimney retaining the old industrial outline. Before a show, see the buildings from the public square and then follow the programme to the active entrance.",
+      "de": "Aus dem ehemaligen Schlachthof wurde ein Kulturzentrum. Backsteinbauten und Schornstein prägen weiter die Silhouette. Beginne auf dem öffentlichen Platz und folge dann dem Programm zum richtigen Einlass."
+    },
+    "management": null,
+    "route": {
+      "zh": "从中央车站北出口向 Findorffstraße 走，到 51 号的砖楼和烟囱旁找演出厅。",
+      "en": "Use the main station’s north exit towards Findorffstraße and find the venue by the brick building and chimney at number 51.",
+      "de": "Nimm den Nordausgang des Hauptbahnhofs zur Findorffstraße und suche den Saal an Backsteinbau und Schornstein bei Nummer 51."
     }
   },
   {
@@ -987,6 +1377,17 @@
       "zh": "在公共入口外拍砖墙托起玻璃上层的角度。同行人对节目不熟时，先看节目单的演出长度，再决定安排晚饭还是演后返程。",
       "en": "From the entrance approach, frame the brick base beneath the upper glazing. Check the programme length before arranging dinner or the return journey around the performance.",
       "de": "Fotografiere vom Eingang aus den Backsteinsockel mit dem verglasten Obergeschoss. Prüfe die Dauer des Konzerts, bevor du Abendessen oder Rückfahrt darum herum planst."
+    },
+    "history": {
+      "zh": "为广播录音和演出形成的厅堂如今继续举办现场音乐。外侧可看砖墙和高窗的组合，进场后留意小编制演出中各件乐器的清晰度与空间感。",
+      "en": "Built for broadcasting and performance, the hall still hosts live music. Look at the brick and high glazing outside, then listen for the clarity and sense of space in a small ensemble.",
+      "de": "Der für Rundfunk und Aufführungen gebaute Saal bietet weiterhin Live-Musik. Achte draußen auf Backstein und hohe Verglasung und drinnen auf die Klarheit und den Raumklang eines kleinen Ensembles."
+    },
+    "management": null,
+    "route": {
+      "zh": "从 Bürgermeister-Spitta-Allee 站沿同名道路去 45 号，从临街公共入口进场。",
+      "en": "From the stop on Bürgermeister-Spitta-Allee, follow the avenue to number 45 and use the public entrance.",
+      "de": "Folge von der Haltestelle Bürgermeister-Spitta-Allee der Straße bis Nummer 45 und nutze den öffentlichen Eingang."
     }
   },
   {
@@ -1018,6 +1419,17 @@
       "zh": "从教堂广场拍塔楼，树叶茂密时可走向广场另一侧找开阔角度。去河边前留意教堂是否有当日开放活动。",
       "en": "Photograph the tower from the church square and move across the square for a clearer angle when the trees are in leaf. Check the day’s events before continuing to the river.",
       "de": "Fotografiere den Turm vom Kirchhof aus. Bei dichtem Laub findest du auf der anderen Platzseite einen freieren Blick. Prüfe vor dem Weitergehen zur Weser das Tagesprogramm."
+    },
+    "history": {
+      "zh": "这座教堂把老城西端的宗教建筑和当代文化活动连在一起。广场上先看塔与主体的比例，室内参观可配合展览、音乐或其他开放活动。",
+      "en": "The church connects the religious history of the west end of the old town with cultural events today. Compare the height of the tower with the body of the church and time an interior visit for an exhibition or concert.",
+      "de": "Die Kirche verbindet die Sakralgeschichte der westlichen Altstadt mit heutigen Kulturveranstaltungen. Vergleiche Turm und Kirchenschiff vom Platz und verbinde den Innenbesuch mit einer Ausstellung oder einem Konzert."
+    },
+    "management": null,
+    "route": {
+      "zh": "从 Schlachte 西行，在 Stephaniviertel 从河边转入 Stephanikirchhof，再走到教堂正面。",
+      "en": "Walk west from Schlachte, leave the river in Stephaniviertel for Stephanikirchhof and approach the front of the church.",
+      "de": "Gehe von der Schlachte nach Westen, biege im Stephaniviertel vom Ufer zum Stephanikirchhof ab und gehe zur Kirchenfront."
     }
   },
   {
@@ -1049,6 +1461,17 @@
       "zh": "从巷子对侧拍红色门面和门牌，找门口时认 Wüstestätte 街牌。演出结束可沿另一条施诺尔小巷折回，顺便看看不同的山墙。",
       "en": "Photograph the red front and house number from across the lane, and look for the Wüstestätte street sign on approach. After the performance, return through another Schnoor lane for different gables.",
       "de": "Fotografiere die rote Fassade mit Hausnummer von der anderen Gassenseite. Folge dem Schild Wüstestätte. Nimm nach der Aufführung eine andere Schnoorgasse zurück und entdecke weitere Giebel."
+    },
+    "history": {
+      "zh": "故事馆用人物演绎介绍不来梅城市史，所在的施诺尔街巷本身也保留了老城住宅的尺度。先从门面辨认入口，再把室内叙事和巷道里的建筑细节连起来看。",
+      "en": "Performers tell Bremen’s history in a Schnoor lane that retains the scale of the old townhouses. Find the entrance by its façade, then connect the indoor stories with the details of the surrounding lanes.",
+      "de": "Darsteller vermitteln Bremer Geschichte in einer Schnoorgasse, die den Maßstab der alten Wohnhäuser bewahrt. Suche den Eingang an der Fassade und verbinde die Geschichten drinnen mit den Häusern und Gassen draußen."
+    },
+    "management": null,
+    "route": {
+      "zh": "从 Domsheide 经 Lange Wieren 入施诺尔，在 Wüstestätte 10 号停下找红色入口。",
+      "en": "From Domsheide enter Schnoor through Lange Wieren and look for the red entrance at Wüstestätte 10.",
+      "de": "Gehe von Domsheide über Lange Wieren in den Schnoor und suche den roten Eingang an der Wüstestätte 10."
     }
   },
   {
@@ -1061,7 +1484,7 @@
     "address": "Werderstraße 101, 28199 Bremen",
     "stop": "Wilhelm-Kaisen-Brücke",
     "kind": "outside",
-    "operator": "",
+    "operator": "PUK Projektgesellschaft Umgedrehte Kommode mbH & Co. KG",
     "source": "https://www.denkmalpflege.bremen.de/",
     "text": {
       "zh": "在小威悉河和主河道之间找这座砖水塔。沿公共道路看城堡式轮廓，过桥后也能用长焦把树梢和塔顶收进画面。",
@@ -1080,6 +1503,24 @@
       "zh": "在公共街道上用中焦取景，避开前景车流。拍完可往小威悉河河岸走一段，再从桥上回市中心。",
       "en": "Use a medium focal length from the public street to frame above passing traffic. Then take a short walk by the Kleine Weser and return to the centre across the bridge.",
       "de": "Wähle von der öffentlichen Straße eine mittlere Brennweite, um über den Verkehr hinweg zu fotografieren. Gehe danach ein Stück an der Kleinen Weser entlang und über die Brücke zurück."
+    },
+    "history": {
+      "zh": "曾供城市用水的砖塔以宽厚的方形体量和城堡式轮廓著称。沿公共道路看塔身和上部轮廓，改建区域从街外观察。",
+      "en": "The former municipal water tower is recognisable by its broad square mass and castle-like silhouette. Follow the public street to compare the shaft and roofline, keeping outside the redevelopment area.",
+      "de": "Der frühere städtische Wasserturm fällt durch seinen breiten quadratischen Baukörper und die burgartige Silhouette auf. Vergleiche Schaft und Dachlinie von der öffentlichen Straße außerhalb des Umbaugeländes."
+    },
+    "management": {
+      "url": "https://umgedrehte-kommode.de/impressum/",
+      "text": {
+        "zh": "水塔改建项目由 PUK Projektgesellschaft Umgedrehte Kommode 推进。游客从公共道路欣赏外观。",
+        "en": "PUK Projektgesellschaft Umgedrehte Kommode leads the water tower redevelopment. Visitors can see the exterior from the public street.",
+        "de": "Die PUK Projektgesellschaft Umgedrehte Kommode betreut den Umbau. Die Außenansicht ist von der öffentlichen Straße zugänglich."
+      }
+    },
+    "route": {
+      "zh": "过 Wilhelm-Kaisen-Brücke 到泰尔霍夫南侧，沿 Werderstraße 向东从公共路看塔，沿河步道折返。",
+      "en": "Cross Wilhelm-Kaisen-Brücke to the south side of Teerhof, follow Werderstraße east to see the tower from the street, and return along the river.",
+      "de": "Überquere die Wilhelm-Kaisen-Brücke zur Südseite des Teerhofs und folge der Werderstraße ostwärts zur Außenansicht. Am Wasser geht es zurück."
     }
   },
   {
@@ -1110,6 +1551,17 @@
       "zh": "在 Osterdeich 堤顶拍屋顶与河岸，入场前再近拍看台入口周围的场景。比赛散场人多，可沿堤散步给返程多留一点时间。",
       "en": "Frame the roof and riverbank from the top of the Osterdeich, then photograph the entrance area before going in. Allow extra return time after a match or walk along the embankment first.",
       "de": "Fotografiere Dach und Ufer von der Deichkrone und danach den Eingangsbereich vor dem Einlass. Plane nach dem Spiel mehr Zeit für die Rückfahrt ein oder gehe erst ein Stück am Deich entlang."
+    },
+    "history": {
+      "zh": "体育场贴着威悉河堤，堤顶视线能把城市足球与河岸地形一起看清。普通散步从 Osterdeich 看外观，赛日则按席位找对应入口。",
+      "en": "The stadium sits alongside the Weser embankment, where the view from the top of the dike links Bremen football to the river landscape. See the exterior from Osterdeich, or follow your stand entrance on match day.",
+      "de": "Das Stadion liegt am Weserdeich. Von der Deichkrone sieht man Fußballstadion und Flusslandschaft zusammen. Beim Spaziergang genügt der Blick vom Osterdeich, am Spieltag folgt man dem Eingang des eigenen Blocks."
+    },
+    "management": null,
+    "route": {
+      "zh": "从 Osterdeich 沿堤走向体育场屋顶，比赛日到场后按票面区号转去相应看台。",
+      "en": "Follow Osterdeich along the embankment towards the stadium roof and turn to the stand shown on your match ticket.",
+      "de": "Folge dem Osterdeich bis zum Stadiondach und gehe am Spieltag zum Block auf deiner Eintrittskarte."
     }
   }
 ]

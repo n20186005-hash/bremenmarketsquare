@@ -44,12 +44,13 @@ export default async function SightPage({ params }: Props) {
   const approach = place.outer ? t.transit : t.walk;
   const faq = [
     { question: t.where, answer: `${name} · ${place.address}` },
-    { question: t.how, answer: `${approach} ${t.stop} · ${place.stop}` },
+    { question: t.how, answer: `${place.route[locale]} ${t.stop} · ${place.stop}` },
     { question: t.when, answer: hours },
     { question: t.price, answer: admission },
     { question: t.photoQuestion, answer: place.viewpoint[locale] },
     { question: t.nearbyQ, answer: related.map((p) => p.names[locale]).join(' · ') },
   ];
+  const management = place.management;
   const url = absoluteUrl(nearbyPath(locale, slug));
   const schema = {
     '@context': 'https://schema.org',
@@ -87,7 +88,14 @@ export default async function SightPage({ params }: Props) {
         </div>
       </section>
       <article className="mx-auto max-w-5xl space-y-7 px-5 py-10 sm:px-8">
-        <p className="text-lg leading-relaxed">{place.text[locale]}</p>
+        <Block title={t.about + name}>
+          <p className="leading-relaxed">
+            {management ? management.text[locale] : <><strong>{t.operator}</strong> · {place.operator}</>}
+          </p>
+          {management && <a className={link} href={management.url}>{place.operator}</a>}
+        </Block>
+        <Block title={t.visit}><p className="text-lg leading-relaxed">{place.text[locale]}</p></Block>
+        <Block title={t.history}><p className="leading-relaxed">{place.history[locale]}</p></Block>
         <Block title={t.basic}>
           <dl className="grid gap-4 sm:grid-cols-2">
             {[[t.address, place.address], [t.stop, place.stop], [t.operator, place.operator], [t.hours, hours], [t.tickets, admission]].filter(([, value]) => value).map(([label, value]) => <div key={label}>
@@ -99,12 +107,15 @@ export default async function SightPage({ params }: Props) {
         <Block title={t.transport}>
           <p>{approach}</p>
           <p>{t.stop} · {place.stop}</p>
-          <a className={link} href={transit}>{t.directions}</a>
+          <div className="flex flex-wrap gap-x-5 gap-y-2">
+            <a className={link} href={transit}>{t.directions}</a>
+            <a className={link} href={walk}>{t.walking}</a>
+          </div>
         </Block>
         <Block title={t.route}>
           <ol className="list-decimal space-y-3 ps-5">
-            <li>{approach} <a className={link} href={place.outer ? transit : walk}>{t.map}</a></li>
-            <li>{place.address} · <a className={link} href={place.source}>{t.official}</a></li>
+            <li>{approach} <a className={link} href={place.outer ? transit : walk}>{place.outer ? t.directions : t.walking}</a></li>
+            <li>{place.route[locale]} <a className={link} href={map}>{name}</a> · {place.address}</li>
             <li>{t.related} · {related.map((p, i) => <span key={p.slug}>{i > 0 && ' · '}<a className={link} href={nearbyPath(locale, p.slug)}>{p.names[locale]}</a></span>)}</li>
           </ol>
         </Block>

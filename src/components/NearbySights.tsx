@@ -20,7 +20,7 @@ export default function NearbySights({ locale }: { locale: Locale }) {
   const t = copy[locale];
   return <section id="nearby" className="section-padding">
     <div className="mx-auto max-w-4xl">
-      <h2 className="font-display text-3xl font-semibold sm:text-4xl">{t.title}</h2>
+      <h2 className="font-display text-3xl font-semibold sm:text-4xl">{t.homeNearby}</h2>
       <p className="my-5 text-lg" style={{ color: 'var(--text-secondary)' }}>{t.intro}</p>
       <SightCards locale={locale} items={places.slice(0, 3)} />
       <a className="mt-6 inline-block font-semibold underline underline-offset-4" href={nearbyPath(locale)}>{t.nearby}</a>
