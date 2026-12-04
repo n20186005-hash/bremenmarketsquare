@@ -3,6 +3,8 @@ import Header from '@/components/Header';
 import Hero from '@/components/Hero';
 import Intro from '@/components/Intro';
 import Highlights from '@/components/Highlights';
+import NearbySights from '@/components/NearbySights';
+import type { Locale } from '@/lib/nearby';
 import Story from '@/components/Story';
 import WeatherPanel from '@/components/WeatherPanel';
 import Facilities from '@/components/Facilities';
@@ -57,6 +59,7 @@ export default async function HomePage({
         <Hero />
         <Intro />
         <Highlights />
+        <NearbySights locale={locale as Locale} />
         <Story />
         <WeatherPanel locale={locale as 'zh' | 'en' | 'de'} />
         <Facilities />

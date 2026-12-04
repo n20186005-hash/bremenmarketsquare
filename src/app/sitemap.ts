@@ -1,4 +1,5 @@
 import { MetadataRoute } from 'next';
+import { places } from '@/lib/nearby';
 import { siteUrl } from '@/lib/site';
 
 export const dynamic = 'force-static';
@@ -6,7 +7,7 @@ export const dynamic = 'force-static';
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = siteUrl;
   const locales = ['zh', 'en', 'de'];
-  const routes = ['', '/privacy-policy', '/terms-of-service', '/cookie-settings'];
+  const routes = ['', '/privacy-policy', '/terms-of-service', '/cookie-settings', '/nearby', ...places.map(({ slug }) => `/nearby/${slug}`)];
 
   const sitemap: MetadataRoute.Sitemap = [];
 

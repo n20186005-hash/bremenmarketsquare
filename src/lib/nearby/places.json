@@ -1,0 +1,1115 @@
+[
+  {
+    "slug": "rathaus",
+    "names": {
+      "zh": "不来梅市政厅",
+      "en": "Bremen Town Hall",
+      "de": "Bremer Rathaus"
+    },
+    "address": "Am Markt 21, 28195 Bremen",
+    "stop": "Domsheide",
+    "kind": "tour",
+    "operator": "Freie Hansestadt Bremen",
+    "source": "https://www.bremen.eu/tourism/sights/world-heritage-town-hall-and-roland",
+    "text": {
+      "zh": "从广场中央看威悉文艺复兴式立面，再绕到西侧找城市乐师。上层大厅的参观随导览进行，想进室内可先选场次。",
+      "en": "Start in the square for the Weser Renaissance façade, then go round the west side to the Town Musicians. Book a guided tour to see the Upper Hall.",
+      "de": "Betrachte die Weserrenaissance-Fassade vom Platz aus und gehe dann zur Westseite mit den Stadtmusikanten. Die Obere Halle besichtigst du bei einer Führung."
+    },
+    "image": "/nearby/rathaus.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bremer_Rathaus_und_Bremer_Roland_%282007%29.jpg",
+    "outer": false,
+    "related": [
+      "roland",
+      "town-musicians",
+      "cathedral"
+    ],
+    "viewpoint": {
+      "zh": "在广场南侧取广角，把整排拱廊和屋顶山墙拍进去。接着从侧面绕向 Domshof，看老市政厅与新市政厅之间的建筑变化。",
+      "en": "Use a wide angle from the south side of the square to fit the arcades and roof gables. Then go round towards Domshof to see where the historic Town Hall meets the newer building.",
+      "de": "Fotografiere die Arkaden und Dachgiebel mit Weitwinkel von der Südseite des Markts. Gehe dann zum Domshof und achte auf den Übergang vom Alten zum Neuen Rathaus."
+    }
+  },
+  {
+    "slug": "roland",
+    "names": {
+      "zh": "不来梅罗兰像",
+      "en": "Bremen Roland",
+      "de": "Bremer Roland"
+    },
+    "address": "Am Markt, 28195 Bremen",
+    "stop": "Domsheide",
+    "kind": "out",
+    "operator": "Freie Hansestadt Bremen",
+    "source": "https://www.bremen.eu/tourism/sights/world-heritage-town-hall-and-roland",
+    "text": {
+      "zh": "从市政厅前找手持长剑的石像，再移到侧面看盾徽。雕像立于 1404 年，与市政厅同列世界遗产。",
+      "en": "Find the stone figure with the sword in front of the Town Hall, then move to one side to see the shield. Dating from 1404, it shares World Heritage status with the Town Hall.",
+      "de": "Suche vor dem Rathaus die Steinfigur mit dem Schwert und gehe seitlich zum Schild. Der Roland von 1404 gehört zusammen mit dem Rathaus zum Welterbe."
+    },
+    "image": "/nearby/roland.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:RolandBremen02.jpg",
+    "outer": false,
+    "related": [
+      "rathaus",
+      "town-musicians",
+      "cathedral"
+    ],
+    "viewpoint": {
+      "zh": "先退到广场中间拍全身和身后的立面，再走近看剑、盾与脚下的小人像。市场搭棚时从侧边找完整视线。",
+      "en": "Start in the middle of the square to get the whole figure and the façades behind it. Then get closer for the sword, shield and small figure at his feet. When stalls are up, look for a clear angle from the side.",
+      "de": "Gehe für die ganze Figur und die Fassaden dahinter zuerst in die Platzmitte. Aus der Nähe siehst du Schwert, Schild und die kleine Figur zu Füßen des Rolands. Bei Marktständen ist die Seitenansicht oft freier."
+    }
+  },
+  {
+    "slug": "town-musicians",
+    "names": {
+      "zh": "不来梅城市乐师雕像",
+      "en": "Bremen Town Musicians",
+      "de": "Bremer Stadtmusikanten"
+    },
+    "address": "Am Markt 21, 28195 Bremen",
+    "stop": "Domsheide",
+    "kind": "out",
+    "operator": "Freie Hansestadt Bremen",
+    "source": "https://www.bremen.eu/tourism/sights/bremen-town-musicians",
+    "text": {
+      "zh": "到市政厅西侧找格哈德·马克斯的铜像。拍全驴、狗、猫、公鸡四层时往后退几步，给排队合影的游客留出空间。",
+      "en": "Find Gerhard Marcks’s bronze on the west side of the Town Hall. Step back to fit the donkey, dog, cat and rooster in one frame and leave room for the photo queue.",
+      "de": "Die Bronze von Gerhard Marcks steht an der Westseite des Rathauses. Gehe für Esel, Hund, Katze und Hahn im selben Bild ein paar Schritte zurück und halte Platz für die Wartenden frei."
+    },
+    "image": "/nearby/town-musicians.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Die_Bremer_Stadtmusikanten_von_Gerhard_Marcks_%282025%29.jpg",
+    "outer": false,
+    "related": [
+      "roland",
+      "cathedral",
+      "rathaus"
+    ],
+    "viewpoint": {
+      "zh": "背靠市政厅西侧的砖墙取竖幅。最上方公鸡容易被裁掉，等合照队伍换人时再举相机。",
+      "en": "Frame vertically with the brick wall of the Town Hall behind the statue. Leave space for the rooster and wait for a gap between groups taking portraits.",
+      "de": "Wähle ein Hochformat mit der Backsteinwand des Rathauses im Hintergrund. Lass oben Platz für den Hahn und warte auf eine Lücke zwischen den Fotogruppen."
+    }
+  },
+  {
+    "slug": "cathedral",
+    "names": {
+      "zh": "不来梅圣彼得大教堂",
+      "en": "St Peter’s Cathedral",
+      "de": "St. Petri Dom Bremen"
+    },
+    "address": "Sandstraße 10–12, 28195 Bremen",
+    "stop": "Domsheide",
+    "kind": "church",
+    "operator": "St. Petri Domgemeinde Bremen",
+    "source": "https://www.stpetridom.de/",
+    "text": {
+      "zh": "从 Domshof 抬头看双塔，再进中殿看砖拱和侧廊。教堂参观与登塔分开安排，礼拜期间留出安静空间。",
+      "en": "Look up at the twin towers from Domshof, then walk through the nave to see the brick vaulting and aisles. Plan the tower separately and give services a quiet space.",
+      "de": "Blicke vom Domshof zu den beiden Türmen und gehe dann ins Mittelschiff zu den Backsteingewölben. Plane die Turmbesteigung separat und halte während der Gottesdienste Abstand."
+    },
+    "image": "/nearby/cathedral.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bremen_Domt%C3%BCrme_19h44.jpg",
+    "outer": false,
+    "related": [
+      "town-musicians",
+      "schuetting",
+      "roland"
+    ],
+    "viewpoint": {
+      "zh": "在 Domshof 靠外缘用竖幅拍双塔。进教堂后先在中殿看纵深，再沿允许通行的侧廊观察拱顶与窗户。",
+      "en": "Frame both towers vertically from the edge of Domshof. Inside, start with the long view down the nave, then look at the vaults and windows from an open aisle.",
+      "de": "Nimm beide Türme vom Rand des Domshofs im Hochformat auf. Drinnen lohnt zuerst der Längsblick durchs Mittelschiff, danach der Blick auf Gewölbe und Fenster vom zugänglichen Seitenschiff."
+    }
+  },
+  {
+    "slug": "schuetting",
+    "names": {
+      "zh": "不来梅商会大楼",
+      "en": "Schütting",
+      "de": "Schütting"
+    },
+    "address": "Am Markt 13, 28195 Bremen",
+    "stop": "Domsheide",
+    "kind": "outside",
+    "operator": "Handelskammer Bremen – IHK für Bremen und Bremerhaven",
+    "source": "https://www.handelskammer-bremen.de/",
+    "text": {
+      "zh": "站在罗兰像一侧回望广场南缘，商会大楼的阶梯山墙、石雕门框和金色铭文可以放进同一画面。",
+      "en": "Look back from the Roland towards the south side of the square to frame the merchant hall’s stepped gable, carved portal and gold inscription.",
+      "de": "Blicke vom Roland zur Südseite des Markts. Staffelgiebel, Steinportal und goldene Inschrift des Kaufmannshauses passen aus dieser Richtung ins Bild."
+    },
+    "image": "/nearby/schuetting.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:HB_2016-0607_photo02_Schuetting.jpg",
+    "outer": false,
+    "related": [
+      "cathedral",
+      "liebfrauenkirche",
+      "town-musicians"
+    ],
+    "viewpoint": {
+      "zh": "先拍对称的正立面，再用中焦看大门上方的铭文。和广场对面的市政厅一起看，两座建筑正好讲出市民与商人的不同历史。",
+      "en": "Take a straight-on façade photo first, then use a tighter frame for the inscription above the portal. Compare the merchant hall with the Town Hall across the square.",
+      "de": "Fotografiere die Fassade frontal und danach die Inschrift über dem Portal in einem engeren Ausschnitt. Vergleiche das Kaufmannshaus mit dem gegenüberliegenden Rathaus."
+    }
+  },
+  {
+    "slug": "liebfrauenkirche",
+    "names": {
+      "zh": "不来梅圣母教堂",
+      "en": "Church of Our Lady",
+      "de": "Unser Lieben Frauen Kirche"
+    },
+    "address": "Unser Lieben Frauen Kirchhof 27, 28195 Bremen",
+    "stop": "Schüsselkorb",
+    "kind": "church",
+    "operator": "Gemeinde Unser Lieben Frauen",
+    "source": "https://www.kirche-bremen.de/unser-lieben-frauen/kirche/",
+    "text": {
+      "zh": "从花市旁走向教堂，进门后沿侧廊看阿尔弗雷德·马内西耶设计的彩窗。阴天也值得留几分钟看窗色。",
+      "en": "Approach from the flower market and follow the aisle to see the stained glass designed by Alfred Manessier. Give the windows a few minutes even on an overcast day.",
+      "de": "Gehe vom Blumenmarkt zur Kirche und folge drinnen dem Seitenschiff zu den Glasfenstern von Alfred Manessier. Auch bei bedecktem Himmel lohnt sich der Blick auf die Farben."
+    },
+    "image": "/nearby/liebfrauenkirche.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Liebfrauenkirche_02.jpg",
+    "outer": false,
+    "related": [
+      "schuetting",
+      "domshof",
+      "cathedral"
+    ],
+    "viewpoint": {
+      "zh": "从花市一侧的空处拍教堂外轮廓。看彩窗时先站远一点看成片色块，再靠近看线条，礼拜时避免使用闪光灯。",
+      "en": "Frame the church from a clear spot on the flower-market side. Inside, step back for the colour fields in the glass and move closer for the lines. Keep the flash off during worship.",
+      "de": "Fotografiere die Kirche von einer freien Stelle am Blumenmarkt. Betrachte die Farbflächen der Fenster von weiter hinten und die Linien aus der Nähe. Lass den Blitz während des Gottesdienstes aus."
+    }
+  },
+  {
+    "slug": "boettcherstrasse",
+    "names": {
+      "zh": "贝特歇尔街",
+      "en": "Böttcherstraße",
+      "de": "Böttcherstraße"
+    },
+    "address": "Böttcherstraße, 28195 Bremen",
+    "stop": "Domsheide",
+    "kind": "out",
+    "operator": "",
+    "source": "https://www.bremen.eu/tourism/sights/boettcherstrasse",
+    "text": {
+      "zh": "从市场广场入口的金色浮雕走进砖铺街巷，沿途看表现主义砖墙和院落，走到另一端可接威悉河边。",
+      "en": "Enter beneath the gold relief from Market Square, pausing at the expressionist brickwork and courtyards before continuing towards the Weser.",
+      "de": "Gehe vom Marktplatz unter dem goldenen Relief in die Gasse. Unterwegs lohnen sich die expressionistischen Backsteinfassaden und Höfe, bevor du zur Weser weitergehst."
+    },
+    "image": "/nearby/boettcherstrasse.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:EngelBoettcherstrasse.jpg",
+    "outer": false,
+    "related": [
+      "glockenspiel",
+      "paula-modersohn-becker-museum",
+      "schlachte"
+    ],
+    "viewpoint": {
+      "zh": "在广场入口先拍金色浮雕与下面的门洞，再沿墙找不同的砖砌纹样。街巷窄，拍全景时优先用广角。",
+      "en": "Photograph the gold relief and the arch beneath it at the market entrance, then find the changes in the brick patterns along the street. A wide lens works well in the narrow passage.",
+      "de": "Fotografiere am Markteingang das goldene Relief mit dem Durchgang darunter. Suche danach die wechselnden Backsteinmuster entlang der Gasse. In der Enge hilft ein Weitwinkel."
+    }
+  },
+  {
+    "slug": "glockenspiel",
+    "names": {
+      "zh": "不来梅瓷钟楼",
+      "en": "House of the Glockenspiel",
+      "de": "Haus des Glockenspiels"
+    },
+    "address": "Böttcherstraße 4, 28195 Bremen",
+    "stop": "Domsheide",
+    "kind": "chimes",
+    "operator": "",
+    "source": "https://www.bremen.de/tourismus/glockenspiel",
+    "text": {
+      "zh": "到院中抬头找两座山墙之间的三十口迈森瓷钟。整点响钟时也看旁边塔内轮换出现的木雕航海图板。",
+      "en": "Look up between the gables for thirty Meissen porcelain bells. When they ring, watch for the rotating carved panels of ocean voyagers in the adjoining tower.",
+      "de": "Blicke zwischen den Giebeln zu den dreißig Meißener Porzellanglocken. Wenn sie erklingen, drehen sich im benachbarten Turm geschnitzte Tafeln mit Ozeanüberquerern."
+    },
+    "image": "/nearby/glockenspiel.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Haus-des-Glockenspiels-Bremen.jpg",
+    "outer": false,
+    "related": [
+      "boettcherstrasse",
+      "paula-modersohn-becker-museum",
+      "schlachte"
+    ],
+    "viewpoint": {
+      "zh": "提前几分钟到院中，站在既能抬头看钟又能侧望木雕转塔的位置。想拍声音和动作，短视频比单张照片更合适。",
+      "en": "Arrive a few minutes early and choose a courtyard spot where both the bells and rotating panels are visible. A short video captures the sound and movement together.",
+      "de": "Komm ein paar Minuten früher und suche im Hof einen Platz mit Blick auf Glocken und Drehturm. Ein kurzes Video zeigt Klang und Bewegung gemeinsam."
+    }
+  },
+  {
+    "slug": "paula-modersohn-becker-museum",
+    "names": {
+      "zh": "保拉·莫德松-贝克尔博物馆",
+      "en": "Paula Modersohn-Becker Museum",
+      "de": "Paula Modersohn-Becker Museum"
+    },
+    "address": "Böttcherstraße 6–10, 28195 Bremen",
+    "stop": "Domsheide",
+    "kind": "paula",
+    "operator": "Museen Böttcherstraße",
+    "source": "https://www.museen-boettcherstrasse.de/index.php/information/oeffnungszeiten-und-eintrittspreise/",
+    "text": {
+      "zh": "先抬头看贝恩哈德·赫特格设计的砖建筑，再进馆看保拉·莫德松-贝克尔的画。把外墙和展厅放在同一次停留里看，能读出这座馆的两条线索。",
+      "en": "Look up at Bernhard Hoetger’s brick building before going inside to see paintings by Paula Modersohn-Becker. The architecture and collection give you two ways into the same visit.",
+      "de": "Sieh dir Bernhard Hoetgers Backsteinbau an, bevor du die Bilder von Paula Modersohn-Becker besuchst. Architektur und Sammlung geben dem Besuch zwei verschiedene Schwerpunkte."
+    },
+    "image": "/nearby/paula-modersohn-becker-museum.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:PMB_museum.jpg",
+    "outer": false,
+    "related": [
+      "glockenspiel",
+      "schlachte",
+      "boettcherstrasse"
+    ],
+    "viewpoint": {
+      "zh": "在街对侧斜拍砖墙转角，能带出砖纹的起伏。进馆后可先挑几幅肖像慢看，再回到整体展线。",
+      "en": "Photograph the brick corner diagonally from across the lane so the brick relief catches the light. Inside, spend time with a few portraits before following the rest of the exhibition.",
+      "de": "Fotografiere die Ecke schräg von der gegenüberliegenden Gassenseite, damit das Backsteinrelief zur Geltung kommt. Nimm dir drinnen zuerst Zeit für einige Porträts."
+    }
+  },
+  {
+    "slug": "schnoor",
+    "names": {
+      "zh": "施诺尔老城区",
+      "en": "Schnoor Quarter",
+      "de": "Schnoorviertel"
+    },
+    "address": "Schnoor, 28195 Bremen",
+    "stop": "Domsheide",
+    "kind": "out",
+    "operator": "",
+    "source": "https://www.bremen.eu/tourism/sights/schnoor-quarter",
+    "text": {
+      "zh": "由 Lange Wieren 钻进窄巷，慢走看木骨架小屋、店招和石板路。往南接 Marterburg，拍照时靠边给行人留路。",
+      "en": "Enter the narrow lanes from Lange Wieren for timber-framed houses, shop signs and cobbles. Continue towards Marterburg and step aside when taking photos.",
+      "de": "Gehe über Lange Wieren in die engen Gassen mit Fachwerkhäusern, Ladenschildern und Kopfsteinpflaster. Weiter geht es zur Marterburg. Halte beim Fotografieren den Weg frei."
+    },
+    "image": "/nearby/schnoor.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Schnoor_Bremen.jpg",
+    "outer": false,
+    "related": [
+      "st-johann",
+      "bremer-geschichtenhaus",
+      "cathedral"
+    ],
+    "viewpoint": {
+      "zh": "想拍连续的山墙，就在巷子转弯处朝纵深取景。石板路较颠，推车或拖箱时可以走外侧街道进入再折回。",
+      "en": "Use a bend in the lane to frame a sequence of gables. The cobbles make for a bumpy ride. With a buggy or suitcase, enter from an edge street and return that way.",
+      "de": "Am Knick einer Gasse passen mehrere Giebel hintereinander ins Bild. Das Pflaster ist uneben. Mit Kinderwagen oder Rollkoffer gehst du am besten von einer Randstraße hinein und wieder zurück."
+    }
+  },
+  {
+    "slug": "st-johann",
+    "names": {
+      "zh": "施诺尔圣约翰教堂",
+      "en": "St John’s Church",
+      "de": "St. Johann"
+    },
+    "address": "Hohe Straße 2, 28195 Bremen",
+    "stop": "Domsheide",
+    "kind": "church",
+    "operator": "Katholische Propsteigemeinde St. Johann",
+    "source": "https://www.st-johann-bremen.de/",
+    "text": {
+      "zh": "在施诺尔边缘沿 Hohe Straße 找砖砌教堂。先看外部的哥特式山墙，再入内看昔日方济各会修道院留下的教堂空间。",
+      "en": "Follow Hohe Straße to the brick church on the edge of Schnoor. Look at the Gothic gable before going into the surviving church of the former Franciscan monastery.",
+      "de": "Folge der Hohen Straße zur Backsteinkirche am Rand des Schnoors. Schau zuerst auf den gotischen Giebel und dann in den erhaltenen Kirchenraum des ehemaligen Franziskanerklosters."
+    },
+    "image": "/nearby/st-johann.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bremen_St._Johann_2020-04-08%28099%29.jpg",
+    "outer": false,
+    "related": [
+      "schnoor",
+      "bremer-geschichtenhaus",
+      "cathedral"
+    ],
+    "viewpoint": {
+      "zh": "在 Hohe Straße 找能同时看见山墙和侧墙的斜角。若只留半小时给施诺尔，教堂外观可以放在东侧进巷的第一站。",
+      "en": "Find an angle on Hohe Straße that shows the gable and side wall together. For a short Schnoor walk, make the church exterior your first stop as you enter from the east.",
+      "de": "Suche in der Hohen Straße einen schrägen Blick auf Giebel und Seitenwand. Bei einem kurzen Schnoor-Rundgang eignet sich die Kirche als erster Halt von Osten."
+    }
+  },
+  {
+    "slug": "schlachte",
+    "names": {
+      "zh": "施拉赫特河滨步道",
+      "en": "Schlachte Promenade",
+      "de": "Weserpromenade Schlachte"
+    },
+    "address": "Schlachte, 28195 Bremen",
+    "stop": "Martinistraße",
+    "kind": "out",
+    "operator": "",
+    "source": "https://www.schlachte.de/",
+    "text": {
+      "zh": "从 Martinistraße 下到威悉河边，沿旧码头看系泊船和对岸的泰尔霍夫。上层露台适合休息，下层步道更接近水面。",
+      "en": "Drop down to the Weser from Martinistraße and follow the old quays past moored boats and views towards Teerhof. The upper terraces are good for a break and the lower path stays closer to the water.",
+      "de": "Gehe von der Martinistraße hinunter zur Weser und folge dem alten Kai an Schiffen und dem Blick zum Teerhof vorbei. Oben laden Terrassen zur Pause ein, unten verläuft der Weg näher am Wasser."
+    },
+    "image": "/nearby/schlachte.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:BremenSchlachte-03.jpg",
+    "outer": false,
+    "related": [
+      "paula-modersohn-becker-museum",
+      "weserburg",
+      "glockenspiel"
+    ],
+    "viewpoint": {
+      "zh": "从桥上取全景，把老城天际线、停泊船只和倒影同时收入画面。周末想避开露台人群，可沿靠水的一层继续走。",
+      "en": "Use the bridge to frame the old-town skyline, moored boats and reflections together. On busy weekends the lower waterside path is a good way past the terrace crowds.",
+      "de": "Von der Brücke passen Altstadtsilhouette, Schiffe und Spiegelungen zusammen ins Bild. An vollen Wochenenden kommst du unten am Wasser gut an den Terrassen vorbei."
+    }
+  },
+  {
+    "slug": "domshof",
+    "names": {
+      "zh": "多姆广场",
+      "en": "Domshof",
+      "de": "Domshof"
+    },
+    "address": "Domshof, 28195 Bremen",
+    "stop": "Schüsselkorb",
+    "kind": "out",
+    "operator": "",
+    "source": "https://www.bremen.eu/tourism/sights/market-square",
+    "text": {
+      "zh": "从大教堂北侧走进这片开阔广场。赶早可把市场摊位纳入路线，拍建筑则沿广场边缘把双塔和市政厅收入画面。",
+      "en": "Enter this open square from the north side of the cathedral. Come early to include the market stalls, or use the edge of the square to frame the twin towers and Town Hall.",
+      "de": "Betritt den offenen Platz an der Nordseite des Doms. Morgens passen die Marktstände in den Rundgang. Vom Rand des Platzes lassen sich Domtürme und Rathaus fotografieren."
+    },
+    "image": "/nearby/domshof.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Domshof_01.jpg",
+    "outer": false,
+    "related": [
+      "liebfrauenkirche",
+      "schuetting",
+      "cathedral"
+    ],
+    "viewpoint": {
+      "zh": "站到广场北侧向大教堂取横幅，把前景留给市场摊位或广场活动。想拍干净的石铺广场，就选摊位收起之后。",
+      "en": "Stand on the north side for a wide view towards the cathedral, leaving foreground space for stalls or events. Come after the stalls have been cleared for an open view of the paving.",
+      "de": "Fotografiere von der Nordseite breit in Richtung Dom und lasse Platz für Marktstände oder Veranstaltungen im Vordergrund. Nach dem Abbau der Stände siehst du mehr vom Pflaster."
+    }
+  },
+  {
+    "slug": "kunsthalle",
+    "names": {
+      "zh": "不来梅美术馆",
+      "en": "Kunsthalle Bremen",
+      "de": "Kunsthalle Bremen"
+    },
+    "address": "Am Wall 207, 28195 Bremen",
+    "stop": "Theater am Goetheplatz",
+    "kind": "kunst",
+    "operator": "Kunstverein in Bremen",
+    "source": "https://www.kunsthalle-bremen.de/",
+    "text": {
+      "zh": "从城壕公园东端走到馆前台阶。馆内可从欧洲绘画走到版画与现代艺术，时间紧就选一个楼层和当期展。",
+      "en": "Walk from the east end of Wallanlagen to the gallery steps. Inside, move from European painting to prints and modern art, or choose one floor and the current exhibition for a short visit.",
+      "de": "Gehe vom östlichen Ende der Wallanlagen zur Freitreppe. Drinnen reicht der Rundgang von europäischer Malerei bis zu Grafik und moderner Kunst. Bei wenig Zeit genügen ein Stockwerk und die aktuelle Ausstellung."
+    },
+    "image": "/nearby/kunsthalle.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Kunsthalle-HB_20110824_img-01.jpg",
+    "outer": false,
+    "related": [
+      "gerhard-marcks-haus",
+      "wilhelm-wagenfeld-haus",
+      "theater-am-goetheplatz"
+    ],
+    "viewpoint": {
+      "zh": "馆前台阶对面的直视角度适合拍对称立面。进馆时先看展厅图，按喜欢的年代选方向，再留点时间给临展。",
+      "en": "The straight view from opposite the steps shows the symmetry of the façade. Inside, check the floor plan, pick a period you enjoy and allow time for the special exhibition.",
+      "de": "Vom Gegenüber der Freitreppe siehst du die symmetrische Fassade. Schau drinnen zuerst auf den Museumsplan und wähle eine Epoche. Lass auch Zeit für die Sonderausstellung."
+    }
+  },
+  {
+    "slug": "gerhard-marcks-haus",
+    "names": {
+      "zh": "格哈德·马克斯雕塑馆",
+      "en": "Gerhard Marcks House",
+      "de": "Gerhard-Marcks-Haus"
+    },
+    "address": "Am Wall 208, 28195 Bremen",
+    "stop": "Theater am Goetheplatz",
+    "kind": "museum",
+    "operator": "Gerhard-Marcks-Stiftung",
+    "source": "https://marcks.de/besuch/oeffnungszeiten-preise/",
+    "text": {
+      "zh": "看过驴和公鸡的铜像后，到这座小馆专看创作者的雕塑和纸上作品。绕展品走一圈，从背面再看人物轮廓。",
+      "en": "After seeing the bronze donkey and rooster, come here for the sculptor’s other works and drawings. Walk around the freestanding pieces to see the figures from behind.",
+      "de": "Besuche nach Esel und Hahn die weiteren Plastiken und Zeichnungen ihres Bildhauers. Gehe um frei stehende Werke herum und betrachte die Figuren auch von hinten."
+    },
+    "image": "/nearby/gerhard-marcks-haus.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ostertorwache_Gerhard-Marcks-Haus.jpg",
+    "outer": false,
+    "related": [
+      "kunsthalle",
+      "wilhelm-wagenfeld-haus",
+      "theater-am-goetheplatz"
+    ],
+    "viewpoint": {
+      "zh": "在 Am Wall 一侧把柱廊和低矮侧翼一起入镜。若想同时逛两座东门展馆，先核对雕塑馆与对面设计馆各自的展期。",
+      "en": "Frame the columns and low wing together from Am Wall. If you want both gatehouse museums, check the sculpture and design exhibitions separately before you go.",
+      "de": "Fotografiere Säulen und niedrigen Seitenflügel gemeinsam von der Straße Am Wall. Prüfe für beide Torhäuser die Ausstellungen getrennt, bevor du sie kombinierst."
+    }
+  },
+  {
+    "slug": "wilhelm-wagenfeld-haus",
+    "names": {
+      "zh": "威廉·瓦根费尔德设计馆",
+      "en": "Wilhelm Wagenfeld House",
+      "de": "Wilhelm-Wagenfeld-Haus"
+    },
+    "address": "Am Wall 209, 28195 Bremen",
+    "stop": "Theater am Goetheplatz",
+    "kind": "museum",
+    "operator": "Wilhelm Wagenfeld Stiftung",
+    "source": "https://www.wilhelm-wagenfeld-stiftung.de/",
+    "text": {
+      "zh": "在旧城东门的古典建筑里看日用品设计。把展出的灯具或器皿与自己的使用习惯对照，再顺路去对面的雕塑馆。",
+      "en": "Look at everyday design inside the old eastern gatehouse. Compare the lamps or vessels on display with objects you use at home, then continue to the sculpture museum opposite.",
+      "de": "Sieh dir Alltagsdesign im klassizistischen Torhaus an. Vergleiche ausgestellte Leuchten oder Gefäße mit Dingen zu Hause und gehe danach zum Skulpturenmuseum gegenüber."
+    },
+    "image": "/nearby/wilhelm-wagenfeld-haus.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bremen_Wilhelm_Wagenfeld.jpg",
+    "outer": false,
+    "related": [
+      "gerhard-marcks-haus",
+      "theater-am-goetheplatz",
+      "kunsthalle"
+    ],
+    "viewpoint": {
+      "zh": "从人行道斜拍门柱与山墙留出纵深。短访时选一组展品仔细看材质、排列和用途，比匆匆走一圈更容易看出设计细节。",
+      "en": "Shoot obliquely from the pavement to give the columns and pediment depth. On a short visit, focus on the materials, arrangement and use of one group of objects.",
+      "de": "Fotografiere Säulen und Giebel schräg vom Gehweg. Bei einem kurzen Besuch lohnt es sich, Material, Anordnung und Gebrauch einer Objektgruppe genauer anzusehen."
+    }
+  },
+  {
+    "slug": "theater-am-goetheplatz",
+    "names": {
+      "zh": "歌德广场剧院",
+      "en": "Theatre on Goetheplatz",
+      "de": "Theater am Goetheplatz"
+    },
+    "address": "Goetheplatz 1–3, 28203 Bremen",
+    "stop": "Theater am Goetheplatz",
+    "kind": "event",
+    "operator": "Theater Bremen GmbH",
+    "source": "https://www.theaterbremen.de/",
+    "text": {
+      "zh": "在 Am Wall 尽头看剧院柱廊，晚场前可从美术馆步行过来。订票时核对剧场名称和演出语言，不同厅入口有别。",
+      "en": "Look at the theatre portico at the end of Am Wall and walk over from the Kunsthalle before an evening show. Check the venue and performance language when booking, since the stages have different entrances.",
+      "de": "Sieh dir am Ende des Walls den Säuleneingang des Theaters an. Vor der Abendvorstellung kannst du von der Kunsthalle herüberlaufen. Prüfe beim Buchen Spielstätte und Sprache, denn die Eingänge liegen getrennt."
+    },
+    "image": "/nearby/theater-am-goetheplatz.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Goethetheater_Bremen_stitched_2009_PD.jpg",
+    "outer": false,
+    "related": [
+      "wilhelm-wagenfeld-haus",
+      "wallanlagen",
+      "gerhard-marcks-haus"
+    ],
+    "viewpoint": {
+      "zh": "从广场外缘拍带柱廊和剧目海报的正面。演出结束后街道较热闹，返程可直接查看同名电车站下一班车。",
+      "en": "Frame the portico and performance posters from the far side of the square. After the show, use the tram stop of the same name to check the next departure.",
+      "de": "Setze vom gegenüberliegenden Platzrand Säulen und Plakate ins Bild. Nach der Vorstellung kannst du an der gleichnamigen Haltestelle die nächste Straßenbahn prüfen."
+    }
+  },
+  {
+    "slug": "wallanlagen",
+    "names": {
+      "zh": "不来梅城壕公园",
+      "en": "Bremen Wallanlagen",
+      "de": "Bremer Wallanlagen"
+    },
+    "address": "Am Wall, 28195 Bremen",
+    "stop": "Herdentor",
+    "kind": "out",
+    "operator": "Umweltbetrieb Bremen",
+    "source": "https://www.bremen.eu/tourism/top-parks",
+    "text": {
+      "zh": "沿原城防壕沟弯曲的水岸走，从 Herdentor 向东可接美术馆。若从老城北端进来，先找风车，再选有树荫的一侧。",
+      "en": "Follow the bends of the former defensive moat east from Herdentor towards the Kunsthalle. Entering from the north of the old town, find the windmill first and then choose a shaded path.",
+      "de": "Folge den Kurven des früheren Festungsgrabens vom Herdentor ostwärts zur Kunsthalle. Vom Norden der Altstadt aus findest du zuerst die Mühle und danach einen schattigen Weg."
+    },
+    "image": "/nearby/wallanlagen.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bremen%2C_water_moat_of_the_ancient_defence_system-1.JPG",
+    "outer": false,
+    "related": [
+      "theater-am-goetheplatz",
+      "wilhelm-wagenfeld-haus",
+      "gerhard-marcks-haus"
+    ],
+    "viewpoint": {
+      "zh": "找城壕转弯处，把水面和两岸树冠一起拍进去。走累了可在 Herdentor 折回市中心，想继续则沿壕沟东行。",
+      "en": "At a bend in the moat, frame the water with the trees on both banks. Turn back into town at Herdentor for a shorter walk or carry on east along the moat.",
+      "de": "Am Knick des Grabens passen Wasser und Baumkronen beider Ufer ins Bild. Für eine kurze Runde gehst du am Herdentor zurück in die Stadt, für eine längere folgst du dem Graben nach Osten."
+    }
+  },
+  {
+    "slug": "muehle-am-wall",
+    "names": {
+      "zh": "城壕风车",
+      "en": "Am Wall Windmill",
+      "de": "Mühle am Wall"
+    },
+    "address": "Am Wall 212, 28195 Bremen",
+    "stop": "Herdentor",
+    "kind": "outside",
+    "operator": "",
+    "source": "https://www.bremen.eu/tourism/top-parks",
+    "text": {
+      "zh": "从城壕步道的对岸拍风车全身，能同时带入坡地和水面。走近磨坊前先看清台阶，室内餐饮另按店铺时间。",
+      "en": "Photograph the whole windmill from across the moat to include the slope and the water. Look for the steps on the approach. The restaurant inside keeps its own hours.",
+      "de": "Fotografiere die ganze Mühle vom gegenüberliegenden Ufer mit Hang und Wasser im Bild. Achte auf die Stufen beim Hinaufgehen. Das Restaurant hat eigene Öffnungszeiten."
+    },
+    "image": "/nearby/muehle-am-wall.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Windmuehle_Bremen_am_Wall.jpg",
+    "outer": false,
+    "related": [
+      "wallanlagen",
+      "hauptbahnhof",
+      "uebersee-museum"
+    ],
+    "viewpoint": {
+      "zh": "用横幅把坡面、风车叶片和树冠一起拍进来。拍完可沿水边走回 Herdentor，接火车站方向不用再爬风车所在的坡。",
+      "en": "Frame the slope, sails and treetops together. After the photo, follow the water towards Herdentor and the station without climbing back up the mill hill.",
+      "de": "Nimm Hang, Flügel und Baumkronen gemeinsam ins Querformat. Danach kommst du am Wasser über das Herdentor Richtung Bahnhof, ohne noch einmal auf den Mühlenhügel zu steigen."
+    }
+  },
+  {
+    "slug": "weserburg",
+    "names": {
+      "zh": "威悉堡现代艺术博物馆",
+      "en": "Weserburg Museum of Modern Art",
+      "de": "Weserburg Museum für moderne Kunst"
+    },
+    "address": "Teerhof 20, 28199 Bremen",
+    "stop": "Westerstraße",
+    "kind": "weserburg",
+    "operator": "Weserburg Museum für moderne Kunst",
+    "source": "https://weserburg.de/besuch/preise/",
+    "text": {
+      "zh": "跨到泰尔霍夫岛上，砖仓库群里的现代艺术馆就在两段河水之间。把展览和桥上的河景放在同一趟行程里。",
+      "en": "Cross to Teerhof to find the contemporary art museum among brick warehouses between two branches of the river. Pair the exhibition with the views from the bridge.",
+      "de": "Überquere die Weser zum Teerhof. Das Museum für Gegenwartskunst liegt zwischen Backsteinspeichern und zwei Flussarmen. Verbinde die Ausstellung mit dem Blick von der Brücke."
+    },
+    "image": "/nearby/weserburg.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:TeerhofWeserburg-02.jpg",
+    "outer": false,
+    "related": [
+      "schlachte",
+      "paula-modersohn-becker-museum",
+      "glockenspiel"
+    ],
+    "viewpoint": {
+      "zh": "从对岸或桥上拍一排仓库的山墙，河面可作前景。看展前后各留一点步行时间，方便从另一岸看完整岛尖。",
+      "en": "Photograph the line of warehouse gables from the far bank or bridge with the river in front. Leave time to walk along the opposite shore for a view of the island tip.",
+      "de": "Fotografiere die Speichergiebel vom anderen Ufer oder von der Brücke mit dem Fluss im Vordergrund. Plane Zeit für den Blick vom gegenüberliegenden Ufer auf die Teerhofspitze ein."
+    }
+  },
+  {
+    "slug": "uebersee-museum",
+    "names": {
+      "zh": "不来梅海外博物馆",
+      "en": "Übersee-Museum Bremen",
+      "de": "Übersee-Museum Bremen"
+    },
+    "address": "Bahnhofsplatz 13, 28195 Bremen",
+    "stop": "Bremen Hauptbahnhof",
+    "kind": "overseas",
+    "operator": "Übersee-Museum Bremen",
+    "source": "https://www.uebersee-museum.de/en/museum-visit/plan-your-visit/admission-and-opening/",
+    "text": {
+      "zh": "出中央车站后到站前广场找博物馆入口。自然史、文化和贸易展区跨度大，转车空档优先选一片展区慢看。",
+      "en": "From the main station, look for the museum entrance on the station square. The displays span natural history, cultures and trade, so choose one area if you are between trains.",
+      "de": "Suche den Museumseingang auf dem Bahnhofsvorplatz. Die Ausstellungen reichen von Naturgeschichte über Kulturen bis zum Handel. Wähle beim Umsteigen einen Bereich für einen kurzen Besuch."
+    },
+    "image": "/nearby/uebersee-museum.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bremen-Uebersee-Museum_1.jpg",
+    "outer": false,
+    "related": [
+      "hauptbahnhof",
+      "buergerpark",
+      "muehle-am-wall"
+    ],
+    "viewpoint": {
+      "zh": "从站前广场外缘拍博物馆正门，避开电车轨道。带行李转车时先用站内寄存服务，再按展馆关门时间倒推离馆时间。",
+      "en": "Frame the entrance from the edge of the station square and stay off the tram tracks. Between trains, use station luggage facilities and work backwards from your departure time.",
+      "de": "Fotografiere den Eingang vom Rand des Bahnhofsvorplatzes und bleib von den Straßenbahngleisen weg. Mit Gepäck helfen die Aufbewahrungsmöglichkeiten im Bahnhof. Plane den Museumsbesuch rückwärts von der Abfahrt."
+    }
+  },
+  {
+    "slug": "hauptbahnhof",
+    "names": {
+      "zh": "不来梅中央车站历史站房",
+      "en": "Bremen Central Station",
+      "de": "Bremer Hauptbahnhof"
+    },
+    "address": "Bahnhofsplatz 15, 28195 Bremen",
+    "stop": "Bremen Hauptbahnhof",
+    "kind": "rail",
+    "operator": "DB InfraGO AG",
+    "source": "https://www.bahnhof.de/bremen-hbf",
+    "text": {
+      "zh": "从站前广场回头看历史站房的拱门与砖石细部，再进入大厅找铁路方向。站前接电车，向南走可到老城。",
+      "en": "Turn back on the station square for the historic arches and brickwork, then go into the concourse for the railway platforms. Trams leave from the square and the old town lies to the south.",
+      "de": "Drehe dich auf dem Vorplatz zu den Bögen und Backsteindetails des historischen Bahnhofs um. In der Halle findest du die Gleise. Straßenbahnen halten vor dem Gebäude, die Altstadt liegt südlich."
+    },
+    "image": "/nearby/hauptbahnhof.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bremen_Hbf_Frontansicht.jpg",
+    "outer": false,
+    "related": [
+      "muehle-am-wall",
+      "uebersee-museum",
+      "wallanlagen"
+    ],
+    "viewpoint": {
+      "zh": "从前广场向上取景，把中央大拱和两侧窗列拍齐。过轨道只走有标记的通道，赶车则从大厅确认站台再分配拍照时间。",
+      "en": "Point up from the square to fit the central arch and rows of windows. Use marked tram crossings and check your platform before spending time on photos if you have a train to catch.",
+      "de": "Fotografiere vom Vorplatz den Mittelbogen und die Fensterreihen. Nutze markierte Gleisübergänge und prüfe vor dem Fotografieren dein Gleis, wenn du einen Zug erreichen willst."
+    }
+  },
+  {
+    "slug": "buergerpark",
+    "names": {
+      "zh": "不来梅市民公园",
+      "en": "Bürgerpark Bremen",
+      "de": "Bürgerpark Bremen"
+    },
+    "address": "Hollerallee, 28209 Bremen",
+    "stop": "Bürgerpark",
+    "kind": "out",
+    "operator": "Bürgerparkverein Bremen",
+    "source": "https://www.bremen.eu/tourism/activities/parks-and-recreation/buergerpark",
+    "text": {
+      "zh": "从 Hollerallee 的南端入园，先走到湖畔看桥和树影，再沿林道往北。带小朋友时把湖边作为折返点，路线更轻松。",
+      "en": "Enter from Hollerallee at the south end and walk to the lake for bridges and reflections before following the woodland paths north. Use the lake as a turnaround point with younger children.",
+      "de": "Betritt den Park im Süden an der Hollerallee und gehe zum See mit seinen Brücken und Spiegelungen. Danach führen Waldwege nach Norden. Mit kleinen Kindern bietet sich der See als Wendepunkt an."
+    },
+    "image": "/nearby/buergerpark.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bremen%2C_B%C3%BCrgerpark%2C_der_Emmasee.JPG",
+    "outer": true,
+    "related": [
+      "uebersee-museum",
+      "hauptbahnhof",
+      "muehle-am-wall"
+    ],
+    "viewpoint": {
+      "zh": "在湖的开阔岸边拍水中的树影。把散步路线做成短环，带孩子时可以在 Emmasee 附近休息后原路返回。",
+      "en": "Photograph the reflections from an open stretch of lakeshore. Make the walk a short loop, or take a break by Emmasee before retracing your steps with children.",
+      "de": "Fotografiere die Spiegelungen von einer offenen Stelle am Seeufer. Wähle eine kurze Runde oder mache mit Kindern am Emmasee Pause und gehe auf demselben Weg zurück."
+    }
+  },
+  {
+    "slug": "universum",
+    "names": {
+      "zh": "不来梅宇宙科学中心",
+      "en": "Universum Bremen",
+      "de": "Universum Bremen"
+    },
+    "address": "Wiener Straße 1a, 28359 Bremen",
+    "stop": "Universität / Naturwissenschaften 1",
+    "kind": "science",
+    "operator": "Universum Managementges. mbH",
+    "source": "https://universum-bremen.de/opening-hours-admission/?lang=en",
+    "text": {
+      "zh": "先在水边拍银色科学中心，再进馆动手做实验。亲子行程留出半天，天气合适再把户外探索区接上。",
+      "en": "Photograph the silver science centre from the water’s edge before heading inside for hands-on experiments. Allow half a day with children and add the outdoor area in suitable weather.",
+      "de": "Fotografiere das silberne Science Center vom Wasser aus und probiere drinnen die Mitmachstationen aus. Plane mit Kindern einen halben Tag und ergänze bei passendem Wetter das Außengelände."
+    },
+    "image": "/nearby/universum.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Universum%C2%AE_Science_Center%2C_Bremen%2C_Germany.jpg",
+    "outer": true,
+    "related": [
+      "focke-museum",
+      "rhododendron-park",
+      "botanika"
+    ],
+    "viewpoint": {
+      "zh": "走到银色外壳对面的公共路径，从侧面取整个椭圆形轮廓。室内体验多，先选孩子最感兴趣的主题，剩余时间再补其他楼层。",
+      "en": "Use the public path opposite the silver shell to frame the whole oval from the side. Start inside with the theme children are most interested in, then use any remaining time for other floors.",
+      "de": "Fotografiere die ganze ovale Hülle seitlich vom öffentlichen Weg gegenüber. Beginne drinnen mit dem Lieblingsthema der Kinder und ergänze bei Zeit weitere Etagen."
+    }
+  },
+  {
+    "slug": "focke-museum",
+    "names": {
+      "zh": "福克博物馆",
+      "en": "Focke Museum",
+      "de": "Focke-Museum"
+    },
+    "address": "Schwachhauser Heerstraße 240, 28213 Bremen",
+    "stop": "Focke-Museum",
+    "kind": "focke",
+    "operator": "Focke-Museum – Bremer Landesmuseum für Kunst und Kulturgeschichte",
+    "source": "https://www.focke-museum.de/besuch/oeffnungszeiten/",
+    "text": {
+      "zh": "在施瓦赫豪森安排一站看不来梅城市历史。先在馆方节目里选当天开放的展览，再留时间看园内历史建筑的外观。",
+      "en": "Spend a stop in Schwachhausen exploring Bremen’s history. Select the exhibitions open that day from the museum’s programme and leave time for the historic buildings in the grounds.",
+      "de": "Lege in Schwachhausen einen Halt zur Bremer Stadtgeschichte ein. Wähle im Museumsprogramm die geöffneten Ausstellungen und plane Zeit für die historischen Gebäude im Park ein."
+    },
+    "image": "/nearby/focke-museum.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:FockeMuseum-01.jpg",
+    "outer": true,
+    "related": [
+      "universum",
+      "rhododendron-park",
+      "botanika"
+    ],
+    "viewpoint": {
+      "zh": "从园路外侧把低矮主楼和树木一起拍进去。当前主楼常设展在更新，专程来看城史时先选当日开放展。",
+      "en": "Frame the low main building with the trees from the edge of the garden path. The main permanent display is being redeveloped, so plan a history visit around the exhibition currently open.",
+      "de": "Fotografiere das flache Haupthaus mit den Bäumen vom Rand des Parkwegs. Die Dauerausstellung wird neu gestaltet. Plane für Stadtgeschichte mit der aktuell geöffneten Ausstellung."
+    }
+  },
+  {
+    "slug": "rhododendron-park",
+    "names": {
+      "zh": "不来梅杜鹃花公园",
+      "en": "Rhododendron Park Bremen",
+      "de": "Rhododendron-Park Bremen"
+    },
+    "address": "Deliusweg 40, 28359 Bremen",
+    "stop": "Bürgermeister-Spitta-Allee",
+    "kind": "park",
+    "operator": "Stiftung Bremer Rhododendronpark",
+    "source": "https://www.bremen.eu/tourism/activities/parks-and-recreation/rhododendronpark",
+    "text": {
+      "zh": "沿开花灌木间的小径慢走，春季拍成丛的杜鹃，其他时节看树木与植物园景观。园内的 botanika 另设入口。",
+      "en": "Take the paths between the shrubs. Spring brings banks of rhododendron flowers, while the trees and botanical garden give the walk interest in other seasons. Botanika has a separate entrance.",
+      "de": "Gehe langsam durch die Wege zwischen den Sträuchern. Im Frühjahr blühen die Rhododendren, zu anderen Jahreszeiten lohnen sich Gehölze und Botanischer Garten. Die botanika hat einen eigenen Eingang."
+    },
+    "image": "/nearby/rhododendron-park.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Rhododendronpark_Bremen_20090513_153.JPG",
+    "outer": true,
+    "related": [
+      "universum",
+      "botanika",
+      "focke-museum"
+    ],
+    "viewpoint": {
+      "zh": "花期用横幅把成片花树与小径同时纳入。逛园时留在步道上，以较低角度拍花就能保留层次。",
+      "en": "In bloom season, frame the shrubs and path together. Stay on the paths and lower the camera for layers of flowers in the shot.",
+      "de": "Nimm zur Blütezeit Sträucher und Weg gemeinsam ins Querformat. Bleib auf den Wegen und halte die Kamera niedriger, um mehrere Blütenebenen zu zeigen."
+    }
+  },
+  {
+    "slug": "botanika",
+    "names": {
+      "zh": "不来梅 botanika 植物体验馆",
+      "en": "botanika Bremen",
+      "de": "botanika Bremen"
+    },
+    "address": "Deliusweg 40, 28359 Bremen",
+    "stop": "Bürgermeister-Spitta-Allee",
+    "kind": "botanika",
+    "operator": "botanika GmbH",
+    "source": "https://www.botanika-bremen.de/en/visit.html",
+    "text": {
+      "zh": "从杜鹃花公园进入温室，走过日本园，再看喜马拉雅和婆罗洲主题空间。雨天也能把室内体验作为主要行程。",
+      "en": "Enter the glasshouses from the Rhododendron Park, pass through the Japanese garden, and explore the Himalayan and Borneo environments. The indoor visit works well on a rainy day.",
+      "de": "Gehe vom Rhododendron-Park in die Gewächshäuser, durch den Japanischen Garten und weiter in die Landschaften des Himalaya und Borneos. Bei Regen eignet sich der Innenbereich als Hauptziel."
+    },
+    "image": "/nearby/botanika.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Botanika_Bremen_%282014%29-01.jpg",
+    "outer": true,
+    "related": [
+      "rhododendron-park",
+      "sendesaal",
+      "universum"
+    ],
+    "viewpoint": {
+      "zh": "从入口前拍温室玻璃与室外装置。入内后可把日本园安排在前段，再往热带展区走，玻璃和湿气会影响镜头清晰度。",
+      "en": "Frame the glasshouses and outdoor features from the approach. Inside, start with the Japanese garden and continue into the tropical areas, where glass and moisture can affect photos.",
+      "de": "Fotografiere Glasfassade und Außenobjekte vom Zugang. Beginne drinnen im Japanischen Garten und gehe danach in die Tropenbereiche, wo Glas und Feuchtigkeit Fotos beeinflussen können."
+    }
+  },
+  {
+    "slug": "speicher-xi",
+    "names": {
+      "zh": "十一号仓库港口博物馆",
+      "en": "Hafenmuseum Speicher XI",
+      "de": "Hafenmuseum Speicher XI"
+    },
+    "address": "Am Speicher XI 1, 28217 Bremen",
+    "stop": "Waller Ring",
+    "kind": "harbor",
+    "operator": "Hafenmuseum Bremen",
+    "source": "https://hafenmuseum-bremen.de/besuch/",
+    "text": {
+      "zh": "进十一号仓库前先沿砖墙看旧港口仓房的尺度，进馆再从装卸工具和港口工人的故事理解这条岸线。",
+      "en": "Follow the long brick wall before entering the former warehouse. Inside, cargo-handling equipment and dockworkers’ stories explain how this stretch of waterfront worked.",
+      "de": "Gehe vor dem Besuch an der langen Backsteinfassade des früheren Speichers entlang. Drinnen erklären Hafengeräte und Geschichten von Hafenarbeitern, wie dieser Uferabschnitt genutzt wurde."
+    },
+    "image": "/nearby/speicher-xi.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Speicher_XI.jpg",
+    "outer": true,
+    "related": [
+      "st-stephani",
+      "wasserturm-auf-dem-werder",
+      "weserburg"
+    ],
+    "viewpoint": {
+      "zh": "在仓库长边沿人行道用斜向构图拍连排窗洞。入馆后先找港口地图，再看货物和工人故事，方便把展品放回城市的位置。",
+      "en": "Photograph the repeated windows diagonally along the pavement. Inside, start with the harbour map before looking at cargo and dockworkers’ stories, so the displays make sense in the city’s geography.",
+      "de": "Fotografiere die Fensterreihe schräg vom Gehweg. Beginne drinnen beim Hafenplan und gehe dann zu Ladung und Hafenarbeitern, um die Exponate räumlich einzuordnen."
+    }
+  },
+  {
+    "slug": "schloss-schoenebeck",
+    "names": {
+      "zh": "舍讷贝克城堡",
+      "en": "Schönebeck Castle",
+      "de": "Schloss Schönebeck"
+    },
+    "address": "Im Dorfe 3–5, 28757 Bremen",
+    "stop": "Bremen-Schönebeck",
+    "kind": "castle",
+    "operator": "Heimat- und Museumsverein für Vegesack und Umgebung e. V.",
+    "source": "https://museum-schloss-schoenebeck.de/kontakt/oeffnungszeiten-und-preise/",
+    "text": {
+      "zh": "从池塘一侧看半木结构庄园的倒影，再去馆内看费格萨克和北不来梅的地方历史。与老城安排在同一天时，给往返火车单独留时间。",
+      "en": "From the pond, look for the reflection of the timber-framed manor, then visit the museum for the history of Vegesack and northern Bremen. Allow separate rail time if combining it with the old town.",
+      "de": "Betrachte am Teich die Spiegelung des Fachwerkhauses und besuche danach das Museum zur Geschichte Vegesacks und Bremens Norden. Plane für die Kombination mit der Altstadt eigene Bahnzeit ein."
+    },
+    "image": "/nearby/schloss-schoenebeck.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Schloss_sch%C3%B6nebeck.JPG",
+    "outer": true,
+    "related": [
+      "knoops-park",
+      "speicher-xi"
+    ],
+    "viewpoint": {
+      "zh": "在池边拍出近景水面与整座庄园。馆内时间短时，优先挑本地航运与费格萨克相关的部分，再回到室外走一段。",
+      "en": "Use the pond as foreground for the whole manor. If time inside is short, choose the local shipping and Vegesack displays first before returning to the grounds.",
+      "de": "Setze den Teich vor das ganze Gutshaus ins Bild. Bei wenig Zeit im Museum wähle zuerst die Bereiche zu Schifffahrt und Vegesack und gehe danach wieder in den Park."
+    }
+  },
+  {
+    "slug": "knoops-park",
+    "names": {
+      "zh": "克诺普公园",
+      "en": "Knoops Park",
+      "de": "Knoops Park"
+    },
+    "address": "Auf dem Hohen Ufer, 28759 Bremen",
+    "stop": "Bremen-St. Magnus",
+    "kind": "out",
+    "operator": "Umweltbetrieb Bremen",
+    "source": "https://www.bremen.eu/tourism/top-parks",
+    "text": {
+      "zh": "从高处的林地向莱苏姆河下降，视野在树缝间打开。想少走坡路，可留在上方公园主路看林地和草坪。",
+      "en": "Descend from the wooded heights towards the Lesum as the views open between the trees. For fewer slopes, stay on the upper paths among woodland and lawns.",
+      "de": "Gehe vom bewaldeten Höhenzug zur Lesum hinab, wo sich zwischen den Bäumen der Blick öffnet. Für einen Weg mit weniger Gefälle bleibst du oben bei Wald und Wiesen."
+    },
+    "image": "/nearby/knoops-park.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Knoops_park_1.jpg",
+    "outer": true,
+    "related": [
+      "schloss-schoenebeck",
+      "speicher-xi"
+    ],
+    "viewpoint": {
+      "zh": "沿上方园路拍林缘的草坪和树影。河岸线适合接一段长走，回程如果不想爬坡，可先在地图上选从低处离园的路径。",
+      "en": "From the upper paths, frame the lawns at the woodland edge. The river makes a good extension. If you want to avoid climbing back, check for a lower exit before descending.",
+      "de": "Fotografiere von den oberen Wegen die Wiesen am Waldrand. Das Ufer eignet sich als Verlängerung. Wer nicht wieder hinaufgehen möchte, sucht vorher einen unteren Ausgang auf der Karte."
+    }
+  },
+  {
+    "slug": "kulturzentrum-schlachthof",
+    "names": {
+      "zh": "旧屠宰场文化中心",
+      "en": "Schlachthof Cultural Centre",
+      "de": "Kulturzentrum Schlachthof"
+    },
+    "address": "Findorffstraße 51, 28215 Bremen",
+    "stop": "Bremen Hauptbahnhof",
+    "kind": "event",
+    "operator": "Kulturzentrum Schlachthof e. V.",
+    "source": "https://www.schlachthof-bremen.de/",
+    "text": {
+      "zh": "先看旧工业砖墙与烟囱，再按当晚节目走向对应演出厅。可从火车站北侧穿过站前区域接过来。",
+      "en": "Look for the industrial brickwork and chimney before following the evening programme to the right hall. Approach from the north side of the main railway station.",
+      "de": "Schau zuerst auf Backsteinmauern und Schornstein des früheren Industriegeländes. Gehe dann laut Abendprogramm zum passenden Saal. Der Weg führt von der Nordseite des Hauptbahnhofs hierher."
+    },
+    "image": "/nearby/kulturzentrum-schlachthof.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Kulturzentrum_Schlachthof_Bremen-2831.jpg",
+    "outer": true,
+    "related": [
+      "uebersee-museum",
+      "buergerpark",
+      "hauptbahnhof"
+    ],
+    "viewpoint": {
+      "zh": "从广场一侧取竖幅，让烟囱和旧砖楼同框。出发前核对入场时间与场地，经过车站北出口可少走回头路。",
+      "en": "Use a vertical frame from the side of the square to fit the chimney and old brick building. Check doors and venue before leaving, and use the station’s north exit for a more direct walk.",
+      "de": "Nimm Schornstein und Backsteinbau vom Rand des Platzes im Hochformat auf. Prüfe Einlass und Saal und gehe vom Nordausgang des Bahnhofs auf direktem Weg hierher."
+    }
+  },
+  {
+    "slug": "sendesaal",
+    "names": {
+      "zh": "不来梅广播音乐厅",
+      "en": "Sendesaal Bremen",
+      "de": "Sendesaal Bremen"
+    },
+    "address": "Bürgermeister-Spitta-Allee 45, 28329 Bremen",
+    "stop": "Bürgermeister-Spitta-Allee",
+    "kind": "event",
+    "operator": "Freunde des Sendesaales e. V.",
+    "source": "https://www.sendesaal-bremen.de/",
+    "text": {
+      "zh": "原广播录音厅适合专程来听室内乐，建筑外观只需短停。挑好节目再过去，到场后按票面安排入厅。",
+      "en": "The former broadcast recording hall rewards a trip for chamber music. The exterior needs only a brief stop. Choose a programme first and follow your ticket details on arrival.",
+      "de": "Der ehemalige Rundfunk-Aufnahmesaal lohnt sich für Kammermusik. Für die Fassade genügt ein kurzer Halt. Wähle zuerst ein Konzert und richte dich beim Einlass nach der Karte."
+    },
+    "image": "/nearby/sendesaal.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Sendesaal_Bremen_01_retouched.jpg",
+    "outer": true,
+    "related": [
+      "botanika",
+      "rhododendron-park",
+      "universum"
+    ],
+    "viewpoint": {
+      "zh": "在公共入口外拍砖墙托起玻璃上层的角度。同行人对节目不熟时，先看节目单的演出长度，再决定安排晚饭还是演后返程。",
+      "en": "From the entrance approach, frame the brick base beneath the upper glazing. Check the programme length before arranging dinner or the return journey around the performance.",
+      "de": "Fotografiere vom Eingang aus den Backsteinsockel mit dem verglasten Obergeschoss. Prüfe die Dauer des Konzerts, bevor du Abendessen oder Rückfahrt darum herum planst."
+    }
+  },
+  {
+    "slug": "st-stephani",
+    "names": {
+      "zh": "圣斯特凡尼文化教堂",
+      "en": "St Stephani Cultural Church",
+      "de": "Kulturkirche St. Stephani"
+    },
+    "address": "Stephanikirchhof 8, 28195 Bremen",
+    "stop": "Radio Bremen / Volkshochschule",
+    "kind": "event",
+    "operator": "Bremische Evangelische Kirche",
+    "source": "https://www.kulturkirche-bremen.de/",
+    "text": {
+      "zh": "从施拉赫特河滨向西走到教堂。可以从教堂广场看塔身，想进展览或音乐活动则按文化教堂的节目安排。",
+      "en": "Walk west from Schlachte to the church. See the tower from the church square and use the cultural church’s programme to plan an exhibition or concert inside.",
+      "de": "Gehe von der Schlachte westwärts zur Kirche. Vom Kirchhof siehst du den Turm. Für Ausstellungen und Konzerte im Innenraum hilft das Programm der Kulturkirche."
+    },
+    "image": "/nearby/st-stephani.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:StStephani-01.jpg",
+    "outer": false,
+    "related": [
+      "weserburg",
+      "speicher-xi",
+      "schlachte"
+    ],
+    "viewpoint": {
+      "zh": "从教堂广场拍塔楼，树叶茂密时可走向广场另一侧找开阔角度。去河边前留意教堂是否有当日开放活动。",
+      "en": "Photograph the tower from the church square and move across the square for a clearer angle when the trees are in leaf. Check the day’s events before continuing to the river.",
+      "de": "Fotografiere den Turm vom Kirchhof aus. Bei dichtem Laub findest du auf der anderen Platzseite einen freieren Blick. Prüfe vor dem Weitergehen zur Weser das Tagesprogramm."
+    }
+  },
+  {
+    "slug": "bremer-geschichtenhaus",
+    "names": {
+      "zh": "不来梅故事馆",
+      "en": "Bremen Story House",
+      "de": "Bremer Geschichtenhaus"
+    },
+    "address": "Wüstestätte 10, 28195 Bremen",
+    "stop": "Domsheide",
+    "kind": "tour",
+    "operator": "bras e. V.",
+    "source": "https://www.bremer-geschichtenhaus.de/",
+    "text": {
+      "zh": "从施诺尔石板巷转入 Wüstestätte，在历史人物演绎中走过不来梅的市井故事。带小朋友时先看场次和语言，再把剩余时间留给巷道。",
+      "en": "Turn from the cobbled Schnoor lanes into Wüstestätte for stories of Bremen told by performers in character. Check the session and language with children before allowing time for the lanes outside.",
+      "de": "Biege aus den gepflasterten Schnoorgassen in die Wüstestätte ein. Dort erzählen Darsteller in historischen Rollen aus dem Bremer Alltag. Prüfe mit Kindern zuerst Termin und Sprache."
+    },
+    "image": "/nearby/bremer-geschichtenhaus.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Bremer_Geschichtenhaus_2.jpg",
+    "outer": false,
+    "related": [
+      "st-johann",
+      "cathedral",
+      "schnoor"
+    ],
+    "viewpoint": {
+      "zh": "从巷子对侧拍红色门面和门牌，找门口时认 Wüstestätte 街牌。演出结束可沿另一条施诺尔小巷折回，顺便看看不同的山墙。",
+      "en": "Photograph the red front and house number from across the lane, and look for the Wüstestätte street sign on approach. After the performance, return through another Schnoor lane for different gables.",
+      "de": "Fotografiere die rote Fassade mit Hausnummer von der anderen Gassenseite. Folge dem Schild Wüstestätte. Nimm nach der Aufführung eine andere Schnoorgasse zurück und entdecke weitere Giebel."
+    }
+  },
+  {
+    "slug": "wasserturm-auf-dem-werder",
+    "names": {
+      "zh": "韦尔德半岛水塔",
+      "en": "Werder Water Tower",
+      "de": "Wasserturm auf dem Werder"
+    },
+    "address": "Werderstraße 101, 28199 Bremen",
+    "stop": "Wilhelm-Kaisen-Brücke",
+    "kind": "outside",
+    "operator": "",
+    "source": "https://www.denkmalpflege.bremen.de/",
+    "text": {
+      "zh": "在小威悉河和主河道之间找这座砖水塔。沿公共道路看城堡式轮廓，过桥后也能用长焦把树梢和塔顶收进画面。",
+      "en": "Find the brick water tower between the Kleine Weser and the main river. View the castle-like outline from public streets, or use a longer lens from across the bridge to include the treetops.",
+      "de": "Suche den Backsteinwasserturm zwischen Kleiner Weser und Hauptstrom. Von öffentlichen Straßen siehst du seine burgartige Silhouette. Von jenseits der Brücke passen mit längerer Brennweite Baumkronen und Turm ins Bild."
+    },
+    "image": "/nearby/wasserturm-auf-dem-werder.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Wasserturm_Stadtwerder_-_Blick_von_SO_2026-10-07_113629.jpg",
+    "outer": false,
+    "related": [
+      "speicher-xi",
+      "st-stephani",
+      "weserburg"
+    ],
+    "viewpoint": {
+      "zh": "在公共街道上用中焦取景，避开前景车流。拍完可往小威悉河河岸走一段，再从桥上回市中心。",
+      "en": "Use a medium focal length from the public street to frame above passing traffic. Then take a short walk by the Kleine Weser and return to the centre across the bridge.",
+      "de": "Wähle von der öffentlichen Straße eine mittlere Brennweite, um über den Verkehr hinweg zu fotografieren. Gehe danach ein Stück an der Kleinen Weser entlang und über die Brücke zurück."
+    }
+  },
+  {
+    "slug": "weserstadion",
+    "names": {
+      "zh": "威悉体育场",
+      "en": "Weserstadion",
+      "de": "Weserstadion"
+    },
+    "address": "Franz-Böhmert-Straße 1c, 28205 Bremen",
+    "stop": "Weserstadion",
+    "kind": "event",
+    "operator": "Bremer Weser-Stadion GmbH",
+    "source": "https://www.werder.de/stadion/",
+    "text": {
+      "zh": "沿 Osterdeich 的河堤步行，体育场屋顶会从堤边显出。比赛日先核对看台入口，平日可把外观和河岸散步串在一起。",
+      "en": "Follow the Osterdeich until the stadium roof appears beyond the embankment. Check the entrance for your stand on match days, or pair an exterior look with a riverside walk on other days.",
+      "de": "Folge dem Osterdeich, bis das Stadiondach am Deich sichtbar wird. Prüfe am Spieltag den Eingang zu deinem Block. An anderen Tagen kannst du den Blick aufs Stadion mit einem Spaziergang verbinden."
+    },
+    "image": "/nearby/weserstadion.webp",
+    "photo": "https://commons.wikimedia.org/wiki/File:Germany_bremen_stadium.jpg",
+    "outer": true,
+    "related": [
+      "theater-am-goetheplatz",
+      "wasserturm-auf-dem-werder"
+    ],
+    "viewpoint": {
+      "zh": "在 Osterdeich 堤顶拍屋顶与河岸，入场前再近拍看台入口周围的场景。比赛散场人多，可沿堤散步给返程多留一点时间。",
+      "en": "Frame the roof and riverbank from the top of the Osterdeich, then photograph the entrance area before going in. Allow extra return time after a match or walk along the embankment first.",
+      "de": "Fotografiere Dach und Ufer von der Deichkrone und danach den Eingangsbereich vor dem Einlass. Plane nach dem Spiel mehr Zeit für die Rückfahrt ein oder gehe erst ein Stück am Deich entlang."
+    }
+  }
+]
